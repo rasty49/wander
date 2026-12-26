@@ -16,6 +16,8 @@ A circuit constraint forces the chosen walks to form one loop through the statio
 
 We maximise *reward − penalty × walking minutes* under limits for opening hours, budget, walking and return.
 
+**Ties:** many schedules collect the same reward, and some of them start with hours of waiting. So among equally good plans, the one that finishes first wins. Both goals fit into one number: the main goal is multiplied by more than the longest possible day, so an earlier finish can never outweigh a better visit.
+
 ## Why CP-SAT
 
 | Option | Assessment |
@@ -29,15 +31,18 @@ Measured on one laptop, six random instances per size, all proven optimal:
 
 | Places | Median | Slowest |
 |---|---|---|
-| 8 | 0.05 s | 0.05 s |
+| 4 | 0.02 s | 0.03 s |
+| 8 | 0.04 s | 0.06 s |
 | 16 | 0.14 s | 0.27 s |
-| 25 | 0.59 s | 1.57 s |
+| 25 | 0.22 s | 0.73 s |
 
-One destination rarely needs more than 25 candidates, so a heuristic is not needed for now.
+Repeat it with `examples/benchmark_optimizer.py`.
+
+**Is this too much for the task?** Today, yes: no destination in the catalogue has more than 4 places, and brute force would be enough. CP-SAT pays off once a day can combine places from a whole city.
 
 ## How we know it is right
 
-- 60 random problems give the same objective as brute force.
+- 60 random problems give the same objective and the same finishing time as brute force.
 - A checker that shares no code with the optimiser verifies every rule.
 - A further test makes sure that most random problems force a real choice. Otherwise the comparison would prove little.
 

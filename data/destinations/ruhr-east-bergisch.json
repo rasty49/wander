@@ -1,0 +1,2561 @@
+[
+  {
+    "id": "hattingen-old-town",
+    "name": "Hattingen old town",
+    "city": "Hattingen",
+    "category": "old_town",
+    "lat": 51.39806,
+    "lon": 7.185,
+    "tagline": "Crooked lanes, a leaning church tower and 150 half-timbered houses",
+    "summary": "While the Ruhr built mines and mills, Hattingen kept its medieval street plan. Wander from the ring of houses around St. George's church to the old town hall and the wedge-shaped Iron House, then follow the town wall to a row of rusty steel giants.",
+    "attractions": [
+      {
+        "id": "hattingen-old-town-walk",
+        "name": "Old town and St. George's church square",
+        "lat": 51.39806,
+        "lon": 7.185,
+        "interests": [
+          "history",
+          "architecture"
+        ],
+        "indoor": false,
+        "visit_minutes": 75,
+        "summary": "Timber-framed lanes around a church with a leaning tower. Look for the Old Town Hall from 1576, the tiny customs house and the Iron House of 1611.",
+        "opening": {
+          "status": "always",
+          "note": "Streets and squares are always open. The Iron House museum was closed for restoration; the city planned to reopen it in autumn 2026, but its page did not confirm this on 26 December 2026."
+        },
+        "price": {
+          "status": "free",
+          "note": ""
+        },
+        "sources": [
+          {
+            "url": "https://www.hattingen-tourismus.de/entdecken/altstadt/",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.hattingen.de/stadt_hattingen/Tourismus/Sehensw%C3%BCrdigkeiten/",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.hattingen.de/stadt_hattingen/Bildung%20und%20Kultur/Museen/B%C3%BCgeleisenhaus/",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q2222187",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "hattingen-town-wall",
+        "name": "Town wall, Bruchtor tower and the Iron Men",
+        "lat": 51.39659,
+        "lon": 7.18422,
+        "interests": [
+          "history",
+          "art"
+        ],
+        "indoor": false,
+        "visit_minutes": 30,
+        "summary": "The best surviving piece of the medieval defences, plus steel figures by Zbigniew Fraczkiewicz that recall the fight for Hattingen's steelworks.",
+        "opening": {
+          "status": "always",
+          "note": "Seen from the street. The page does not mention any access to the inside of the tower."
+        },
+        "price": {
+          "status": "free",
+          "note": ""
+        },
+        "sources": [
+          {
+            "url": "https://www.hattingen-tourismus.de/entdecken/altstadt/",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.hattingen.de/stadt_hattingen/Tourismus/Sehensw%C3%BCrdigkeiten/",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.openstreetmap.org/way/372802795",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "henrichshuette-hattingen",
+    "name": "Henrichshütte ironworks",
+    "city": "Hattingen",
+    "category": "industry",
+    "lat": 51.4075,
+    "lon": 7.18833,
+    "tagline": "Walk into the ironworks where 10,000 people once made steel",
+    "summary": "The Ruhr's oldest surviving blast furnace towers 55 metres over the Ruhr valley. The furnace itself is closed for restoration, but the casting hall, the huge gas engines and the wild greenery between the ruins are open, and tickets are cheaper for now.",
+    "attractions": [
+      {
+        "id": "lwl-museum-henrichshuette",
+        "name": "LWL Museum Henrichshütte",
+        "lat": 51.4075,
+        "lon": 7.18833,
+        "interests": [
+          "industry",
+          "history",
+          "architecture"
+        ],
+        "indoor": true,
+        "visit_minutes": 105,
+        "summary": "Casting hall, giant blowing engines and a site where nature is taking over. The blast furnace cannot be climbed during the restoration.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31",
+            "01-01"
+          ],
+          "closed_periods": [],
+          "holidays": "normal",
+          "last_admission_minutes": 60,
+          "note": "The blast furnace is closed for restoration, with no end date given. The casting hall is open. Also open on public holidays that fall on a Monday."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 500,
+          "student_cents": 300,
+          "note": "Reduced price for students up to 30 years; bring your student card. Temporary lower prices while the blast furnace is closed."
+        },
+        "sources": [
+          {
+            "url": "https://henrichshuette-hattingen.lwl.org/de/besuch/allgemeine-informationen/",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q1606092",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "blankenstein-hattingen",
+    "name": "Blankenstein castle village",
+    "city": "Hattingen",
+    "category": "castle",
+    "lat": 51.40667,
+    "lon": 7.2275,
+    "tagline": "A cliff-top castle, a romantic garden and big Ruhr valley views",
+    "summary": "Blankenstein is a small half-timbered village with a castle on the rock above the Ruhr. A public garden from 1808 winds along the slope to the Belvedere viewpoint, and the town museum in the middle costs nothing.",
+    "attractions": [
+      {
+        "id": "burg-blankenstein",
+        "name": "Blankenstein Castle",
+        "lat": 51.40694,
+        "lon": 7.23028,
+        "interests": [
+          "history",
+          "views",
+          "architecture"
+        ],
+        "indoor": false,
+        "visit_minutes": 40,
+        "summary": "Castle founded in the 13th century, with a gate tower about 30 metres high that looks far over the Ruhr. A restaurant now fills the main building.",
+        "opening": {
+          "status": "unknown",
+          "note": "No official opening times for the courtyard and tower. The regional cycle route page only says the castle can be entered during the day. The restaurant is closed on Mondays and opens at 18:00 from Tuesday to Friday, 14:00 on Saturday and 11:00 on Sunday."
+        },
+        "price": {
+          "status": "unknown",
+          "note": "The RuhrtalRadweg page lists the castle as free, but the castle's own page names no price."
+        },
+        "sources": [
+          {
+            "url": "https://www.burgblankenstein.de/",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.ruhrtalradweg.de/de/open-data-hub-pois/burg-blankenstein",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q896291",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "gethmannscher-garten",
+        "name": "Gethmannscher Garten",
+        "lat": 51.40861,
+        "lon": 7.22583,
+        "interests": [
+          "nature",
+          "views",
+          "history"
+        ],
+        "indoor": false,
+        "visit_minutes": 50,
+        "summary": "One of the first gardens in Germany made for everyone. Twisting paths lead past old trees to the Belvedere, high above the river.",
+        "opening": {
+          "status": "always",
+          "note": "Always freely accessible according to the tourist office. Paths are steep. The city plans further path works for the 2027 garden show, so single paths may be closed."
+        },
+        "price": {
+          "status": "free",
+          "note": ""
+        },
+        "sources": [
+          {
+            "url": "https://www.hattingen-tourismus.de/en/2023/04/19/fruehlingsspaziergang-im-gethmannschen-garten/",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.hattingen.de/stadt_hattingen/Standort/IGA%202027%20-%20Internationale%20Gartenausstellung/Gethmannscher%20Garten/",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q1519963",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "stadtmuseum-hattingen",
+        "name": "Hattingen Town Museum",
+        "lat": 51.40667,
+        "lon": 7.2275,
+        "interests": [
+          "history",
+          "art"
+        ],
+        "indoor": true,
+        "visit_minutes": 60,
+        "summary": "Local stories in former district offices, from a 15th-century messenger's box to an early women's rights activist, plus changing art shows.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "wed": [
+                  [
+                    "15:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "15:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "15:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [
+            [
+              "2026-12-24",
+              "2027-01-01"
+            ]
+          ],
+          "holidays": "unknown",
+          "last_admission_minutes": 0,
+          "note": "Opening hours on public holidays are not stated."
+        },
+        "price": {
+          "status": "free",
+          "note": "Permanent and temporary exhibitions are free."
+        },
+        "sources": [
+          {
+            "url": "https://www.hattingen.de/stadt_hattingen/Bildung%20und%20Kultur/Museen/Stadtmuseum/",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "http://www.stadtmuseum.hattingen.de/",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q1530354",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "muttental-witten",
+    "name": "Muttental valley",
+    "city": "Witten",
+    "category": "nature",
+    "lat": 51.4289,
+    "lon": 7.3133,
+    "tagline": "A forest walk to the cradle of Ruhr coal mining",
+    "summary": "Coal mining on the Ruhr began in small tunnels in this green valley. Start at the Nachtigall mine, follow the miners' trail through the woods past more than 30 mining relics, and finish at a ruined castle with its own invisible dwarf king.",
+    "attractions": [
+      {
+        "id": "zeche-nachtigall",
+        "name": "LWL Museum Zeche Nachtigall",
+        "lat": 51.4289,
+        "lon": 7.3133,
+        "interests": [
+          "industry",
+          "history"
+        ],
+        "indoor": true,
+        "visit_minutes": 90,
+        "summary": "One of the Ruhr's early large mines, later a brickworks. With a guide you can enter a real coal tunnel in the hillside.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31",
+            "01-01"
+          ],
+          "closed_periods": [
+            [
+              "2026-12-24",
+              "2027-01-01"
+            ]
+          ],
+          "holidays": "normal",
+          "last_admission_minutes": 30,
+          "note": "Also open on public holidays that fall on a Monday, although Monday is normally closed. The exact Christmas closure is announced for 2026/27 only. Mine tours last about an hour and take 10 people at most. November to March: Tue to Fri 12:00 and 15:30, Sat and Sun 11:00, 13:00, 15:00 and 16:30. The Nachtigall bridge was announced as closed until the end of 2026, so check the way there."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 600,
+          "student_cents": 300,
+          "note": "Reduced price for students up to 30 years; bring your student card. The guided mine tour costs 3 euros extra."
+        },
+        "sources": [
+          {
+            "url": "https://zeche-nachtigall.lwl.org/de/besuch/allgemeine-informationen/",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://zeche-nachtigall.lwl.org/de/nachtigallstollen/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://zeche-nachtigall.lwl.org/de/",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q183891",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "muttental-mining-trail",
+        "name": "Muttental mining trail",
+        "lat": 51.4289,
+        "lon": 7.3133,
+        "interests": [
+          "hiking",
+          "nature",
+          "industry",
+          "history"
+        ],
+        "indoor": false,
+        "visit_minutes": 150,
+        "summary": "A 9 km loop through woods with old tunnel mouths, rebuilt winding gear and a miners' prayer house. Shorter walks work too.",
+        "opening": {
+          "status": "always",
+          "note": "Open trail. Some of the way is unlit forest, so walk in daylight."
+        },
+        "price": {
+          "status": "free",
+          "note": ""
+        },
+        "sources": [
+          {
+            "url": "https://stadtmarketing-witten.de/entdecken-erleben/ausflugsziele/muttental",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q183891",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "hardenstein-castle-ruin",
+        "name": "Hardenstein Castle ruin",
+        "lat": 51.42072,
+        "lon": 7.3015,
+        "interests": [
+          "history",
+          "nature",
+          "water",
+          "unusual"
+        ],
+        "indoor": false,
+        "visit_minutes": 30,
+        "summary": "Riverside ruin where, legend says, an invisible dwarf king once lived and took a nasty revenge on a nosy kitchen boy.",
+        "opening": {
+          "status": "always",
+          "note": ""
+        },
+        "price": {
+          "status": "free",
+          "note": ""
+        },
+        "sources": [
+          {
+            "url": "https://stadtmarketing-witten.de/entdecken-erleben/ausflugsziele/burgruine-hardenstein",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q1012201",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "bethaus-muttental",
+        "name": "Miners' prayer house",
+        "lat": 51.4236,
+        "lon": 7.3181,
+        "interests": [
+          "history",
+          "industry"
+        ],
+        "indoor": true,
+        "visit_minutes": 30,
+        "summary": "Miners met here before their shift from 1830. The house also held a smithy, which has been rebuilt as a show forge.",
+        "opening": {
+          "status": "unknown",
+          "note": "The official page gives different sets of hours for the café and the small museum. For November to February it names Sat, Sun and holidays 11:00 to 18:00 for the museum."
+        },
+        "price": {
+          "status": "unknown",
+          "note": "No price is given."
+        },
+        "sources": [
+          {
+            "url": "https://stadtmarketing-witten.de/entdecken-erleben/ausflugsziele/bethaus-der-bergleute",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q111262532",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zeche-zollern-dortmund",
+    "name": "Zeche Zollern",
+    "city": "Dortmund",
+    "category": "industry",
+    "lat": 51.5178,
+    "lon": 7.33465,
+    "tagline": "A coal mine that looks like a palace",
+    "summary": "Brick gables, battlements and an Art Nouveau machine hall: Zollern was built to show off. Today it tells the story of the people who worked here, in a mine that looks more like a castle than a workplace.",
+    "attractions": [
+      {
+        "id": "lwl-museum-zeche-zollern",
+        "name": "LWL Museum Zeche Zollern",
+        "lat": 51.5178,
+        "lon": 7.33465,
+        "interests": [
+          "industry",
+          "architecture",
+          "history"
+        ],
+        "indoor": true,
+        "visit_minutes": 120,
+        "summary": "Showpiece mine from around 1900, with a grand machine hall and exhibitions about miners' work and daily life.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31",
+            "01-01"
+          ],
+          "closed_periods": [
+            [
+              "2026-12-24",
+              "2027-01-01"
+            ]
+          ],
+          "holidays": "normal",
+          "last_admission_minutes": 30,
+          "note": "Also open on public holidays that fall on a Monday, although Monday is normally closed. The exact Christmas closure is announced for 2026/27 only."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 800,
+          "student_cents": 400,
+          "note": "Reduced price for students up to 30 years; bring your student card."
+        },
+        "sources": [
+          {
+            "url": "https://zeche-zollern.lwl.org/de/besuch/allgemeine-informationen/",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q2603300",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dortmund-city-centre",
+    "name": "Dortmund city centre",
+    "city": "Dortmund",
+    "category": "culture",
+    "lat": 51.515,
+    "lon": 7.45362,
+    "tagline": "Modern art in a brewery tower, football legends and free museums",
+    "summary": "Three very different museums sit a short walk from the main station. See modern art high up in an old brewery tower, meet the heroes of German football, or look at everyday things in a new light. Two of the three have free entry.",
+    "attractions": [
+      {
+        "id": "dortmunder-u-museum-ostwall",
+        "name": "Dortmunder U with Museum Ostwall",
+        "lat": 51.515,
+        "lon": 7.45362,
+        "interests": [
+          "art",
+          "architecture"
+        ],
+        "indoor": true,
+        "visit_minutes": 105,
+        "summary": "Former brewery tower with moving pictures on its roof. Museum Ostwall shows its modern and contemporary collection on floors 4 and 5.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "20:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "20:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31",
+            "01-01"
+          ],
+          "closed_periods": [],
+          "holidays": "unknown",
+          "last_admission_minutes": 0,
+          "note": "On other public holidays the building opens from 11:00 to 18:00, whatever the weekday."
+        },
+        "price": {
+          "status": "free",
+          "note": "The city collections are free. Special exhibitions cost extra, with a reduced price for students."
+        },
+        "sources": [
+          {
+            "url": "https://dortmunder-u.de/oeffnungszeiten/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://dortmunder-u.de/tickets/",
+            "covers": [
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://dortmunder-u.de/museum-ostwall/",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q762922",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "german-football-museum",
+        "name": "German Football Museum",
+        "lat": 51.51625,
+        "lon": 7.45856,
+        "interests": [
+          "history",
+          "unusual"
+        ],
+        "indoor": true,
+        "visit_minutes": 120,
+        "summary": "Trophies, legends and great matches of German football, right across from the main station. Fun even if you never learned the offside rule.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "12-23",
+              "end": "01-06",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "01-07",
+              "end": "12-22",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31",
+            "01-01"
+          ],
+          "closed_periods": [],
+          "holidays": "normal",
+          "last_admission_minutes": 60,
+          "note": "Also open on Mondays in the NRW Christmas, Easter and autumn school holidays, and on Easter Monday and Whit Monday. Only the Christmas holidays (23 December 2026 to 6 January 2027) are entered here. Closed on Carnival Monday."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 1900,
+          "student_cents": 1500,
+          "note": "Permanent exhibition. The lower price is for students under 26 with proof. With the special exhibition: 25 euros, or 19 euros for students under 26."
+        },
+        "sources": [
+          {
+            "url": "https://www.fussballmuseum.de/museum/oeffnungszeiten",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.fussballmuseum.de/museum/eintrittspreise",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.schulministerium.nrw/service/ferienordnung-nrw-bis-2029-30",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q1153071",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "mkk-dortmund",
+        "name": "Museum of Art and Cultural History",
+        "lat": 51.5166,
+        "lon": 7.463,
+        "interests": [
+          "history",
+          "art"
+        ],
+        "indoor": true,
+        "visit_minutes": 60,
+        "summary": "The permanent galleries are closed for restoration, but a large show about consumption and everyday objects fills the open rooms.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "wed": [
+                  [
+                    "11:00",
+                    "20:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "20:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31",
+            "01-01"
+          ],
+          "closed_periods": [],
+          "holidays": "unknown",
+          "last_admission_minutes": 0,
+          "note": "The permanent exhibition is closed for restoration. The entrance is now at Platz von Amiens. On other public holidays Sunday hours apply (11:00 to 18:00)."
+        },
+        "price": {
+          "status": "free",
+          "note": "Permanent and special exhibitions are free."
+        },
+        "sources": [
+          {
+            "url": "https://www.dortmund.de/themen/freizeit-und-kultur/museen-und-kunst/museum-fuer-kunst-und-kulturgeschichte/ihr-besuch/",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.dortmund.de/themen/freizeit-und-kultur/museen-und-kunst/museum-fuer-kunst-und-kulturgeschichte/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q164887",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schiffshebewerk-henrichenburg",
+    "name": "Henrichenburg boat lift",
+    "city": "Waltrop",
+    "category": "industry",
+    "lat": 51.61658,
+    "lon": 7.32587,
+    "tagline": "The steel giant that once lifted whole ships",
+    "summary": "How do you get a loaded canal barge up a hill? Around 1900, engineers answered with towers, steel and a giant tub of water. The old boat lift is now a museum on the water, and its bold design still looks daring.",
+    "attractions": [
+      {
+        "id": "lwl-museum-schiffshebewerk",
+        "name": "LWL Museum Henrichenburg Boat Lift",
+        "lat": 51.61658,
+        "lon": 7.32587,
+        "interests": [
+          "industry",
+          "water",
+          "architecture",
+          "history"
+        ],
+        "indoor": false,
+        "visit_minutes": 105,
+        "summary": "Historic boat lift with exhibitions about canals, barges and life on board. Much of the visit is outdoors, so dress for the weather.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31",
+            "01-01"
+          ],
+          "closed_periods": [
+            [
+              "2026-12-24",
+              "2027-01-01"
+            ]
+          ],
+          "holidays": "normal",
+          "last_admission_minutes": 30,
+          "note": "Also open on public holidays that fall on a Monday, although Monday is normally closed. The exact Christmas closure is announced for 2026/27 only."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 800,
+          "student_cents": 400,
+          "note": "Reduced price for students up to 30 years; bring your student card."
+        },
+        "sources": [
+          {
+            "url": "https://schiffshebewerk-henrichenburg.lwl.org/de/besuch/allgemeine-informationen/",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.route-industriekultur.ruhr/ankerpunkte/lwl-museum-schiffshebewerk-henrichenburg-waltrop/",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q99406",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "freilichtmuseum-hagen",
+    "name": "Hagen Open-Air Museum",
+    "city": "Hagen",
+    "category": "museum",
+    "lat": 51.32167,
+    "lon": 7.48361,
+    "tagline": "A whole valley of working workshops, open April to October",
+    "summary": "Smiths, printers and other makers once shaped this region, and here their workshops line a long wooded valley. Crafts are shown in historic buildings from the late 1700s to the 1960s. Plan half a day, and come in the warm season.",
+    "attractions": [
+      {
+        "id": "lwl-freilichtmuseum-hagen",
+        "name": "LWL Open-Air Museum Hagen",
+        "lat": 51.32167,
+        "lon": 7.48361,
+        "interests": [
+          "history",
+          "industry",
+          "nature"
+        ],
+        "indoor": false,
+        "visit_minutes": 210,
+        "summary": "Historic workshops and houses in a green valley, with craftspeople at work. Some of the paths climb, so wear good shoes.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "04-01",
+              "end": "10-31",
+              "hours": {
+                "tue": [
+                  [
+                    "09:00",
+                    "17:30"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "09:00",
+                    "17:30"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "09:00",
+                    "17:30"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "09:00",
+                    "17:30"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "09:00",
+                    "17:30"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "11-01",
+              "end": "03-31",
+              "hours": {}
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [],
+          "holidays": "normal",
+          "last_admission_minutes": 60,
+          "note": "Season from 1 April to 31 October, closed in winter. Last admission is always 17:00. Public holidays 09:00 to 17:30, also on Mondays."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 1200,
+          "student_cents": 600,
+          "note": "Reduced price for students up to and including 30 years; bring your student card."
+        },
+        "sources": [
+          {
+            "url": "https://www.lwl-freilichtmuseum-hagen.de/de/allgemeine-informationen/",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q896042",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dechenhoehle-iserlohn",
+    "name": "Dechenhöhle cave",
+    "city": "Iserlohn",
+    "category": "nature",
+    "lat": 51.36556,
+    "lon": 7.64472,
+    "tagline": "Dripstone halls with their own railway stop",
+    "summary": "Step off the train and go straight underground. A guided walk leads through 400 metres of dripstone cave, always at 10 degrees, so it even feels warm in winter. A short circular walk through a rare limestone landscape starts nearby.",
+    "attractions": [
+      {
+        "id": "dechenhoehle-cave-tour",
+        "name": "Dechenhöhle cave and German Cave Museum",
+        "lat": 51.36556,
+        "lon": 7.64472,
+        "interests": [
+          "nature",
+          "science",
+          "unusual"
+        ],
+        "indoor": true,
+        "visit_minutes": 90,
+        "summary": "Guided 40-minute tour past stalactites and stone curtains. The ticket also covers the cave museum.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "01-06",
+              "hours": {
+                "mon": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "01-07",
+              "end": "02-29",
+              "hours": {
+                "sat": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "03-01",
+              "end": "03-31",
+              "hours": {
+                "mon": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "04-01",
+              "end": "10-31",
+              "hours": {
+                "mon": [
+                  [
+                    "10:30",
+                    "17:10"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:30",
+                    "17:10"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:30",
+                    "17:10"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:30",
+                    "17:10"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:30",
+                    "17:10"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:30",
+                    "17:10"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:30",
+                    "17:10"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "11-01",
+              "end": "11-30",
+              "hours": {
+                "mon": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "12-01",
+              "end": "12-22",
+              "hours": {
+                "sat": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "12-23",
+              "end": "12-31",
+              "hours": {
+                "mon": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:30",
+                    "16:10"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-26",
+            "01-01"
+          ],
+          "closed_periods": [],
+          "holidays": "normal",
+          "last_admission_minutes": 40,
+          "note": "Entry only with a tour; the times here run from the first tour to the end of the last. Weekends, holidays and school holidays: a tour about every 40 to 50 minutes. Mon to Fri in March and November: 10:30, 12:00, 14:00, 15:30. Mon to Fri from April to October: 10:30, 12:00, 13:30, 15:00, 16:30. In January, February and December only on weekends, public holidays and in the NRW Christmas holidays. On 24 and 26 December 2026 only special Christmas tours. No booking for individuals."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 1000,
+          "student_cents": 1000,
+          "note": "No student discount. The ticket includes the cave museum. Cash or German debit card (EC)."
+        },
+        "sources": [
+          {
+            "url": "https://www.dechenhoehle.info/besucherinfos/",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.schulministerium.nrw/service/ferienordnung-nrw-bis-2029-30",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q11326",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "sonderhorst-burgberg-walk",
+        "name": "Sonderhorst and Burgberg circular walk",
+        "lat": 51.36556,
+        "lon": 7.64472,
+        "interests": [
+          "hiking",
+          "nature",
+          "history"
+        ],
+        "indoor": false,
+        "visit_minutes": 75,
+        "summary": "Short loop from the cave through a limestone nature reserve with rare plants and the remains of a medieval hill fort.",
+        "opening": {
+          "status": "always",
+          "note": "Forest trail. Walk in daylight."
+        },
+        "price": {
+          "status": "free",
+          "note": ""
+        },
+        "sources": [
+          {
+            "url": "https://www.dechenhoehle.info/besucherinfos/",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q11326",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wuppertal-elberfeld",
+    "name": "Wuppertal-Elberfeld and the Schwebebahn",
+    "city": "Wuppertal",
+    "category": "unusual",
+    "lat": 51.25599,
+    "lon": 7.14858,
+    "tagline": "Fly over the river on a train that hangs from its rails",
+    "summary": "Wuppertal's trains hang above the river and have done so for 125 years. Ride a few stops, then see great paintings in the Von der Heydt Museum, stroll through the small old quarter and climb to the hillside botanical garden.",
+    "attractions": [
+      {
+        "id": "schwebebahn-ride",
+        "name": "Ride on the Schwebebahn",
+        "lat": 51.25599,
+        "lon": 7.14858,
+        "interests": [
+          "unusual",
+          "views",
+          "industry"
+        ],
+        "indoor": true,
+        "visit_minutes": 45,
+        "summary": "The city's hanging railway glides over the Wupper and between house fronts. A normal local train, and the best sightseeing tour in town.",
+        "opening": {
+          "status": "unknown",
+          "note": "Runs as normal public transport. Check the timetable for the day."
+        },
+        "price": {
+          "status": "unknown",
+          "note": "The Deutschlandticket is valid. The official page names no single fare. A 24-hour ticket for Wuppertal costs 7.60 euros, or 7.80 euros from 1 January 2027."
+        },
+        "sources": [
+          {
+            "url": "https://schwebebahn.de/tickets",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q19965770",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "von-der-heydt-museum",
+        "name": "Von der Heydt Museum",
+        "lat": 51.25725,
+        "lon": 7.14658,
+        "interests": [
+          "art"
+        ],
+        "indoor": true,
+        "visit_minutes": 90,
+        "summary": "A strong art collection in the pedestrian zone, about five minutes on foot from the main station, with changing exhibitions.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "20:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "05-01",
+            "12-24",
+            "12-25",
+            "12-31"
+          ],
+          "closed_periods": [],
+          "holidays": "unknown",
+          "last_admission_minutes": 0,
+          "note": "New Year's Day 2027: 14:00 to 18:00. Closed on Easter Monday, Whit Monday and 1 May. Open 11:00 to 18:00 on Good Friday, Ascension Day, Corpus Christi, 3 October, 1 November and 26 December."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 1200,
+          "student_cents": 500,
+          "note": "The collection is free on the first and third Thursday of the month from 17:00 to 20:00, special exhibitions excluded."
+        },
+        "sources": [
+          {
+            "url": "https://von-der-heydt-museum.de/besuchen/informationen/",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q819504",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "luisenviertel-wuppertal",
+        "name": "Luisenviertel and Laurentiusplatz",
+        "lat": 51.25637,
+        "lon": 7.13963,
+        "interests": [
+          "architecture",
+          "history"
+        ],
+        "indoor": false,
+        "visit_minutes": 45,
+        "summary": "Wuppertal's little old quarter, with elegant town houses, small shops and cafés around a neoclassical church.",
+        "opening": {
+          "status": "always",
+          "note": "Public streets and square."
+        },
+        "price": {
+          "status": "free",
+          "note": ""
+        },
+        "sources": [
+          {
+            "url": "https://schwebebahn.de/cms/uploads/wsw_stadtrundgaenge_f5512fafd0.pdf",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.openstreetmap.org/relation/8289153",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "botanical-garden-wuppertal",
+        "name": "Wuppertal Botanical Garden",
+        "lat": 51.26028,
+        "lon": 7.16056,
+        "interests": [
+          "nature",
+          "views"
+        ],
+        "indoor": false,
+        "visit_minutes": 60,
+        "summary": "Free hillside garden on the Hardt with thousands of plants and warm glasshouses, next to the old Elisenturm tower.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "11-01",
+              "end": "02-29",
+              "hours": {
+                "mon": [
+                  [
+                    "07:30",
+                    "16:30"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "07:30",
+                    "16:30"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "07:30",
+                    "16:30"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "07:30",
+                    "16:30"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "07:30",
+                    "16:30"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "09:00",
+                    "16:30"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "09:00",
+                    "16:30"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "03-01",
+              "end": "03-31",
+              "hours": {
+                "mon": [
+                  [
+                    "07:30",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "07:30",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "07:30",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "07:30",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "07:30",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "04-01",
+              "end": "09-30",
+              "hours": {
+                "mon": [
+                  [
+                    "07:30",
+                    "19:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "07:30",
+                    "19:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "07:30",
+                    "19:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "07:30",
+                    "19:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "07:30",
+                    "19:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "09:00",
+                    "19:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "09:00",
+                    "19:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "10-01",
+              "end": "10-31",
+              "hours": {
+                "mon": [
+                  [
+                    "07:30",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "07:30",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "07:30",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "07:30",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "07:30",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-26",
+            "12-31",
+            "01-01"
+          ],
+          "closed_periods": [],
+          "holidays": "unknown",
+          "last_admission_minutes": 0,
+          "note": "On other public holidays the garden opens at 09:00. Glasshouses: October to March 11:00 to 16:00, April to September 11:00 to 18:00, now and then closed on Mondays."
+        },
+        "price": {
+          "status": "free",
+          "note": ""
+        },
+        "sources": [
+          {
+            "url": "http://www.botanischer-garten-wuppertal.de/wordpress/?page_id=2064",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "http://www.botanischer-garten-wuppertal.de/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q318081",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "skulpturenpark-waldfrieden",
+    "name": "Waldfrieden Sculpture Park",
+    "city": "Wuppertal",
+    "category": "culture",
+    "lat": 51.25278,
+    "lon": 7.16861,
+    "tagline": "Giant sculptures hidden in a steep forest",
+    "summary": "The sculptor Tony Cragg turned a wooded hillside into an open-air gallery. Twisting bronze, steel and stone forms appear between the trees, and glass halls show changing exhibitions. It takes a winter break in January and February.",
+    "attractions": [
+      {
+        "id": "waldfrieden-sculpture-park",
+        "name": "Waldfrieden Sculpture Park",
+        "lat": 51.25278,
+        "lon": 7.16861,
+        "interests": [
+          "art",
+          "nature",
+          "architecture"
+        ],
+        "indoor": false,
+        "visit_minutes": 120,
+        "summary": "Forest walk between large modern sculptures, with exhibition halls along the way. Paths are steep, so wear sturdy shoes.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "03-14",
+              "end": "10-31",
+              "hours": {
+                "tue": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "11-01",
+              "end": "01-03",
+              "hours": {
+                "tue": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-31"
+          ],
+          "closed_periods": [
+            [
+              "2027-01-04",
+              "2027-02-28"
+            ]
+          ],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "Winter break from 4 January to 28 February 2027. Hours for 1 to 13 March 2027 are not published yet. The summer hours are those of 2026. Open on all public holidays, also on Mondays."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 1500,
+          "student_cents": 900,
+          "note": "Student card needed."
+        },
+        "sources": [
+          {
+            "url": "https://skulpturenpark-waldfrieden.de/ihr-besuch/oeffnungszeiten-preise",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q829830",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schloss-burg-solingen",
+    "name": "Schloss Burg",
+    "city": "Solingen",
+    "category": "castle",
+    "lat": 51.13761,
+    "lon": 7.15278,
+    "tagline": "A knights' castle above the Wupper, reached by chairlift",
+    "summary": "The counts of Berg ruled from this rock, and after years of restoration the castle is fully open again. Explore the knights' hall, the keep and the battlements, then float down to the river on a chairlift from 1952.",
+    "attractions": [
+      {
+        "id": "schloss-burg-museum",
+        "name": "Schloss Burg castle and museum",
+        "lat": 51.13761,
+        "lon": 7.15278,
+        "interests": [
+          "history",
+          "architecture",
+          "views"
+        ],
+        "indoor": true,
+        "visit_minutes": 90,
+        "summary": "Knights' hall, keep, wall walk and a new exhibition on life in the Middle Ages.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "11-01",
+              "end": "03-31",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "16:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "16:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "16:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "16:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "04-01",
+              "end": "10-31",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "16:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "16:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "16:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "16:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31"
+          ],
+          "closed_periods": [
+            [
+              "2027-02-08",
+              "2027-02-11"
+            ]
+          ],
+          "holidays": "unknown",
+          "last_admission_minutes": 45,
+          "note": "Closed from Carnival Monday to Thursday. Public holidays: 11:00 to 17:00 in winter and 11:00 to 18:00 in summer, also on Mondays. Longer weekday hours around the NRW summer holidays. Events can change times and prices."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 1000,
+          "student_cents": 750,
+          "note": "Student card needed. Special prices are possible during events."
+        },
+        "sources": [
+          {
+            "url": "https://www.schlossburg.de/information/preise-zeiten",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.schlossburg.de/home",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q573688",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "seilbahn-burg",
+        "name": "Burg chairlift",
+        "lat": 51.13659,
+        "lon": 7.14876,
+        "interests": [
+          "views",
+          "unusual"
+        ],
+        "indoor": false,
+        "visit_minutes": 25,
+        "summary": "The oldest passenger cable lift in North Rhine-Westphalia swings you between the river and the castle rock.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "12-26",
+              "end": "02-28",
+              "hours": {
+                "sat": [
+                  [
+                    "11:00",
+                    "16:40"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "16:40"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [],
+          "holidays": "unknown",
+          "last_admission_minutes": 0,
+          "note": "Winter timetable as shown on 26 December 2026. The page gives no end date; we use it until the end of February and treat later dates as unknown. May stop in bad weather or for maintenance."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 800,
+          "note": "Return trip. One way costs 5 euros. Cash only."
+        },
+        "sources": [
+          {
+            "url": "https://www.seilbahn-burg.de/index.php?id=fahrplan",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q2266721",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -4,10 +4,26 @@ version = "0.1.0"
 description = "Plans spontaneous day trips by public transport"
 license = "MIT"
 requires-python = ">=3.12"
-dependencies = ["ortools>=9.11", "pydantic>=2.9"]
+dependencies = [
+    "fastapi>=0.115",
+    "httpx>=0.27",
+    "ortools>=9.11",
+    "psycopg[binary]>=3.2",
+    "pydantic>=2.9",
+    "pydantic-settings>=2.6",
+    "transitcore",
+    "tzdata>=2024.1",
+    "uvicorn>=0.32",
+]
 
 [dependency-groups]
-dev = ["mypy>=1.13", "pytest>=8.3", "pytest-cov>=5.0", "ruff>=0.8"]
+dev = [
+    "mypy>=1.13",
+    "pytest>=8.3",
+    "pytest-asyncio>=0.24",
+    "pytest-cov>=5.0",
+    "ruff>=0.8",
+]
 
 [build-system]
 requires = ["hatchling"]
@@ -24,6 +40,9 @@ target-version = "py312"
 select = ["E", "F", "I", "UP", "B", "SIM", "RUF", "PT"]
 ignore = ["RUF001", "RUF002"]
 
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E501"]
+
 [tool.mypy]
 strict = true
 files = ["src", "tests"]
@@ -31,3 +50,9 @@ plugins = ["pydantic.mypy"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+asyncio_mode = "auto"
+addopts = "-m 'not live and not database'"
+markers = ["live: asks real services", "database: needs PostgreSQL"]
+
+[tool.uv.sources]
+transitcore = { path = "../../transitcore", editable = true }

@@ -1,0 +1,2937 @@
+[
+  {
+    "id": "zollverein-essen",
+    "name": "Zollverein",
+    "city": "Essen",
+    "category": "industry",
+    "lat": 51.4865,
+    "lon": 7.04408,
+    "tagline": "A giant coal mine turned into a playground of culture",
+    "summary": "The red winding tower of Zollverein is the symbol of the whole Ruhr area. Walk between coal washing plant and coking plant, then warm up in two museums inside the old industrial halls. The site is a UNESCO World Heritage Site and the grounds cost nothing.",
+    "attractions": [
+      {
+        "id": "zollverein-ruhr-museum",
+        "name": "Ruhr Museum",
+        "lat": 51.4861,
+        "lon": 7.04224,
+        "interests": [
+          "history",
+          "industry",
+          "science",
+          "views"
+        ],
+        "indoor": true,
+        "visit_minutes": 120,
+        "summary": "The story of the Ruhr area from fossils to steel, told inside the old coal washing plant. The ticket includes the panorama roof.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31"
+          ],
+          "closed_periods": [],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "For winter 2026/27 the museum names only 24, 25 and 31 December as closed days."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 1000,
+          "student_cents": 700,
+          "note": "Permanent exhibition with panorama roof. Students under 25 enter free, students from 25 pay the reduced price. Special exhibition 10 / 7 euros, gallery 5 / 4 euros, everything together 15 / 11 euros."
+        },
+        "sources": [
+          {
+            "url": "https://ruhrmuseum.de/besuch/informationen",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://ruhrmuseum.de/detail-aktuelles/schoene-winterferien",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q2175050",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "zollverein-red-dot",
+        "name": "Red Dot Design Museum",
+        "lat": 51.4877,
+        "lon": 7.04511,
+        "interests": [
+          "art",
+          "architecture",
+          "industry",
+          "unusual"
+        ],
+        "indoor": true,
+        "visit_minutes": 90,
+        "summary": "Award-winning everyday objects, from chairs to bathtubs, shown between the pipes and boilers of the former boiler house.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "mon": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31",
+            "01-01"
+          ],
+          "closed_periods": [],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": ""
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 1000,
+          "student_cents": 500,
+          "note": "Reduced price for students. With a Ruhr Museum ticket from the same day the regular price drops to 7 euros."
+        },
+        "sources": [
+          {
+            "url": "https://www.red-dot-design-museum.de/essen/besuch/oeffnungszeiten",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.red-dot-design-museum.de/essen/besuch/eintrittspreise",
+            "covers": [
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q2797779",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "zollverein-grounds",
+        "name": "Zollverein grounds and park",
+        "lat": 51.4865,
+        "lon": 7.04408,
+        "interests": [
+          "industry",
+          "architecture",
+          "nature"
+        ],
+        "indoor": false,
+        "visit_minutes": 75,
+        "summary": "A walk under the famous twin-frame winding tower, past sculptures, rails and young birch woods to the huge coking plant.",
+        "opening": {
+          "status": "always",
+          "holidays": "normal",
+          "note": "The grounds are always open. Some paths are not cleared of snow and ice."
+        },
+        "price": {
+          "status": "free",
+          "note": "Guided tours cost extra."
+        },
+        "sources": [
+          {
+            "url": "https://www.zollverein.de/besuch-planen/oeffnungszeiten/",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.zollverein.de/besuch-planen/eintrittspreise/",
+            "covers": [
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.zollverein.de/besuch-planen/hausordnung/",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q122026",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "villa-huegel-essen",
+    "name": "Villa Hügel",
+    "city": "Essen",
+    "category": "castle",
+    "lat": 51.41335,
+    "lon": 7.00676,
+    "tagline": "The Krupp family's enormous home above the lake",
+    "summary": "How did one of Germany's richest industrial families live? Look at grand halls, family history and a park high above the Baldeneysee.",
+    "attractions": [
+      {
+        "id": "villa-huegel-house-park",
+        "name": "Villa Hügel, Krupp exhibition and Hügelpark",
+        "lat": 51.4069,
+        "lon": 7.0083,
+        "interests": [
+          "history",
+          "architecture",
+          "industry",
+          "nature"
+        ],
+        "indoor": true,
+        "visit_minutes": 150,
+        "summary": "Grand rooms of the Krupp villa, an exhibition about the family and its company, and a wide park. One ticket covers all of it.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-16",
+              "end": "01-16",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [
+            [
+              "2026-12-22",
+              "2027-01-13"
+            ]
+          ],
+          "holidays": "unknown",
+          "last_admission_minutes": 10,
+          "note": "Times are for the houses. The park opens Tuesday to Sunday 9:30 to 19:00. Winter break until 13 January 2027. The large house closes at 17:00 on 16 January 2027 and can close on other single days: check the calendar on the official site. The south gate near Essen-Hügel station is closed from 18 January to 31 July 2027, use the north gate at Haraldstraße."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 800,
+          "student_cents": 500,
+          "note": "Prices published for 2026. The ticket is for the park and includes the houses when they are open. Reduced price for students. Free on the first Friday of the month."
+        },
+        "sources": [
+          {
+            "url": "https://www.villahuegel.de/oeffnungszeiten-und-kalender/",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.villahuegel.de/wp-json/calendar/v1/date/20270116",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.villahuegel.de/eintritt/",
+            "covers": [
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.villahuegel.de/anfahrt/",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q674670",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.openstreetmap.org/way/528380610",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "museum-folkwang-essen",
+    "name": "Museum Folkwang and Grugapark",
+    "city": "Essen",
+    "category": "museum",
+    "lat": 51.4417,
+    "lon": 7.00417,
+    "tagline": "World-class paintings for zero euros",
+    "summary": "The permanent collection of Museum Folkwang is free on every opening day. About 20 minutes away on foot is the Grugapark with its warm greenhouses. Great art and palm trees for the price of a snack.",
+    "attractions": [
+      {
+        "id": "museum-folkwang",
+        "name": "Museum Folkwang",
+        "lat": 51.4417,
+        "lon": 7.00417,
+        "interests": [
+          "art",
+          "architecture"
+        ],
+        "indoor": true,
+        "visit_minutes": 120,
+        "summary": "Modern painting, sculpture and photography from the 19th century to today, in bright and quiet rooms.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "01-01",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "05-01",
+              "end": "05-01",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "10-03",
+              "end": "10-03",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "11-01",
+              "end": "11-01",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "12-26",
+              "end": "12-26",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "03-26",
+              "end": "03-26",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "05-06",
+              "end": "05-06",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "05-27",
+              "end": "05-27",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "20:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "20:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31"
+          ],
+          "closed_periods": [],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "Public holidays 10:00 to 18:00. Also open on Easter Monday and Whit Monday. Closed on Carnival Monday."
+        },
+        "price": {
+          "status": "free",
+          "note": "Permanent collection only. Special exhibition until 21 February 2027: 14 euros, students 10 euros. From 19 February 2027 another one: 14 / 11 euros."
+        },
+        "sources": [
+          {
+            "url": "https://www.museum-folkwang.de/de/oeffnungszeiten",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.museum-folkwang.de/de/news/feiertagsoeffnung-volles-programm-zum-jahreswechsel-20262027",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.museum-folkwang.de/de/tickets",
+            "covers": [
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q125634",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "grugapark-essen",
+        "name": "Grugapark and plant houses",
+        "lat": 51.430698,
+        "lon": 6.996289,
+        "interests": [
+          "nature",
+          "art"
+        ],
+        "indoor": false,
+        "visit_minutes": 90,
+        "summary": "A large city park with sculptures, a small farm and greenhouses full of palms and cacti. Perfect for thawing out in winter.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "01-22",
+              "hours": {
+                "mon": [
+                  [
+                    "07:30",
+                    "16:15"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "07:30",
+                    "16:15"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "07:30",
+                    "16:15"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "07:30",
+                    "16:15"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "07:30",
+                    "16:15"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "07:30",
+                    "16:15"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "07:30",
+                    "16:15"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "01-23",
+              "end": "02-28",
+              "hours": {
+                "mon": [
+                  [
+                    "07:30",
+                    "15:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "07:30",
+                    "15:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "07:30",
+                    "15:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "07:30",
+                    "15:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "07:30",
+                    "15:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "07:30",
+                    "15:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "07:30",
+                    "15:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "02-29",
+              "end": "03-31",
+              "hours": {
+                "mon": [
+                  [
+                    "07:30",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "07:30",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "07:30",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "07:30",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "07:30",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "07:30",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "07:30",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "04-01",
+              "end": "09-30",
+              "hours": {
+                "mon": [
+                  [
+                    "07:30",
+                    "19:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "07:30",
+                    "19:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "07:30",
+                    "19:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "07:30",
+                    "19:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "07:30",
+                    "19:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "07:30",
+                    "19:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "07:30",
+                    "19:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "10-01",
+              "end": "10-31",
+              "hours": {
+                "mon": [
+                  [
+                    "07:30",
+                    "17:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "07:30",
+                    "17:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "07:30",
+                    "17:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "07:30",
+                    "17:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "07:30",
+                    "17:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "07:30",
+                    "17:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "07:30",
+                    "17:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "11-01",
+              "end": "12-30",
+              "hours": {
+                "mon": [
+                  [
+                    "07:30",
+                    "16:15"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "07:30",
+                    "16:15"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "07:30",
+                    "16:15"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "07:30",
+                    "16:15"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "07:30",
+                    "16:15"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "07:30",
+                    "16:15"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "07:30",
+                    "16:15"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "12-31",
+              "end": "12-31",
+              "hours": {
+                "mon": [
+                  [
+                    "07:30",
+                    "16:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "07:30",
+                    "16:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "07:30",
+                    "16:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "07:30",
+                    "16:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "07:30",
+                    "16:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "07:30",
+                    "16:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "07:30",
+                    "16:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "The park is open all year from 7:30 until sunset. The closing times here are careful values before the earliest sunset of each period. From 23 January to 28 February 2027 the Parkleuchten light show has a special ticket from 15:00 (10 euros). Greenhouses open 9:00 to 17:00 in winter, but they and the animal farm are closed until 1 January 2027. The Orangerie entrance is closed, use the main entrance."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 250,
+          "student_cents": 150,
+          "note": "Winter price. Free until 1 January 2027 while the ticket desks are closed. In the main season 5 euros, students 3 euros. Entry is free after 16:00 in winter, except during Parkleuchten."
+        },
+        "sources": [
+          {
+            "url": "https://www.grugapark.de/besuchen/oeffnungszeiten_1/oeffnungszeiten_2.de.html",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.grugapark.de/aktuell_1/Startseite_Grugapark.de.html",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.essen.de/meldungen/pressemeldung_1607489.de.html",
+            "covers": [
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.grugapark.de/aktuell_1/aktuelle_meldungen/weihnachten.de.html",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.grugapark.de/besuchen/eintrittspreise/eintrittspreise.de.html",
+            "covers": [
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.grugapark.de/besuchen/grugapark_eingaenge/grugapark_eingaenge.de.html",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "essen-werden-baldeneysee",
+    "name": "Werden and Baldeneysee",
+    "city": "Essen",
+    "category": "lake",
+    "lat": 51.38694,
+    "lon": 6.99797,
+    "tagline": "Half-timbered lanes, a mighty abbey and a big lake",
+    "summary": "Werden feels like a small town of its own, with cobbled lanes around an abbey founded more than 1,200 years ago. A riverside walk brings you to the weir where the Baldeneysee begins. Easy to reach by S-Bahn.",
+    "attractions": [
+      {
+        "id": "werden-old-town",
+        "name": "Werden old town",
+        "lat": 51.38639,
+        "lon": 6.99639,
+        "interests": [
+          "history",
+          "architecture"
+        ],
+        "indoor": false,
+        "visit_minutes": 60,
+        "summary": "Narrow lanes with half-timbered houses, old churches and the former abbey, which is now a university of the arts.",
+        "opening": {
+          "status": "always",
+          "holidays": "normal",
+          "note": ""
+        },
+        "price": {
+          "status": "free",
+          "note": ""
+        },
+        "sources": [
+          {
+            "url": "https://visitessen.de/en/districts/werden/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://visitessen.de/aktivitaeten/wandern/baldeneysteig/",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q258391",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "werden-basilica",
+        "name": "Basilica of St. Ludgerus",
+        "lat": 51.38806,
+        "lon": 7.00472,
+        "interests": [
+          "history",
+          "architecture"
+        ],
+        "indoor": true,
+        "visit_minutes": 30,
+        "summary": "The former abbey church mixes medieval walls with baroque altars. The tomb of Saint Ludgerus is in the crypt.",
+        "opening": {
+          "status": "unknown",
+          "note": "No opening times for the church itself were found on the official pages. The published times are for the treasury."
+        },
+        "price": {
+          "status": "unknown"
+        },
+        "sources": [
+          {
+            "url": "https://www.ludgerus.ruhr/hl-ludgerus/schatzkammer/",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q2801504",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "werden-treasury",
+        "name": "Werden Treasury (Schatzkammer)",
+        "lat": 51.387855,
+        "lon": 7.005168,
+        "interests": [
+          "art",
+          "history"
+        ],
+        "indoor": true,
+        "visit_minutes": 45,
+        "summary": "Small but precious: a large bronze crucifix from about 1060 and a carved ivory box from the 5th century.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "02-01",
+              "end": "12-21",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "12:00"
+                  ],
+                  [
+                    "15:00",
+                    "17:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "12:00"
+                  ],
+                  [
+                    "15:00",
+                    "17:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "12:00"
+                  ],
+                  [
+                    "15:00",
+                    "17:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "12:00"
+                  ],
+                  [
+                    "15:00",
+                    "17:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "12:00"
+                  ],
+                  [
+                    "15:00",
+                    "17:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "12:00"
+                  ],
+                  [
+                    "15:00",
+                    "17:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [
+            [
+              "2026-12-22",
+              "2027-01-31"
+            ],
+            [
+              "2027-03-26",
+              "2027-03-28"
+            ],
+            [
+              "2027-05-16",
+              "2027-05-16"
+            ]
+          ],
+          "holidays": "closed",
+          "last_admission_minutes": 0,
+          "note": "The two official pages disagree on the winter break: the cathedral treasury says 22 December to 31 January, the parish says 24 December to 6 January. The longer closure is used here. Call before a visit in January."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 400,
+          "student_cents": 300,
+          "note": "Reduced price for students up to 27 years."
+        },
+        "sources": [
+          {
+            "url": "https://domschatz-essen.de/schatzkammer-werden/besuch-planen/oeffnungszeiten-und-preise",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.ludgerus.ruhr/hl-ludgerus/schatzkammer/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q14912611",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "werden-baldeney-weir",
+        "name": "Riverside walk to the Baldeney weir",
+        "lat": 51.39713,
+        "lon": 7.0011,
+        "interests": [
+          "water",
+          "nature",
+          "hiking"
+        ],
+        "indoor": false,
+        "visit_minutes": 60,
+        "summary": "Follow the Ruhr to the weir from 1933 that holds back the lake. You can cross it to the other shore.",
+        "opening": {
+          "status": "always",
+          "holidays": "normal",
+          "note": "The footbridge between Heisingen and Kupferdreh is closed for works, so do not plan on the full lake loop."
+        },
+        "price": {
+          "status": "free",
+          "note": ""
+        },
+        "sources": [
+          {
+            "url": "https://visitessen.de/aktivitaeten/wandern/baldeneysteig/",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://visitessen.de/en/districts/werden/",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q2551093",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "landschaftspark-duisburg-nord",
+    "name": "Landschaftspark Duisburg-Nord",
+    "city": "Duisburg",
+    "category": "industry",
+    "lat": 51.48028,
+    "lon": 6.78,
+    "tagline": "Climb a dead blast furnace and watch it glow at night",
+    "summary": "An abandoned ironworks where plants, climbers and divers have moved in. Wander between rusty giants at any hour, for free. On weekend evenings coloured light turns the whole place into a science fiction film.",
+    "attractions": [
+      {
+        "id": "landschaftspark-grounds",
+        "name": "Ironworks grounds and light show",
+        "lat": 51.48028,
+        "lon": 6.78,
+        "interests": [
+          "industry",
+          "nature",
+          "unusual",
+          "architecture"
+        ],
+        "indoor": false,
+        "visit_minutes": 120,
+        "summary": "Pipes, bunkers, gardens and huge halls to explore on your own. The coloured lights start at dusk from Friday to Sunday.",
+        "opening": {
+          "status": "always",
+          "holidays": "normal",
+          "note": "Lights on Fridays, Saturdays, Sundays and public holidays from dusk, and every evening until 6 January 2027. Visitor centre: Monday to Friday 9:00 to 18:00, weekends 11:00 to 18:00, closed on 31 December 2026 and 1 January 2027."
+        },
+        "price": {
+          "status": "free",
+          "note": "Guided tours and events cost extra."
+        },
+        "sources": [
+          {
+            "url": "https://www.landschaftspark.de/besucherinformationen/offnungszeiten/",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.landschaftspark.de/aktuelles/offnungszeiten-im-dezember-2026/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.landschaftspark.de/besucherinformationen/eintritt/",
+            "covers": [
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q523126",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "landschaftspark-blast-furnace-5",
+        "name": "Blast Furnace 5 viewing platform",
+        "lat": 51.480205,
+        "lon": 6.7802937,
+        "interests": [
+          "industry",
+          "views",
+          "unusual"
+        ],
+        "indoor": false,
+        "visit_minutes": 45,
+        "summary": "Iron stairs lead up through a real blast furnace to a platform with a view over Duisburg and the Ruhr area.",
+        "opening": {
+          "status": "unknown",
+          "note": "Open daily, but the official pages disagree on the times. The newest notice (December 2026): on weekdays it closes half an hour after sunset, on Fridays, Saturdays, Sundays, public holidays and the evenings before them at midnight. No opening hour is given. Closed in snow, storm and ice, and from 12:00 on 31 December 2026 to 12:00 on 1 January 2027."
+        },
+        "price": {
+          "status": "free",
+          "note": ""
+        },
+        "sources": [
+          {
+            "url": "https://www.landschaftspark.de/aktuelles/offnungszeiten-im-dezember-2026/",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.landschaftspark.de/besucherinformationen/offnungszeiten/",
+            "covers": [
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.landschaftspark.de/rundweg-industriegeschichte/hochofen-5/",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.openstreetmap.org/way/42283548",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tiger-and-turtle-duisburg",
+    "name": "Tiger and Turtle",
+    "city": "Duisburg",
+    "category": "unusual",
+    "lat": 51.375558,
+    "lon": 6.738031,
+    "tagline": "A roller coaster you walk on",
+    "summary": "On top of an old slag heap stands a steel roller coaster with stairs instead of rails. Climb its curves for a view along the Rhine, over steelworks and container yards. After dark, hundreds of small lights draw its loops in the sky.",
+    "attractions": [
+      {
+        "id": "tiger-and-turtle",
+        "name": "Tiger and Turtle – Magic Mountain",
+        "lat": 51.375558,
+        "lon": 6.738031,
+        "interests": [
+          "art",
+          "views",
+          "unusual"
+        ],
+        "indoor": false,
+        "visit_minutes": 60,
+        "summary": "Walk up and down the curves of this giant sculpture. Only the loop itself is blocked, for obvious reasons.",
+        "opening": {
+          "status": "always",
+          "holidays": "normal",
+          "note": "Open day and night, but closed in storms, strong wind, snow and ice. Wear sturdy shoes."
+        },
+        "price": {
+          "status": "free",
+          "note": ""
+        },
+        "sources": [
+          {
+            "url": "https://www.duisburg.de/tourismus/stadt_erleben/industriekultur/tiger-and-turtle",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q1800283",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "duisburg-innenhafen",
+    "name": "Duisburg Inner Harbour",
+    "city": "Duisburg",
+    "category": "culture",
+    "lat": 51.43722,
+    "lon": 6.76139,
+    "tagline": "Old grain mills, big art and a walk by the water",
+    "summary": "Grain for the whole Ruhr area was once stored here. Today the warehouses hold museums and cafés. See modern art in a former mill, meet the mapmaker Mercator in the city museum and walk along the harbour between them.",
+    "attractions": [
+      {
+        "id": "museum-kueppersmuehle",
+        "name": "MKM Museum Küppersmühle",
+        "lat": 51.44111,
+        "lon": 6.775,
+        "interests": [
+          "art",
+          "architecture",
+          "industry"
+        ],
+        "indoor": true,
+        "visit_minutes": 105,
+        "summary": "Large-format German art since 1945 inside a converted brick mill, with a dramatic staircase and tall white rooms.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "wed": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31"
+          ],
+          "closed_periods": [],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "Open on 1 January. Also open 11:00 to 18:00 when a public holiday falls on a Monday or Tuesday."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 1400,
+          "student_cents": 700,
+          "note": "Whole building. Changing exhibitions only: 8 euros, students 4 euros. Student card needed."
+        },
+        "sources": [
+          {
+            "url": "https://museum-kueppersmuehle.de/ihr-besuch/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q768242",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "stadtmuseum-duisburg",
+        "name": "Kultur- und Stadthistorisches Museum",
+        "lat": 51.43722,
+        "lon": 6.76139,
+        "interests": [
+          "history",
+          "science"
+        ],
+        "indoor": true,
+        "visit_minutes": 75,
+        "summary": "Old globes and maps by Gerhard Mercator, the history of money and the long story of Duisburg.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31",
+            "01-01"
+          ],
+          "closed_periods": [],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "Public holidays 10:00 to 18:00, but closed when a holiday falls on a Monday. The museum has announced that it stays closed on 31 December 2026 and 1 January 2027."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 450,
+          "student_cents": 200,
+          "note": "Reduced price for students. Pay what you want on Thursdays."
+        },
+        "sources": [
+          {
+            "url": "https://www.stadtmuseum-duisburg.de/das-museum/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.stadtmuseum-duisburg.de/ein-glueckliches-neues-jahr-3/",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q1431277",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "innenhafen-garden-of-memories",
+        "name": "Harbour walk and Garden of Memories",
+        "lat": 51.43871,
+        "lon": 6.76685,
+        "interests": [
+          "water",
+          "art",
+          "architecture"
+        ],
+        "indoor": false,
+        "visit_minutes": 45,
+        "summary": "Stroll along the quays and through a park that artist Dani Karavan made from the remains of demolished warehouses.",
+        "opening": {
+          "status": "always",
+          "holidays": "normal",
+          "note": ""
+        },
+        "price": {
+          "status": "free",
+          "note": ""
+        },
+        "sources": [
+          {
+            "url": "https://www.duisburg.de/microsites/visit_duisburg/discover_the_city/industrial_heritage/duisburg-inner-harbour",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://nrw-skulptur.net/en/skulptur/garten-der-erinnerung/",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q1441472",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gasometer-oberhausen",
+    "name": "Gasometer and Schloss Oberhausen",
+    "city": "Oberhausen",
+    "category": "unusual",
+    "lat": 51.49406,
+    "lon": 6.87049,
+    "tagline": "A forest exhibition inside a giant gas tank",
+    "summary": "The Gasometer is a colossal steel drum that once stored gas and now holds spectacular exhibitions. A short walk away wait a small palace with popular art and a free animal park. Dress warmly: the Gasometer has no heating.",
+    "attractions": [
+      {
+        "id": "gasometer-mythos-wald",
+        "name": "Gasometer: Mythos Wald",
+        "lat": 51.49406,
+        "lon": 6.87049,
+        "interests": [
+          "nature",
+          "industry",
+          "views",
+          "unusual"
+        ],
+        "indoor": true,
+        "visit_minutes": 120,
+        "summary": "Photos, films and sounds from the world's forests, with a huge tree of light rising into the dark. The roof has a view.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "12-23",
+              "end": "01-06",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "01-07",
+              "end": "11-28",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31",
+            "01-01"
+          ],
+          "closed_periods": [],
+          "holidays": "normal",
+          "last_admission_minutes": 60,
+          "note": "Also open on Mondays in the NRW school holidays. The ticket desk closes at 17:00 and the roof is cleared at 17:45. The exhibition ends on 28 November 2027. Not heated."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 1400,
+          "student_cents": 1100,
+          "note": "Reduced price for students. Combined ticket with Ludwiggalerie 19 euros, only at the desk."
+        },
+        "sources": [
+          {
+            "url": "https://www.gasometer.de/de/infos/oeffnungszeiten",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.gasometer.de/de/tickets",
+            "covers": [
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q515921",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "ludwiggalerie-oberhausen",
+        "name": "Ludwiggalerie Schloss Oberhausen",
+        "lat": 51.49206,
+        "lon": 6.86068,
+        "interests": [
+          "art",
+          "history"
+        ],
+        "indoor": true,
+        "visit_minutes": 90,
+        "summary": "Comics, illustration and photography in a cheerful little palace. Exhibitions change through the year.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31",
+            "01-01"
+          ],
+          "closed_periods": [],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "Also open on Easter Monday and Whit Monday. Closed on Carnival Monday. Exhibitions change from 18 to 23 January and from 15 to 20 February 2027, so parts may be closed then."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 1200,
+          "student_cents": 600,
+          "note": "Reduced price for students. Combined ticket with Gasometer 19 euros, only at the desk."
+        },
+        "sources": [
+          {
+            "url": "https://www.ludwiggalerie.de/oeffnungszeiten-preise/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.ludwiggalerie.de/",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.ludwiggalerie.de/vorschau/",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q1411982",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "tiergehege-kaisergarten",
+        "name": "Kaisergarten animal park",
+        "lat": 51.4914321,
+        "lon": 6.855729,
+        "interests": [
+          "nature"
+        ],
+        "indoor": false,
+        "visit_minutes": 60,
+        "summary": "Local farm and wild animals in the park next to the palace. Some species sleep through the winter.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "10-25",
+              "end": "03-31",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "04-01",
+              "end": "10-24",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "19:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "19:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "19:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "19:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "19:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "19:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "19:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [],
+          "holidays": "unknown",
+          "last_admission_minutes": 30,
+          "note": "Open daily. Winter hours follow winter time. The site does not mention special hours on public holidays."
+        },
+        "price": {
+          "status": "free",
+          "note": "Animal food costs 2 euros, bring 2-euro coins."
+        },
+        "sources": [
+          {
+            "url": "https://www.tiergehege-kaisergarten.de/tg/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.openstreetmap.org/way/30372794",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tetraeder-bottrop",
+    "name": "Tetraeder Bottrop",
+    "city": "Bottrop",
+    "category": "unusual",
+    "lat": 51.52749,
+    "lon": 6.95988,
+    "tagline": "Swinging stairs in a steel pyramid on a coal heap",
+    "summary": "A steel pyramid with 60-metre edges stands on top of the Beckstraße heap. Its stairs and platforms hang from cables, so you feel every step. Your reward is one of the widest views over the Ruhr area.",
+    "attractions": [
+      {
+        "id": "tetraeder-halde-beckstrasse",
+        "name": "Tetraeder and Halde Beckstraße",
+        "lat": 51.52749,
+        "lon": 6.95988,
+        "interests": [
+          "views",
+          "unusual",
+          "architecture",
+          "hiking"
+        ],
+        "indoor": false,
+        "visit_minutes": 75,
+        "summary": "Climb the heap by 350 steps or by a winding path, then go up to three hanging platforms with a view towards Duisburg.",
+        "opening": {
+          "status": "always",
+          "holidays": "normal",
+          "note": "The path up the heap is not lit, so bring a torch after dark. An industrial heritage guide says access is forbidden in snow and ice."
+        },
+        "price": {
+          "status": "free",
+          "note": ""
+        },
+        "sources": [
+          {
+            "url": "https://www.route-industriekultur.ruhr/panoramen/tetraeder-bottrop-2/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.bottrop.de/freizeit-tourismus/sehenswert/Tetraeder.php",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.ruhrgebiet-industriekultur.de/tetraeder/",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q896623",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "recklinghausen-old-town",
+    "name": "Recklinghausen old town",
+    "city": "Recklinghausen",
+    "category": "old_town",
+    "lat": 51.615398,
+    "lon": 7.197195,
+    "tagline": "Golden icons in a thousand-year-old town",
+    "summary": "Recklinghausen hides a museum full of Orthodox icons in the middle of its old town. Around it are crooked lanes, small shops and cafés. The modern art hall by the station is being refitted and returns after March 2027.",
+    "attractions": [
+      {
+        "id": "ikonen-museum-recklinghausen",
+        "name": "Ikonen-Museum",
+        "lat": 51.615398,
+        "lon": 7.197195,
+        "interests": [
+          "art",
+          "history",
+          "unusual"
+        ],
+        "indoor": true,
+        "visit_minutes": 75,
+        "summary": "Glowing saints, dragons and miracles: a big collection of icons and church art from the Orthodox world.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "12-24",
+              "end": "12-24",
+              "hours": {
+                "tue": [
+                  [
+                    "11:00",
+                    "14:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "14:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "14:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "14:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "14:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "14:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "12-31",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "11:00",
+                    "14:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "14:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "14:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "14:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "14:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "14:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "Open on public holidays. 24 and 31 December: 11:00 to 14:00."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 600,
+          "student_cents": 300,
+          "note": "Reduced price for students. Pay what you want on Wednesdays. Free all day on 10 January 2027."
+        },
+        "sources": [
+          {
+            "url": "https://ikonen-museum.com/besucherinfo/oeffnungszeiten-preise",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://ikonen-museum.com/",
+            "covers": [
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q1658131",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "recklinghausen-altstadt",
+        "name": "Old town walk",
+        "lat": 51.615247,
+        "lon": 7.197939,
+        "interests": [
+          "history",
+          "architecture"
+        ],
+        "indoor": false,
+        "visit_minutes": 60,
+        "summary": "Lanes, squares and old houses around the church of St. Peter. The town is more than 1,000 years old.",
+        "opening": {
+          "status": "always",
+          "holidays": "normal",
+          "note": ""
+        },
+        "price": {
+          "status": "free",
+          "note": ""
+        },
+        "sources": [
+          {
+            "url": "https://recklinghausen-tourismus.de/altstadt-die-gute-stube-des-ruhrgebiets/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q15129738",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "kunsthalle-recklinghausen",
+        "name": "Kunsthalle Recklinghausen",
+        "lat": 51.61706,
+        "lon": 7.20275,
+        "interests": [
+          "art"
+        ],
+        "indoor": true,
+        "visit_minutes": 60,
+        "summary": "Contemporary art opposite the main station. The exhibition rooms are getting new lights in early 2027.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "12-24",
+              "end": "12-24",
+              "hours": {
+                "tue": [
+                  [
+                    "11:00",
+                    "14:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "14:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "14:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "14:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "14:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "14:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "12-31",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "11:00",
+                    "14:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "14:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "14:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "14:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "14:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "14:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [
+            [
+              "2026-12-19",
+              "2027-03-21"
+            ]
+          ],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "Fully closed until 11 January 2027. From 12 January to 21 March 2027 the exhibition rooms are closed and only a small programme runs in the foyer. Check that a new exhibition has started before you go."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 500,
+          "student_cents": 250,
+          "note": "Reduced price for students. Pay what you want on Saturdays."
+        },
+        "sources": [
+          {
+            "url": "https://kunsthalle-recklinghausen.de/besucherinfo/oeffnungszeiten-preise",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://kunsthalle-recklinghausen.de/aktuell/kunsthalle-geschlossen",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://kunsthalle-recklinghausen.de/ausstellungen-1/archiv-1/die-kunsthalle-im-foyer",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q1792419",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  }
+]

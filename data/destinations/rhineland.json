@@ -1,0 +1,5986 @@
+[
+  {
+    "id": "cologne-cathedral-quarter",
+    "name": "Cologne Cathedral Quarter",
+    "city": "Köln",
+    "category": "culture",
+    "lat": 50.94129,
+    "lon": 6.95817,
+    "tagline": "Gothic giants, Pop Art and Roman glass in one stroll",
+    "summary": "Step out of the main station and the cathedral is right in front of you. Climb its tower for a view over the Rhine, look at Picasso and Pop Art next door, then walk through the shopping streets to the Roman finds.",
+    "attractions": [
+      {
+        "id": "cologne-cathedral-interior",
+        "name": "Cologne Cathedral",
+        "lat": 50.94129,
+        "lon": 6.95817,
+        "interests": [
+          "history",
+          "architecture",
+          "art"
+        ],
+        "indoor": true,
+        "visit_minutes": 60,
+        "summary": "Huge Gothic church with the golden Shrine of the Three Kings and glowing stained glass, including a modern window by Gerhard Richter.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-06",
+              "end": "01-06",
+              "hours": {
+                "mon": [
+                  [
+                    "13:30",
+                    "16:30"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "13:30",
+                    "16:30"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "13:30",
+                    "16:30"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "13:30",
+                    "16:30"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "13:30",
+                    "16:30"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "13:30",
+                    "16:30"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "13:30",
+                    "16:30"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "01-02",
+              "end": "02-03",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "17:45"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "17:45"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "17:45"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "17:45"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "17:45"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "17:45"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "13:30",
+                    "16:30"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "02-09",
+              "end": "12-23",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "17:45"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "17:45"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "17:45"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "17:45"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "17:45"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "17:45"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "13:30",
+                    "16:30"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [],
+          "holidays": "unknown",
+          "last_admission_minutes": 15,
+          "note": "Sightseeing hours only, outside services. On Sundays and church holidays usually 13:30 to 16:30. Short-notice changes are possible. Hours from 24 December to 1 January and on the carnival days (around 4 to 8 February) were not confirmed."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 1200,
+          "student_cents": 600,
+          "note": "Sightseeing fee since July 2026. Free from 6 to 10 January 2027. Praying and attending services is always free."
+        },
+        "sources": [
+          {
+            "url": "https://www.koelner-dom.de/besuchen/oeffnungszeiten",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.koelner-dom.de/besuchen/neue-besichtigungsgebuehr-ab-dem-1-juli-2026",
+            "covers": [
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.koelner-dom.de/aktuelles/domzutritt-und-schreinsoeffnung-vom-6-bis-10-januar-2027",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q4176",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "cologne-cathedral-tower",
+        "name": "Cathedral tower climb",
+        "lat": 50.94129,
+        "lon": 6.95817,
+        "interests": [
+          "views",
+          "architecture",
+          "history"
+        ],
+        "indoor": true,
+        "visit_minutes": 60,
+        "summary": "A long, narrow spiral staircase leads past the great bells to a platform high above the city and the Rhine.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "11-01",
+              "end": "02-29",
+              "hours": {
+                "mon": [
+                  [
+                    "09:00",
+                    "16:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "09:00",
+                    "16:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "09:00",
+                    "16:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "09:00",
+                    "16:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "09:00",
+                    "16:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "09:00",
+                    "16:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "09:00",
+                    "16:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "03-01",
+              "end": "10-31",
+              "hours": {
+                "mon": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "01-01",
+            "11-11",
+            "12-24",
+            "12-25",
+            "12-31"
+          ],
+          "closed_periods": [
+            [
+              "2027-02-04",
+              "2027-02-04"
+            ],
+            [
+              "2027-02-06",
+              "2027-02-08"
+            ]
+          ],
+          "holidays": "normal",
+          "last_admission_minutes": 30,
+          "note": "The bell chamber stays closed until 14:00 on Sundays and holidays. Only small bags are allowed. Building work can cause extra closures."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 800,
+          "student_cents": 400,
+          "note": "A ticket for the tower and the cathedral treasury together costs 12 euros, reduced 6 euros."
+        },
+        "sources": [
+          {
+            "url": "https://www.koelner-dom.de/besuchen/turmbesteigung",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q4176",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "cologne-museum-ludwig",
+        "name": "Museum Ludwig",
+        "lat": 50.94083,
+        "lon": 6.96028,
+        "interests": [
+          "art",
+          "architecture"
+        ],
+        "indoor": true,
+        "visit_minutes": 120,
+        "summary": "Modern art beside the cathedral, with a famous Pop Art collection, a large group of Picassos and German Expressionists.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "03-29",
+              "end": "03-29",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "01-01",
+            "12-24",
+            "12-25",
+            "12-31"
+          ],
+          "closed_periods": [
+            [
+              "2027-02-04",
+              "2027-02-04"
+            ],
+            [
+              "2027-02-08",
+              "2027-02-08"
+            ]
+          ],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "Open until 22:00 on the first Thursday of the month. Also open on Mondays that are public holidays."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 1540,
+          "student_cents": 1040,
+          "note": "7 euros after 17:00 on the first Thursday of the month."
+        },
+        "sources": [
+          {
+            "url": "https://www.museum-ludwig.de/de/besuch/informationen/tickets-oeffnungszeiten",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q703640",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "cologne-roman-museum-belgisches-haus",
+        "name": "Romano-Germanic Museum in the Belgian House",
+        "lat": 50.93561,
+        "lon": 6.95035,
+        "interests": [
+          "history",
+          "art"
+        ],
+        "indoor": true,
+        "visit_minutes": 75,
+        "summary": "A selection of Roman Cologne's treasures, shown near Neumarkt while the main building by the cathedral is being renovated.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "01-01",
+            "12-24",
+            "12-25",
+            "12-31"
+          ],
+          "closed_periods": [
+            [
+              "2026-12-29",
+              "2026-12-29"
+            ],
+            [
+              "2027-02-04",
+              "2027-02-04"
+            ],
+            [
+              "2027-02-07",
+              "2027-02-09"
+            ]
+          ],
+          "holidays": "unknown",
+          "last_admission_minutes": 0,
+          "note": "Closed on Tuesdays, open on Mondays. The main building at Roncalliplatz, with the Dionysus mosaic, is closed for renovation until further notice."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 600,
+          "note": "Reduced price 3.50 euros. The page does not say who qualifies."
+        },
+        "sources": [
+          {
+            "url": "https://www.roemisch-germanisches-museum.de/default.aspx?s=20",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q80778795",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "koenigswinter-drachenfels",
+    "name": "Drachenfels and Schloss Drachenburg",
+    "city": "Königswinter",
+    "category": "castle",
+    "lat": 50.67472,
+    "lon": 7.19778,
+    "tagline": "A fairy-tale castle on the way to a dragon's rock",
+    "summary": "One steep path takes you from the Rhine to a dragon cave, a richly painted castle and a ruined fortress with a huge view. The old rack railway can save your legs from 1 January 2027, after its winter break.",
+    "attractions": [
+      {
+        "id": "koenigswinter-schloss-drachenburg",
+        "name": "Schloss Drachenburg",
+        "lat": 50.66866,
+        "lon": 7.20636,
+        "interests": [
+          "architecture",
+          "history",
+          "views"
+        ],
+        "indoor": true,
+        "visit_minutes": 90,
+        "summary": "A banker's dream castle from the 1880s, with painted halls, a grand staircase, a tower and terraces above the Rhine.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "11-02",
+              "end": "02-29",
+              "hours": {
+                "mon": [
+                  [
+                    "12:00",
+                    "17:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "12:00",
+                    "17:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "12:00",
+                    "17:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "12:00",
+                    "17:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "12:00",
+                    "17:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "12:00",
+                    "17:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "12:00",
+                    "17:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "03-01",
+              "end": "11-01",
+              "hours": {
+                "mon": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-21",
+            "12-22",
+            "12-23",
+            "12-24",
+            "12-31"
+          ],
+          "closed_periods": [],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "About 30 minutes on foot uphill from the valley station of the Drachenfelsbahn."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 1000,
+          "student_cents": 800,
+          "note": "Special events cost extra. Prices valid until 30 December 2027."
+        },
+        "sources": [
+          {
+            "url": "https://www.schloss-drachenburg.de/ihr-besuch/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q315089",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "koenigswinter-drachenfels-ruin",
+        "name": "Drachenfels summit and castle ruin",
+        "lat": 50.66519,
+        "lon": 7.21012,
+        "interests": [
+          "views",
+          "hiking",
+          "history",
+          "nature"
+        ],
+        "indoor": false,
+        "visit_minutes": 75,
+        "summary": "The broken walls of a 12th-century castle stand on a cliff 321 metres high. On a clear day you can see far down the Rhine.",
+        "opening": {
+          "status": "always",
+          "note": "Steep walk, there is no access by car. The rack railway runs from 1 January 2027: Monday to Friday 12:00 to 17:00, weekends and New Year's Day 11:00 to 18:00, in March daily 10:00 to 18:00. Paths can be icy."
+        },
+        "price": {
+          "status": "free",
+          "note": "The return trip on the rack railway costs 14 euros, one way 12 euros. The page lists no student price."
+        },
+        "sources": [
+          {
+            "url": "https://www.der-drachenfels.de/der-drachenfels",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.drachenfelsbahn.de/fahrplan",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.drachenfelsbahn.de/preise",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q1011486",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "koenigswinter-nibelungenhalle",
+        "name": "Nibelungenhalle and dragon cave",
+        "lat": 50.67091,
+        "lon": 7.20409,
+        "interests": [
+          "unusual",
+          "art",
+          "history"
+        ],
+        "indoor": true,
+        "visit_minutes": 45,
+        "summary": "An odd domed hall full of paintings for Wagner's operas, a cave with a giant stone dragon and a small reptile zoo.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "12-27",
+              "end": "01-06",
+              "hours": {
+                "mon": [
+                  [
+                    "11:00",
+                    "16:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "11:00",
+                    "16:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "16:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "16:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "16:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "16:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "16:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "03-15",
+              "end": "10-31",
+              "hours": {
+                "mon": [
+                  [
+                    "10:30",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:30",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:30",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:30",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:30",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:30",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:30",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "11-01",
+              "end": "03-14",
+              "hours": {
+                "sat": [
+                  [
+                    "11:00",
+                    "16:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "16:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24"
+          ],
+          "closed_periods": [],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "From November to mid-March open only on weekends, public holidays and daily in the Christmas school holidays, which end on 6 January 2027."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 600,
+          "student_cents": 500,
+          "note": ""
+        },
+        "sources": [
+          {
+            "url": "https://nibelungenhalle.de/informationen/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.schulministerium.nrw/ferienordnung-fuer-nordrhein-westfalen-fuer-die-schuljahre-bis-202930",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q1984629",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bonn-museum-mile",
+    "name": "Bonn Museum Mile",
+    "city": "Bonn",
+    "category": "museum",
+    "lat": 50.71749,
+    "lon": 7.11873,
+    "tagline": "Germany's story, big exhibitions and Rhineland colours",
+    "summary": "Three large museums stand almost side by side in the old government district. Start with free contemporary history, then choose between a changing world of exhibitions and a strong collection of modern German art.",
+    "attractions": [
+      {
+        "id": "bonn-haus-der-geschichte",
+        "name": "Haus der Geschichte",
+        "lat": 50.71749,
+        "lon": 7.11873,
+        "interests": [
+          "history"
+        ],
+        "indoor": true,
+        "visit_minutes": 120,
+        "summary": "German history from 1945 to today, told through everyday things, personal stories and interactive stations.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "01-01",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "05-01",
+              "end": "05-01",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "10-03",
+              "end": "10-03",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "11-01",
+              "end": "11-01",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "12-26",
+              "end": "12-26",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "03-26",
+              "end": "03-26",
+              "hours": {
+                "tue": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "03-29",
+              "end": "03-29",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "05-06",
+              "end": "05-06",
+              "hours": {
+                "tue": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "05-17",
+              "end": "05-17",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "05-27",
+              "end": "05-27",
+              "hours": {
+                "tue": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "09:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-31"
+          ],
+          "closed_periods": [
+            [
+              "2027-02-04",
+              "2027-02-04"
+            ],
+            [
+              "2027-02-08",
+              "2027-02-08"
+            ]
+          ],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "Closed on Mondays, but open from 10:00 to 18:00 on public holidays."
+        },
+        "price": {
+          "status": "free",
+          "note": ""
+        },
+        "sources": [
+          {
+            "url": "https://www.hdg.de/haus-der-geschichte/besucherinformation",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q315021",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "bonn-bundeskunsthalle",
+        "name": "Bundeskunsthalle",
+        "lat": 50.71417,
+        "lon": 7.12203,
+        "interests": [
+          "art",
+          "history",
+          "architecture"
+        ],
+        "indoor": true,
+        "visit_minutes": 120,
+        "summary": "A national exhibition hall with several changing shows at once, from art to archaeology and current topics.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "02-04",
+              "end": "02-04",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "21:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "14:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "01-01",
+              "end": "01-01",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "05-01",
+              "end": "05-01",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "10-03",
+              "end": "10-03",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "11-01",
+              "end": "11-01",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "12-26",
+              "end": "12-26",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "03-26",
+              "end": "03-26",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "21:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "03-29",
+              "end": "03-29",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "21:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "05-06",
+              "end": "05-06",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "21:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "05-17",
+              "end": "05-17",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "21:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "05-27",
+              "end": "05-27",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "21:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "21:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-31"
+          ],
+          "closed_periods": [],
+          "holidays": "normal",
+          "last_admission_minutes": 30,
+          "note": "On 4 February 2027 (carnival Thursday) open only until 14:00. The roof garden is closed in autumn and winter."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 1400,
+          "student_cents": 700,
+          "note": "Day ticket for all exhibitions. 7 euros for everyone in the last hour. A joint ticket with Kunstmuseum Bonn costs 20 euros, reduced 10 euros."
+        },
+        "sources": [
+          {
+            "url": "https://www.bundeskunsthalle.de/besuch-planen",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.bundeskunsthalle.de/besuch-planen/ermaessigungen",
+            "covers": [
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q879960",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "bonn-kunstmuseum",
+        "name": "Kunstmuseum Bonn",
+        "lat": 50.71506,
+        "lon": 7.12103,
+        "interests": [
+          "art",
+          "architecture"
+        ],
+        "indoor": true,
+        "visit_minutes": 90,
+        "summary": "Bright rooms with August Macke and the Rhineland Expressionists, plus large works of German art made since 1945.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "19:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31"
+          ],
+          "closed_periods": [
+            [
+              "2027-02-04",
+              "2027-02-04"
+            ],
+            [
+              "2027-02-08",
+              "2027-02-08"
+            ]
+          ],
+          "holidays": "unknown",
+          "last_admission_minutes": 0,
+          "note": "The museum says it opens from 11:00 to 18:00 on New Year's Day, Good Friday, Easter Sunday, Easter Monday, All Saints' Day and 26 December. It does not mention the other public holidays."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 1000,
+          "student_cents": 500,
+          "note": "Free on the first Sunday of every month."
+        },
+        "sources": [
+          {
+            "url": "https://www.kunstmuseum-bonn.de/de/besuch/ihr-besuch/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q318859",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bonn-beethoven-old-town",
+    "name": "Beethoven's Bonn",
+    "city": "Bonn",
+    "category": "culture",
+    "lat": 50.73694,
+    "lon": 7.10139,
+    "tagline": "The house where Beethoven was born, and his hometown",
+    "summary": "Bonn's old centre is small and easy to walk. Visit the creaky house where Beethoven was born in 1770, then cross the market square to the Romanesque minster and look for its quiet cloister.",
+    "attractions": [
+      {
+        "id": "bonn-beethoven-haus",
+        "name": "Beethoven-Haus",
+        "lat": 50.73694,
+        "lon": 7.10139,
+        "interests": [
+          "history",
+          "art"
+        ],
+        "indoor": true,
+        "visit_minutes": 90,
+        "summary": "Beethoven's birthplace shows original manuscripts, instruments and personal objects in small historic rooms.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "01-01",
+            "12-24",
+            "12-25",
+            "12-26",
+            "12-31"
+          ],
+          "closed_periods": [
+            [
+              "2027-02-04",
+              "2027-02-04"
+            ],
+            [
+              "2027-02-08",
+              "2027-02-08"
+            ]
+          ],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "Closed on Tuesdays, except for booked groups."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 1700,
+          "student_cents": 1200,
+          "note": "Price during the Warhol exhibition, until 5 April 2027. The usual price is 15 euros, students 10 euros. From 17:00 the ticket costs 10 euros. Students of the University of Bonn enter free."
+        },
+        "sources": [
+          {
+            "url": "https://www.beethoven.de/de/museum",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.beethoven.de/de/g/eintritt-einzelpersonen",
+            "covers": [
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q318084",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "bonn-minster",
+        "name": "Bonn Minster",
+        "lat": 50.7334,
+        "lon": 7.09961,
+        "interests": [
+          "architecture",
+          "history"
+        ],
+        "indoor": true,
+        "visit_minutes": 40,
+        "summary": "A Romanesque basilica with five towers, a crypt and a peaceful 12th-century cloister in the middle of the city.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "mon": [
+                  [
+                    "07:30",
+                    "19:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "07:30",
+                    "19:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "07:30",
+                    "19:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "07:30",
+                    "19:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "07:30",
+                    "19:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "08:30",
+                    "19:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "19:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [],
+          "holidays": "unknown",
+          "last_admission_minutes": 0,
+          "note": "On public holidays 11:00 to 19:00. The cloister is open Monday to Saturday 10:00 to 17:00, on Sundays and holidays 14:00 to 17:00. Please do not walk around during services."
+        },
+        "price": {
+          "status": "unknown",
+          "note": "The page gives no information about an entrance fee."
+        },
+        "sources": [
+          {
+            "url": "https://www.bonner-muenster.de/bonner-muenster/besuchszeiten",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q686664",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schloss-moyland",
+    "name": "Schloss Moyland",
+    "city": "Bedburg-Hau",
+    "category": "castle",
+    "lat": 51.75528,
+    "lon": 6.23681,
+    "tagline": "Beuys behind castle walls, with a sculpture park outside",
+    "summary": "A moated castle with towers holds one of the world's largest collections of works by Joseph Beuys. Outside, old gardens are mixed with modern sculptures. It is far down the Lower Rhine, so plan a full day.",
+    "attractions": [
+      {
+        "id": "moyland-castle-museum",
+        "name": "Museum Schloss Moyland",
+        "lat": 51.75528,
+        "lon": 6.23681,
+        "interests": [
+          "art",
+          "architecture",
+          "history"
+        ],
+        "indoor": true,
+        "visit_minutes": 120,
+        "summary": "A neo-Gothic moated castle filled with modern art, above all drawings and objects by Joseph Beuys.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "02-08",
+              "end": "02-08",
+              "hours": {
+                "mon": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "03-29",
+              "end": "03-29",
+              "hours": {
+                "mon": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "11-01",
+              "end": "03-31",
+              "hours": {
+                "tue": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "04-01",
+              "end": "10-31",
+              "hours": {
+                "tue": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "01-01",
+            "12-24",
+            "12-25",
+            "12-31"
+          ],
+          "closed_periods": [],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "Open on public holidays and on Carnival Monday (8 February 2027). The viewing level on the north tower is closed until further notice because of building work."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 900,
+          "student_cents": 600,
+          "note": "Includes the gardens and the sculpture park, so no second ticket is needed."
+        },
+        "sources": [
+          {
+            "url": "https://www.moyland.de/information/oeffnungszeiten/",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.moyland.de/information/tickets/preise/",
+            "covers": [
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.moyland.de/",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q531028",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "moyland-sculpture-park",
+        "name": "Moyland gardens and sculpture park",
+        "lat": 51.75528,
+        "lon": 6.23681,
+        "interests": [
+          "art",
+          "nature"
+        ],
+        "indoor": false,
+        "visit_minutes": 60,
+        "summary": "Tree-lined paths, water and historic garden rooms with dozens of modern sculptures between them.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "11-01",
+              "end": "03-31",
+              "hours": {
+                "mon": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "04-01",
+              "end": "10-31",
+              "hours": {
+                "mon": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "01-01",
+            "12-24",
+            "12-25",
+            "12-31"
+          ],
+          "closed_periods": [],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "Also open on Mondays, when the museum is closed."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 300,
+          "note": "Ticket for the park only. It is already included in the museum ticket. A reduced price of 2 euros exists, but the page does not say who gets it."
+        },
+        "sources": [
+          {
+            "url": "https://www.moyland.de/information/oeffnungszeiten/",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.moyland.de/information/tickets/preise/",
+            "covers": [
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q531028",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zons-old-town",
+    "name": "Zons Old Town",
+    "city": "Dormagen",
+    "category": "old_town",
+    "lat": 51.12039,
+    "lon": 6.85114,
+    "tagline": "A walled medieval toll town beside the Rhine",
+    "summary": "In the 14th century the Archbishop of Cologne built this little fortress to collect tolls from Rhine ships. The walls, towers, windmill and narrow lanes are still here, with a small museum in the castle grounds.",
+    "attractions": [
+      {
+        "id": "zons-walls-and-lanes",
+        "name": "Town walls, towers and lanes",
+        "lat": 51.11991,
+        "lon": 6.85113,
+        "interests": [
+          "history",
+          "architecture",
+          "views"
+        ],
+        "indoor": false,
+        "visit_minutes": 75,
+        "summary": "Walk along the walls past the Rhine Tower of 1388, the round Juddeturm and the old windmill, then out to the river meadows.",
+        "opening": {
+          "status": "always",
+          "note": "You see the towers and the mill from outside."
+        },
+        "price": {
+          "status": "free",
+          "note": ""
+        },
+        "sources": [
+          {
+            "url": "https://www.swd-dormagen.de/tourismus/zons-stadt-zons",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q1011860",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "zons-kreismuseum",
+        "name": "Kreismuseum Zons",
+        "lat": 51.12039,
+        "lon": 6.85114,
+        "interests": [
+          "art",
+          "history"
+        ],
+        "indoor": true,
+        "visit_minutes": 60,
+        "summary": "Applied art in the castle grounds, known for a large collection of Art Nouveau pewter and for textile art.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-03",
+              "end": "12-22",
+              "hours": {
+                "tue": [
+                  [
+                    "14:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "14:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "14:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "14:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [
+            [
+              "2026-12-23",
+              "2027-01-02"
+            ]
+          ],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "Closed on Mondays. Opens at 11:00 on public holidays. Special hours at Christmas are announced each year. The page does not mention carnival."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 400,
+          "student_cents": 150,
+          "note": "Reduced price for students up to 27 years."
+        },
+        "sources": [
+          {
+            "url": "https://www.rhein-kreis-neuss.de/de/freizeit-kultur/kreismuseum-zons/ueber-das-kreismuseum-zons/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.rhein-kreis-neuss.de/de/freizeit-kultur/kreismuseum-zons/aktuell/",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q1787731",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "neanderthal-valley",
+    "name": "Neanderthal Museum and Valley",
+    "city": "Mettmann",
+    "category": "museum",
+    "lat": 51.22678,
+    "lon": 6.95106,
+    "tagline": "Meet your Ice Age relatives where they were found",
+    "summary": "In 1856 workers in this small valley found the bones that gave the Neanderthals their name. See the story in a spiral-shaped museum, climb the tower at the place of the discovery and walk an art trail by the river.",
+    "attractions": [
+      {
+        "id": "neanderthal-museum",
+        "name": "Neanderthal Museum",
+        "lat": 51.22678,
+        "lon": 6.95106,
+        "interests": [
+          "science",
+          "history",
+          "architecture"
+        ],
+        "indoor": true,
+        "visit_minutes": 120,
+        "summary": "Four million years of human history with lifelike figures, tools and hands-on stations on one long rising ramp.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "01-01",
+              "hours": {
+                "mon": [
+                  [
+                    "13:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "13:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "13:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "13:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "13:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "13:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "13:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "12-27",
+              "end": "01-06",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "03-29",
+              "end": "03-29",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31"
+          ],
+          "closed_periods": [],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "Also open on Mondays in the NRW school holidays, for example until 6 January and from 22 March to 3 April 2027, and on public holidays. On New Year's Day only from 13:00."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 1400,
+          "student_cents": 1100,
+          "note": "Includes the discovery site with the tower and the special exhibition."
+        },
+        "sources": [
+          {
+            "url": "https://www.neanderthal.de/de/dein-besuch",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.schulministerium.nrw/ferienordnung-fuer-nordrhein-westfalen-fuer-die-schuljahre-bis-202930",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q464416",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "neanderthal-discovery-site",
+        "name": "Discovery site and Höhlenblick tower",
+        "lat": 51.2275,
+        "lon": 6.94556,
+        "interests": [
+          "history",
+          "views",
+          "unusual",
+          "architecture"
+        ],
+        "indoor": false,
+        "visit_minutes": 45,
+        "summary": "A 22-metre tower with gentle ramps stands where the famous cave once was. Viewers show you the valley of the past.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "01-01",
+              "hours": {
+                "mon": [
+                  [
+                    "13:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "13:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "13:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "13:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "13:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "13:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "13:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "12-27",
+              "end": "01-06",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "03-29",
+              "end": "03-29",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31"
+          ],
+          "closed_periods": [],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "About 400 metres from the museum. Also open on Mondays in the NRW school holidays, for example until 6 January and from 22 March to 3 April 2027, and on public holidays. On New Year's Day only from 13:00."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 450,
+          "note": "Ticket for the tower only. It is already included in the museum ticket. Reduced price 3.60 euros, but the page does not name students for this ticket."
+        },
+        "sources": [
+          {
+            "url": "https://www.neanderthal.de/de/unser-museum/erlebniswelt-neandertal/fundstelle-erlebnisturm",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.neanderthal.de/de/dein-besuch",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q6420219",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "neanderthal-art-trail",
+        "name": "Art trail and Ice Age animal park",
+        "lat": 51.22361,
+        "lon": 6.95444,
+        "interests": [
+          "nature",
+          "hiking",
+          "art",
+          "unusual"
+        ],
+        "indoor": false,
+        "visit_minutes": 75,
+        "summary": "A 1.2-kilometre trail with artworks along the Düssel leads to wide fields with bison, wild horses and aurochs-like cattle.",
+        "opening": {
+          "status": "always",
+          "note": "The museum says the trail can be visited at any time of day. Some of the artworks are gone. Animals are not always in sight."
+        },
+        "price": {
+          "status": "free",
+          "note": ""
+        },
+        "sources": [
+          {
+            "url": "https://www.neanderthal.de/de/unser-museum/erlebniswelt-neandertal/kunstweg",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.neanderthal.de/de/unser-museum/erlebniswelt-neandertal",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.neanderthal.de/de/unser-museum/erlebniswelt-neandertal/eiszeitliches-wildgehege",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q1321058",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "duesseldorf-benrath",
+    "name": "Schloss Benrath",
+    "city": "Düsseldorf",
+    "category": "castle",
+    "lat": 51.16083,
+    "lon": 6.87,
+    "tagline": "A pink pleasure palace with a park down to the Rhine",
+    "summary": "This summer palace of the 1700s looks small but hides about 80 rooms. Behind it, long straight paths, ponds and old woods lead to the Rhine. The museums are closed until 7 January 2027, the park stays open.",
+    "attractions": [
+      {
+        "id": "benrath-palace-museums",
+        "name": "Benrath Palace and its museums",
+        "lat": 51.16083,
+        "lon": 6.87,
+        "interests": [
+          "architecture",
+          "history",
+          "art",
+          "nature"
+        ],
+        "indoor": true,
+        "visit_minutes": 120,
+        "summary": "One ticket for the elegant main building, a museum about 2,500 years of garden art and a small natural history museum.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-08",
+              "end": "12-20",
+              "hours": {
+                "mon": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "14:00",
+                    "17:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [
+            [
+              "2026-12-21",
+              "2027-01-07"
+            ]
+          ],
+          "holidays": "unknown",
+          "last_admission_minutes": 30,
+          "note": "Closed on Wednesdays and Thursdays. Tickets are for a time slot and the last slot ends at 16:30. The upper floor of the main building is open only on guided tours. Holidays and carnival are not mentioned."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 1400,
+          "student_cents": 1000,
+          "note": "Online price, students up to 30 years. The shop lists 15 euros and 11 euros for tickets bought on site."
+        },
+        "sources": [
+          {
+            "url": "https://www.schloss-benrath.de/en/visitor-information",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.schloss-benrath.de/besucherinformation",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://tickets.schloss-benrath.de/event/einlass-11-00-12-30-uhr-1cwz24",
+            "covers": [
+              "price",
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q455965",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "benrath-palace-park",
+        "name": "Benrath palace park",
+        "lat": 51.16083,
+        "lon": 6.87,
+        "interests": [
+          "nature",
+          "architecture",
+          "water"
+        ],
+        "indoor": false,
+        "visit_minutes": 75,
+        "summary": "Ponds, formal gardens and a star-shaped network of woodland paths, home to more than 80 kinds of birds.",
+        "opening": {
+          "status": "always",
+          "note": "The forecourt is closed at night from 22:00 to 6:00. A ticketed light show, Die leuchtenden Gärten, fills part of the gardens on many evenings until 17 January 2027."
+        },
+        "price": {
+          "status": "free",
+          "note": ""
+        },
+        "sources": [
+          {
+            "url": "https://www.schloss-benrath.de/schlosspark",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.schloss-benrath.de/en/visitor-information",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q455965",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "duesseldorf-old-town-art",
+    "name": "Düsseldorf Old Town and Art",
+    "city": "Düsseldorf",
+    "category": "culture",
+    "lat": 51.22692,
+    "lon": 6.77138,
+    "tagline": "Picasso and Klee, then Altbier and the wide Rhine",
+    "summary": "Düsseldorf's old town squeezes breweries, churches and small squares between two great museums of modern art and the river. When the pictures blur, walk along the Rhine promenade and watch the ships.",
+    "attractions": [
+      {
+        "id": "duesseldorf-k20",
+        "name": "K20 at Grabbeplatz",
+        "lat": 51.22722,
+        "lon": 6.77556,
+        "interests": [
+          "art",
+          "architecture"
+        ],
+        "indoor": true,
+        "visit_minutes": 105,
+        "summary": "Behind a curved black stone front hang Picasso, Matisse, Kandinsky, Pollock and a large group of works by Paul Klee.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "03-29",
+              "end": "03-29",
+              "hours": {
+                "mon": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "05-17",
+              "end": "05-17",
+              "hours": {
+                "mon": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31"
+          ],
+          "closed_periods": [
+            [
+              "2027-02-04",
+              "2027-02-04"
+            ],
+            [
+              "2027-02-08",
+              "2027-02-08"
+            ]
+          ],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "Open until 22:00 on the first Wednesday of the month, with free entry from 18:00. Also open on Mondays that are public holidays, but not on Carnival Monday."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 1000,
+          "student_cents": 500,
+          "note": "Price for the collection. Students from 18 years pay 5 euros. The Franz Marc exhibition, until 24 January 2027, needs a time-slot ticket for 17 euros, reduced 15 euros."
+        },
+        "sources": [
+          {
+            "url": "https://www.kunstsammlung.de/de/visit/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.kunstsammlung.de/de/exhibitions/franz-marc-2026",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q548427",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "duesseldorf-old-town-rhine-promenade",
+        "name": "Old town and Rhine promenade",
+        "lat": 51.22692,
+        "lon": 6.77138,
+        "interests": [
+          "history",
+          "water",
+          "views",
+          "architecture"
+        ],
+        "indoor": false,
+        "visit_minutes": 75,
+        "summary": "From Burgplatz with its lone castle tower, stroll past St Lambertus and its twisted spire, then along the river.",
+        "opening": {
+          "status": "always",
+          "note": ""
+        },
+        "price": {
+          "status": "free",
+          "note": ""
+        },
+        "sources": [
+          {
+            "url": "https://www.visitduesseldorf.de/attraktionen/rheinuferpromenade-225de1c16d",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.duesseldorf-tourismus.de/erleben/sehenswertes/altstadt",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q201537",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "duesseldorf-k21",
+        "name": "K21 in the Ständehaus",
+        "lat": 51.21667,
+        "lon": 6.77389,
+        "interests": [
+          "art",
+          "architecture",
+          "unusual"
+        ],
+        "indoor": true,
+        "visit_minutes": 90,
+        "summary": "Art of today in the old state parliament, under a giant glass dome. It is about 20 minutes on foot from the old town.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "03-29",
+              "end": "03-29",
+              "hours": {
+                "mon": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "05-17",
+              "end": "05-17",
+              "hours": {
+                "mon": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31"
+          ],
+          "closed_periods": [
+            [
+              "2027-02-04",
+              "2027-02-04"
+            ],
+            [
+              "2027-02-08",
+              "2027-02-08"
+            ]
+          ],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "Open until 22:00 on the first Wednesday of the month, with free entry from 18:00. Also open on Mondays that are public holidays, but not on Carnival Monday."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 900,
+          "student_cents": 500,
+          "note": "Price for the collection. With the current exhibition 15 euros, reduced 13 euros. Students from 18 years pay 5 euros."
+        },
+        "sources": [
+          {
+            "url": "https://www.kunstsammlung.de/de/visit/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q131673648",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aachen-charlemagne",
+    "name": "Aachen: Charlemagne's City",
+    "city": "Aachen",
+    "category": "old_town",
+    "lat": 50.77469,
+    "lon": 6.08389,
+    "tagline": "Stand where Charlemagne prayed and kings were crowned",
+    "summary": "Around 800 this was the centre of an empire. Charlemagne's golden chapel still stands, his treasures lie next door, and the town hall grew on the ruins of his palace. Hot springs and gingerbread shops fill the lanes between.",
+    "attractions": [
+      {
+        "id": "aachen-cathedral",
+        "name": "Aachen Cathedral",
+        "lat": 50.77469,
+        "lon": 6.08389,
+        "interests": [
+          "history",
+          "architecture",
+          "art"
+        ],
+        "indoor": true,
+        "visit_minutes": 45,
+        "summary": "Charlemagne's eight-sided chapel glitters with mosaics. Behind it, a tall Gothic choir with glass walls holds his shrine.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-06",
+              "end": "01-06",
+              "hours": {
+                "mon": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:30",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "19:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "19:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "13:00",
+                    "17:30"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "01-08",
+              "end": "01-08",
+              "hours": {
+                "mon": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "13:30"
+                  ],
+                  [
+                    "15:30",
+                    "19:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "19:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "13:00",
+                    "17:30"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "01-10",
+              "end": "01-10",
+              "hours": {
+                "mon": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "19:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "19:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "13:00",
+                    "17:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "01-15",
+              "end": "01-15",
+              "hours": {
+                "mon": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "17:30"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "19:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "13:00",
+                    "17:30"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "01-31",
+              "end": "01-31",
+              "hours": {
+                "mon": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "19:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "19:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "12:00",
+                    "14:30"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "12-31",
+              "end": "12-31",
+              "hours": {
+                "mon": [
+                  [
+                    "11:00",
+                    "16:30"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "11:00",
+                    "16:30"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "16:30"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "16:30"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "16:30"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "16:30"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "16:30"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "12-27",
+              "end": "12-23",
+              "hours": {
+                "mon": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "19:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "19:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "13:00",
+                    "17:30"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [],
+          "holidays": "unknown",
+          "last_admission_minutes": 15,
+          "note": "Hours for sightseeing. On 1 January 2027 open 13:00 to 16:30, on other holidays usually 13:00 to 17:30. On Saturdays with a wedding only from 13:00. Special hours are posted every month, so check them for carnival and Easter."
+        },
+        "price": {
+          "status": "free",
+          "note": "Guided tours cost 8.50 euros, students 4.50 euros."
+        },
+        "sources": [
+          {
+            "url": "https://www.aachenerdom.de/oeffnungszeiten/",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.aachenerdom.de/ort-der-besichtigung/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.aachener-domschatz.de/ihr-besuch-bei-uns/oeffnungszeiten/",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q5908",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "aachen-cathedral-treasury",
+        "name": "Cathedral Treasury",
+        "lat": 50.77504,
+        "lon": 6.08282,
+        "interests": [
+          "history",
+          "art"
+        ],
+        "indoor": true,
+        "visit_minutes": 60,
+        "summary": "One of Europe's great church treasures, with a golden bust of Charlemagne, a jewelled cross and a carved Roman coffin.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "03-31",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "14:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "04-01",
+              "end": "12-31",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "14:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "01-01",
+            "12-24",
+            "12-25",
+            "12-26",
+            "12-31"
+          ],
+          "closed_periods": [
+            [
+              "2027-02-04",
+              "2027-02-04"
+            ],
+            [
+              "2027-02-07",
+              "2027-02-08"
+            ],
+            [
+              "2027-03-26",
+              "2027-03-26"
+            ]
+          ],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "Closed on Good Friday."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 800,
+          "student_cents": 400,
+          "note": "Reduced price for students up to 27 years. Tickets are sold on site only."
+        },
+        "sources": [
+          {
+            "url": "https://www.aachener-domschatz.de/ihr-besuch-bei-uns/oeffnungszeiten/",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.aachener-domschatz.de/ihr-besuch-bei-uns/preise/",
+            "covers": [
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q15106167",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "aachen-centre-charlemagne",
+        "name": "Centre Charlemagne",
+        "lat": 50.77579,
+        "lon": 6.08296,
+        "interests": [
+          "history"
+        ],
+        "indoor": true,
+        "visit_minutes": 75,
+        "summary": "The modern city museum explains Aachen from hot springs and Romans to Charlemagne, spa guests and today.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31"
+          ],
+          "closed_periods": [
+            [
+              "2027-02-04",
+              "2027-02-09"
+            ]
+          ],
+          "holidays": "unknown",
+          "last_admission_minutes": 0,
+          "note": "The museum closes for carnival without naming the days. We block 4 to 9 February 2027 to be safe. New Year's Day is not mentioned. Open on Good Friday, closed on Easter Monday."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 1000,
+          "student_cents": 600,
+          "note": "Student price from 21 years. Visitors up to 21 years from outside the Aachen region pay 4 euros."
+        },
+        "sources": [
+          {
+            "url": "https://centre-charlemagne.eu/besuch/offnungszeiten-und-eintrittspreise/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q17278003",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "aachen-town-hall",
+        "name": "Aachen Town Hall",
+        "lat": 50.7761,
+        "lon": 6.08377,
+        "interests": [
+          "history",
+          "architecture",
+          "art"
+        ],
+        "indoor": true,
+        "visit_minutes": 60,
+        "summary": "A Gothic town hall built on Charlemagne's palace. The coronation hall upstairs has large wall paintings of his life.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-02",
+              "end": "02-03",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "02-10",
+              "end": "12-23",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [],
+          "holidays": "unknown",
+          "last_admission_minutes": 0,
+          "note": "Still a working town hall, so rooms can be closed for events. Hours from 24 December to 1 January, on the carnival days and on public holidays were not confirmed."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 1000,
+          "student_cents": 600,
+          "note": "Student price from 21 years."
+        },
+        "sources": [
+          {
+            "url": "https://rathaus-aachen.de/besuch/besucherinformationen/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.aachen-tourismus.de/aachen-entdecken/details/poi/aachener-rathaus/",
+            "covers": [
+              "price",
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q300747",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "xanten-romans-and-cathedral",
+    "name": "Xanten",
+    "city": "Xanten",
+    "category": "old_town",
+    "lat": 51.66222,
+    "lon": 6.45389,
+    "tagline": "Romans, a dragon slayer and a cathedral in a tiny town",
+    "summary": "Xanten grew beside a large Roman city on the Lower Rhine. Temples and an arena have been rebuilt on the old site. The small centre adds a Gothic cathedral, its treasure and a museum about Siegfried the dragon slayer.",
+    "attractions": [
+      {
+        "id": "xanten-archaeological-park",
+        "name": "Archaeological Park and RömerMuseum",
+        "lat": 51.667,
+        "lon": 6.451,
+        "interests": [
+          "history",
+          "architecture",
+          "unusual"
+        ],
+        "indoor": false,
+        "visit_minutes": 180,
+        "summary": "Walk through a Roman city with a rebuilt temple, arena and inn. The museum shows finds above the old city baths.",
+        "opening": {
+          "status": "unknown",
+          "note": "The museum's website was switched off on 26 December 2026 for IT security reasons. It should return on 28 December at 8:00, so check it then."
+        },
+        "price": {
+          "status": "unknown",
+          "note": "The museum's website was switched off on 26 December 2026 for IT security reasons. It should return on 28 December at 8:00, so check it then."
+        },
+        "sources": [
+          {
+            "url": "https://www.xanten.de/tourismus-freizeit/sehenswertes-museen/apx-und-roemermuseum",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q316385",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "xanten-cathedral",
+        "name": "Xanten Cathedral",
+        "lat": 51.66222,
+        "lon": 6.45389,
+        "interests": [
+          "architecture",
+          "history",
+          "art"
+        ],
+        "indoor": true,
+        "visit_minutes": 45,
+        "summary": "The twin towers of St Viktor rise over the whole town. Inside are carved altars and a crypt that remembers Nazi victims.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "03-01",
+              "end": "10-31",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "12:30",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "11-01",
+              "end": "12-23",
+              "hours": {
+                "mon": [
+                  [
+                    "12:00",
+                    "17:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "12:00",
+                    "17:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "12:00",
+                    "17:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "12:00",
+                    "17:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "12:00",
+                    "17:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "12:30",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "01-02",
+              "end": "02-29",
+              "hours": {
+                "mon": [
+                  [
+                    "12:00",
+                    "17:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "12:00",
+                    "17:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "12:00",
+                    "17:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "12:00",
+                    "17:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "12:00",
+                    "17:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "12:30",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [],
+          "holidays": "unknown",
+          "last_admission_minutes": 0,
+          "note": "For winter weekdays the parish says 10:00 to 17:00, the cathedral building society says 12:00 to 17:00. We use the shorter hours. No visits during services. Hours from 24 December to 1 January were not confirmed."
+        },
+        "price": {
+          "status": "unknown",
+          "note": "The pages give no information about an entrance fee."
+        },
+        "sources": [
+          {
+            "url": "https://www.sankt-viktor-xanten.de/wallfahrer-gaeste/st-viktor-dom",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://xantener-dombauverein.de/dom",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q566680",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "xanten-stiftsmuseum",
+        "name": "StiftsMuseum Xanten",
+        "lat": 51.6627,
+        "lon": 6.45276,
+        "interests": [
+          "art",
+          "history"
+        ],
+        "indoor": true,
+        "visit_minutes": 60,
+        "summary": "The cathedral's treasure in the old monastery buildings: gold, ivory, rare textiles and manuscripts from 1,500 years.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "01-01",
+            "12-24",
+            "12-25",
+            "12-31"
+          ],
+          "closed_periods": [
+            [
+              "2027-03-26",
+              "2027-03-26"
+            ]
+          ],
+          "holidays": "unknown",
+          "last_admission_minutes": 0,
+          "note": "On public holidays 11:00 to 18:00. Closed on Mondays and Good Friday."
+        },
+        "price": {
+          "status": "unknown",
+          "note": "We found no price on the museum's website."
+        },
+        "sources": [
+          {
+            "url": "https://www.stiftsmuseum-xanten.de/",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q15130510",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "xanten-siegfriedmuseum",
+        "name": "SiegfriedMuseum",
+        "lat": 51.6615,
+        "lon": 6.45254,
+        "interests": [
+          "history",
+          "unusual",
+          "art"
+        ],
+        "indoor": true,
+        "visit_minutes": 60,
+        "summary": "How one medieval poem about Siegfried, a dragon and revenge was read, painted and misused over 600 years.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "02-29",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "16:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "16:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "16:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "16:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "16:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "16:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "03-01",
+              "end": "12-31",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "01-01",
+            "12-24",
+            "12-25",
+            "12-26",
+            "12-31"
+          ],
+          "closed_periods": [
+            [
+              "2027-02-04",
+              "2027-02-04"
+            ],
+            [
+              "2027-02-07",
+              "2027-02-08"
+            ],
+            [
+              "2027-03-07",
+              "2027-03-07"
+            ],
+            [
+              "2027-03-14",
+              "2027-03-14"
+            ],
+            [
+              "2027-05-27",
+              "2027-05-31"
+            ]
+          ],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "In 2027 closed on all Sundays from January to 14 March. Also closed during the town fair in late May. Winter hours can change every year."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 500,
+          "note": "Reduced price 4 euros. The page does not say who qualifies."
+        },
+        "sources": [
+          {
+            "url": "https://www.siegfriedmuseum-xanten.de/aktuelles/",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.siegfriedmuseum-xanten.de/",
+            "covers": [
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.xanten.de/tourismus-freizeit/sehenswertes-museen/siegfriedmuseum-xanten",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q76635227",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "neuss-insel-hombroich",
+    "name": "Museum Insel Hombroich",
+    "city": "Neuss",
+    "category": "unusual",
+    "lat": 51.14741,
+    "lon": 6.65875,
+    "tagline": "Art without labels in a wild river meadow",
+    "summary": "Brick pavilions stand like sculptures in a wet, green landscape. There are no labels, no guards and only daylight. A walk of about 20 minutes leads on to a former rocket base that now belongs to artists.",
+    "attractions": [
+      {
+        "id": "hombroich-museum-island",
+        "name": "Museum Insel Hombroich",
+        "lat": 51.14741,
+        "lon": 6.65875,
+        "interests": [
+          "art",
+          "nature",
+          "architecture",
+          "unusual"
+        ],
+        "indoor": false,
+        "visit_minutes": 150,
+        "summary": "Khmer heads, Rembrandt prints and modern art share walk-in brick pavilions, spread over 21 hectares of park.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "10-01",
+              "end": "03-31",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "04-01",
+              "end": "09-30",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "19:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "19:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "19:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "19:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "19:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "19:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "19:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "01-01",
+            "12-24",
+            "12-25",
+            "12-31"
+          ],
+          "closed_periods": [],
+          "holidays": "normal",
+          "last_admission_minutes": 60,
+          "note": "The pavilions have daylight only, so come early in winter. The Hohe Galerie is closed for renovation. In storms the park can close."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 1900,
+          "student_cents": 1000,
+          "note": "A simple buffet in the cafeteria is a gift to visitors. The Hombroich ticket for all houses costs 29 euros, reduced 18 euros."
+        },
+        "sources": [
+          {
+            "url": "https://www.inselhombroich.de/de/besuch/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.inselhombroich.de/de/besuch/buchen/ermaessigungen/",
+            "covers": [
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q10862311",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "hombroich-rocket-station",
+        "name": "Raketenstation Hombroich",
+        "lat": 51.15273,
+        "lon": 6.64316,
+        "interests": [
+          "architecture",
+          "art",
+          "unusual",
+          "history"
+        ],
+        "indoor": false,
+        "visit_minutes": 45,
+        "summary": "A Cold War missile base turned into a place for artists, with strange towers, halls and chapels in open fields.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-02",
+              "end": "12-23",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [],
+          "holidays": "unknown",
+          "last_admission_minutes": 0,
+          "note": "Hours of the grounds. Most buildings open only for tours, events or exhibitions. Public holidays and Christmas are not mentioned."
+        },
+        "price": {
+          "status": "free",
+          "note": "Only the grounds. Exhibitions in the Siza Pavilion cost 6 euros, reduced 4 euros."
+        },
+        "sources": [
+          {
+            "url": "https://www.inselhombroich.de/de/besuch/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q2129062",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "hombroich-langen-foundation",
+        "name": "Langen Foundation",
+        "lat": 51.15238,
+        "lon": 6.64461,
+        "interests": [
+          "art",
+          "architecture"
+        ],
+        "indoor": true,
+        "visit_minutes": 75,
+        "summary": "A calm house of glass, concrete and water by the architect Tadao Ando, with Japanese art and changing exhibitions.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "03-29",
+              "end": "03-29",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "01-02",
+              "end": "12-23",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [
+            [
+              "2026-12-15",
+              "2027-01-04"
+            ]
+          ],
+          "holidays": "normal",
+          "last_admission_minutes": 30,
+          "note": "Closed on Mondays, except Easter Monday and Whit Monday. Hours between Christmas and New Year are announced each year. Carnival is not mentioned."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 1000,
+          "note": "Reduced price 7 euros. The page does not say who qualifies."
+        },
+        "sources": [
+          {
+            "url": "https://langenfoundation.de/besuch/ihr-besuch",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q830675",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  }
+]

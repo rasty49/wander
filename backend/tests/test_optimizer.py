@@ -102,7 +102,8 @@ def test_matches_brute_force_and_breaks_no_rule(seed: int) -> None:
     problem = random_problem(seed, count=2 + seed % 5)
     plan = optimize(problem)
     assert plan.status is PlanStatus.OPTIMAL
-    assert plan.objective == brute_force(problem).objective
+    best = brute_force(problem)
+    assert (plan.objective, plan.back_at_station) == (best.objective, best.back_at_station)
     assert violations(problem, plan) == []
 
 
@@ -151,3 +152,20 @@ def test_invalid_input_is_rejected() -> None:
         trip(end=1)
     with pytest.raises(ValidationError, match="negative"):
         trip(place("a"), walking=((0, -1), (1, 0)))
+
+
+def test_equally_good_plans_do_not_start_with_waiting() -> None:
+    """The park is always open, the museum opens late. Going to the park first saves an hour."""
+    park = Attraction(id="park", score=100, visit_minutes=60, opening=((0, 1440),))
+    museum = Attraction(id="museum", score=100, visit_minutes=60, opening=((660, 1020),))
+    problem = Problem(
+        attractions=(museum, park),
+        walking=((0, 5, 5), (5, 0, 5), (5, 5, 0)),
+        start=540,
+        end=1200,
+        budget_cents=0,
+        max_walking=60,
+    )
+    plan = optimize(problem)
+    assert [visit.attraction_id for visit in plan.visits] == ["park", "museum"]
+    assert plan.back_at_station == brute_force(problem).back_at_station == 725

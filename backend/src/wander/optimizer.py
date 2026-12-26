@@ -80,7 +80,11 @@ class Plan(_Model):
 
 
 def optimize(problem: Problem, *, time_limit_seconds: float = 5.0) -> Plan:
-    """Find the best plan with CP-SAT. Staying at the station is always possible."""
+    """Find the best plan with CP-SAT. Staying at the station is always possible.
+
+    Among equally good plans, the one that is finished first wins. Otherwise a day could
+    start with hours of waiting.
+    """
     model = cp_model.CpModel()
     places = range(1, len(problem.attractions) + 1)
     visited = {i: model.new_bool_var(f"visited_{i}") for i in places}
@@ -99,10 +103,11 @@ def optimize(problem: Problem, *, time_limit_seconds: float = 5.0) -> Plan:
         + [(0, 0, stay)]
     )
 
+    home = model.new_int_var(problem.start, problem.end, "home")
     for i, j, used in arcs:
         ready = problem.start if i == 0 else begins[i] + problem.attractions[i - 1].visit_minutes
         arrival = ready + problem.walking[i][j]
-        limit = problem.end if j == 0 else begins[j]
+        limit = home if j == 0 else begins[j]
         model.add(arrival <= limit).only_enforce_if(used)
 
     for i in places:
@@ -120,7 +125,9 @@ def optimize(problem: Problem, *, time_limit_seconds: float = 5.0) -> Plan:
     model.add(walking <= problem.max_walking)
     model.add(cost <= problem.budget_cents)
     reward = sum(problem.attractions[i - 1].score * visited[i] for i in places)
-    model.maximize(reward - problem.walking_penalty * walking)
+    # One point of the main goal outweighs any possible difference in the finishing time.
+    weight = problem.end - problem.start + 1
+    model.maximize(weight * (reward - problem.walking_penalty * walking) - home)
 
     solver = cp_model.CpSolver()
     solver.parameters.max_time_in_seconds = time_limit_seconds
@@ -151,7 +158,7 @@ def brute_force(problem: Problem) -> Plan:
                 plan = _schedule(problem, order, PlanStatus.OPTIMAL)
             except ValueError:
                 continue
-            if plan.objective > best.objective:
+            if (plan.objective, -plan.back_at_station) > (best.objective, -best.back_at_station):
                 best = plan
     return best
 

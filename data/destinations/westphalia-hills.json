@@ -1,0 +1,3708 @@
+[
+  {
+    "id": "muenster-old-town",
+    "name": "Münster old town",
+    "city": "Münster",
+    "category": "old_town",
+    "lat": 51.96222,
+    "lon": 7.62806,
+    "tagline": "Gabled arcades, a huge cathedral and Picasso around the corner",
+    "summary": "Münster packs a lot into a few streets. Stroll under the arcades of the Prinzipalmarkt, step into the cathedral, then choose between a thousand years of art and a museum devoted to Picasso. Everything is a few minutes apart.",
+    "attractions": [
+      {
+        "id": "muenster-prinzipalmarkt",
+        "name": "Prinzipalmarkt",
+        "lat": 51.96222,
+        "lon": 7.62806,
+        "interests": [
+          "history",
+          "architecture"
+        ],
+        "indoor": false,
+        "visit_minutes": 40,
+        "summary": "The city's grandest street: tall gabled houses over covered arcades, with the historic town hall and St Lambert's church at its end.",
+        "opening": {
+          "status": "always",
+          "note": "The Hall of Peace in the town hall keeps its own hours and is not included here. It is closed 24 to 26 December 2026, 31 December 2026 and 1 January 2027."
+        },
+        "price": {
+          "status": "free",
+          "note": "Public street. The Hall of Peace in the town hall is not included."
+        },
+        "sources": [
+          {
+            "url": "https://www.stadt-muenster.de/tourismus/sehenswertes/altstadt/prinzipalmarkt",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.stadt-muenster.de/tourismus/sehenswertes/altstadt/rathaus-stadtweinhaus",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q316814",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "muenster-cathedral",
+        "name": "St Paul's Cathedral",
+        "lat": 51.96306,
+        "lon": 7.62556,
+        "interests": [
+          "history",
+          "architecture",
+          "art"
+        ],
+        "indoor": true,
+        "visit_minutes": 40,
+        "summary": "A massive medieval cathedral with two towers. Inside, look for the famous astronomical clock.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "mon": [
+                  [
+                    "06:30",
+                    "19:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "06:30",
+                    "19:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "06:30",
+                    "19:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "06:30",
+                    "19:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "06:30",
+                    "19:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "06:30",
+                    "19:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "06:30",
+                    "19:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "Visits are limited during church services."
+        },
+        "price": {
+          "status": "unknown",
+          "note": "The cathedral's website does not mention an entrance fee, but does not say that entry is free either."
+        },
+        "sources": [
+          {
+            "url": "https://www.paulusdom.de/domordnung",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q708532",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "muenster-lwl-museum",
+        "name": "LWL-Museum für Kunst und Kultur",
+        "lat": 51.96194,
+        "lon": 7.62444,
+        "interests": [
+          "art",
+          "history"
+        ],
+        "indoor": true,
+        "visit_minutes": 120,
+        "summary": "A bright modern building with art from the Middle Ages to today, right beside the cathedral.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31"
+          ],
+          "closed_periods": [],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "Open until 24:00 on the second Friday of each month. Also open on public holidays that fall on a Monday."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 1000,
+          "student_cents": 500,
+          "note": "Permanent collection. Student price up to age 30 with a student card. With the exhibition 'Reiselustig' 13.00 euros, reduced 6.50 euros. Free from 18:00 on the second Friday of the month."
+        },
+        "sources": [
+          {
+            "url": "https://www.lwl-museum-kunst-kultur.de/de/besuch/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q1798475",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "muenster-picasso-museum",
+        "name": "Kunstmuseum Pablo Picasso Münster",
+        "lat": 51.96021,
+        "lon": 7.62635,
+        "interests": [
+          "art"
+        ],
+        "indoor": true,
+        "visit_minutes": 75,
+        "summary": "A museum built around Picasso's prints. It shows changing exhibitions on him and artists of his time.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "02-21",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "03-06",
+              "end": "05-17",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "06-05",
+              "end": "09-19",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "10-02",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "10-03",
+            "12-24",
+            "12-25",
+            "12-31",
+            "01-01"
+          ],
+          "closed_periods": [],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "Only changing exhibitions are shown. Between the announced 2027 exhibitions (22 February to 5 March, 18 May to 4 June, 20 September to 1 October) we could not confirm that the museum is open. Also open on most Monday holidays."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 1200,
+          "student_cents": 1000,
+          "note": "Audio guide included. Student price up to age 25. All students pay 6.00 euros on Tuesdays."
+        },
+        "sources": [
+          {
+            "url": "https://www.kunstmuseum-picasso-muenster.de/museum",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.kunstmuseum-picasso-muenster.de/ausstellungen/vorschau",
+            "covers": [
+              "opening",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q1792550",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "burg-vischering",
+    "name": "Burg Vischering and Lüdinghausen",
+    "city": "Lüdinghausen",
+    "category": "castle",
+    "lat": 51.77606,
+    "lon": 7.44306,
+    "tagline": "A fairy-tale moated castle, with a second one down the road",
+    "summary": "Burg Vischering rises straight out of its moat and is one of the prettiest castles in the Münsterland. Inside is a museum about castle life. A short walk takes you to the town's second castle and its park.",
+    "attractions": [
+      {
+        "id": "burg-vischering-museum",
+        "name": "Burg Vischering",
+        "lat": 51.77606,
+        "lon": 7.44306,
+        "interests": [
+          "history",
+          "architecture"
+        ],
+        "indoor": true,
+        "visit_minutes": 100,
+        "summary": "Cross the bridges to the ring-shaped main castle and explore its rooms and exhibitions, then the outer castle.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "01-01",
+              "hours": {
+                "mon": [
+                  [
+                    "13:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "13:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "13:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "13:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "13:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "13:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "13:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "01-02",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31"
+          ],
+          "closed_periods": [],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "On 1 January open from 13:00. On 31 December only a concert takes place. Also open on public holidays that fall on a Monday."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 750,
+          "student_cents": 500,
+          "note": "Combined ticket for the main and outer castle. Outer castle only: 3.50 euros, students 2.00 euros."
+        },
+        "sources": [
+          {
+            "url": "https://burg-vischering.de/besucherinfos/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q449031",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "burg-luedinghausen-outside",
+        "name": "Burg Lüdinghausen and its park",
+        "lat": 51.77167,
+        "lon": 7.43972,
+        "interests": [
+          "architecture",
+          "history"
+        ],
+        "indoor": false,
+        "visit_minutes": 35,
+        "summary": "A castle in Renaissance style in the middle of town. Walk around the moat and through the small park.",
+        "opening": {
+          "status": "always",
+          "note": "Only the outside is always open. The rooms inside have set hours that the city's page does not name."
+        },
+        "price": {
+          "status": "free",
+          "note": "Outside only."
+        },
+        "sources": [
+          {
+            "url": "https://www.luedinghausen.de/tourismus-freizeit/sehenswertes/burg-luedinghausen.html",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q1013051",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "haltern-roman-museum",
+    "name": "Roman Museum Haltern",
+    "city": "Haltern am See",
+    "category": "museum",
+    "lat": 51.73947,
+    "lon": 7.17052,
+    "tagline": "Meet the legions that marched through Westphalia",
+    "summary": "Two thousand years ago Haltern was a big Roman military base. The museum stands on the original site and shows what the soldiers left behind. In the warm months you can also explore a rebuilt piece of the camp wall.",
+    "attractions": [
+      {
+        "id": "lwl-roemermuseum",
+        "name": "LWL-Römermuseum",
+        "lat": 51.73947,
+        "lon": 7.17052,
+        "interests": [
+          "history"
+        ],
+        "indoor": true,
+        "visit_minutes": 100,
+        "summary": "Finds from the Roman camps on the river Lippe, shown on the spot where the legions once lived.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "09:00",
+                    "17:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "09:00",
+                    "17:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "09:00",
+                    "17:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "09:00",
+                    "17:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31",
+            "01-01"
+          ],
+          "closed_periods": [],
+          "holidays": "unknown",
+          "last_admission_minutes": 0,
+          "note": "On public holidays the museum is open from 10:00 to 18:00, also on weekdays. The outdoor Roman building site is open from 29 March to 1 November."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 700,
+          "student_cents": 350,
+          "note": "Student price up to age 30 with proof. Free on 26, 27, 29 and 30 December 2026, 23 May and 12 September 2027."
+        },
+        "sources": [
+          {
+            "url": "https://www.lwl-roemermuseum-haltern.de/de/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q1798479",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "halterner-stausee",
+    "name": "Haltern lake",
+    "city": "Haltern am See",
+    "category": "lake",
+    "lat": 51.74107,
+    "lon": 7.21188,
+    "tagline": "A long, easy loop between pine woods and water",
+    "summary": "This reservoir gives drinking water to the Ruhr area and fresh air to its people. The shortest loop is about nine kilometres, with viewpoints and benches on the way. In summer there are boats and a long sandy beach.",
+    "attractions": [
+      {
+        "id": "halterner-stausee-loop",
+        "name": "Walk around the lake",
+        "lat": 51.74107,
+        "lon": 7.21188,
+        "interests": [
+          "hiking",
+          "nature",
+          "water",
+          "views"
+        ],
+        "indoor": false,
+        "visit_minutes": 150,
+        "summary": "A lakeside loop of about nine kilometres with places to stop and look at the water. You can turn back at any point.",
+        "opening": {
+          "status": "always",
+          "note": "The path has no opening hours. The beach and boat hire are summer offers with their own hours."
+        },
+        "price": {
+          "status": "free",
+          "note": "The path is free. The beach and boat hire are not included."
+        },
+        "sources": [
+          {
+            "url": "https://www.ruhr-tourismus.de/en/poi/halterner-stausee/",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.openstreetmap.org/node/2973672274",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "soest-old-town",
+    "name": "Soest old town",
+    "city": "Soest",
+    "category": "old_town",
+    "lat": 51.57247,
+    "lon": 8.10604,
+    "tagline": "Green stone churches inside a walkable medieval wall",
+    "summary": "Soest was a rich trading town and still looks the part. Its churches are built from green sandstone, more than 600 old buildings are protected, and you can walk on top of the tree-lined town wall. Two small museums add history and modern art.",
+    "attractions": [
+      {
+        "id": "soest-town-wall",
+        "name": "Old town and town wall walk",
+        "lat": 51.57247,
+        "lon": 8.10604,
+        "interests": [
+          "history",
+          "architecture",
+          "views"
+        ],
+        "indoor": false,
+        "visit_minutes": 80,
+        "summary": "Wander past timbered houses and green church towers, then climb the old wall for a walk under the trees.",
+        "opening": {
+          "status": "always",
+          "note": "The churches have their own hours. Many are closed to visitors on Mondays."
+        },
+        "price": {
+          "status": "free",
+          "note": "Streets and wall only."
+        },
+        "sources": [
+          {
+            "url": "https://www.so-ist-soest.de/de/tourismus/sehenswertes/sehenswuerdigkeiten/wallmauer.php",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.so-ist-soest.de/de/tourismus/sehenswertes/kirchen.php",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.openstreetmap.org/way/396074971",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "soest-burghofmuseum",
+        "name": "Burghofmuseum",
+        "lat": 51.56844,
+        "lon": 8.11034,
+        "interests": [
+          "history"
+        ],
+        "indoor": true,
+        "visit_minutes": 60,
+        "summary": "The town's history from early salt makers to proud Hanseatic traders, told in a historic house.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "12:00"
+                  ],
+                  [
+                    "14:00",
+                    "17:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "12:00"
+                  ],
+                  [
+                    "14:00",
+                    "17:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "12:00"
+                  ],
+                  [
+                    "14:00",
+                    "17:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "12:00"
+                  ],
+                  [
+                    "14:00",
+                    "17:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [
+            [
+              "2026-12-24",
+              "2026-12-26"
+            ],
+            [
+              "2026-12-31",
+              "2027-01-01"
+            ]
+          ],
+          "holidays": "unknown",
+          "last_admission_minutes": 0,
+          "note": "Closed for lunch from Tuesday to Friday. The city announces holiday hours year by year."
+        },
+        "price": {
+          "status": "free",
+          "note": "Audio guide 2.00 euros."
+        },
+        "sources": [
+          {
+            "url": "https://www.soest.de/bildung-kultur/kultur/museen/burghofmuseum",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.soest.de/bildung-kultur/kultur/museen",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.openstreetmap.org/way/178137437",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "soest-museum-morgner",
+        "name": "Museum Wilhelm Morgner",
+        "lat": 51.57113,
+        "lon": 8.1083,
+        "interests": [
+          "art"
+        ],
+        "indoor": true,
+        "visit_minutes": 60,
+        "summary": "Modern art beside the cathedral, with works by the Soest expressionist Wilhelm Morgner and changing shows.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "13:00",
+                    "17:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "13:00",
+                    "17:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "13:00",
+                    "19:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "13:00",
+                    "17:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [
+            [
+              "2026-12-24",
+              "2026-12-26"
+            ],
+            [
+              "2026-12-31",
+              "2027-01-01"
+            ]
+          ],
+          "holidays": "unknown",
+          "last_admission_minutes": 0,
+          "note": "The city announces holiday hours year by year."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 500,
+          "student_cents": 300,
+          "note": "Free on the first Sunday of the month. Up to 8.00 euros during major special exhibitions."
+        },
+        "sources": [
+          {
+            "url": "https://www.soest.de/bildung-kultur/kultur/museen/museum-wilhelm-morgner",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.soest.de/bildung-kultur/kultur/museen",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q1552421",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "soest-osthofentor",
+        "name": "Osthofentor museum",
+        "lat": 51.57361,
+        "lon": 8.11583,
+        "interests": [
+          "history",
+          "architecture"
+        ],
+        "indoor": true,
+        "visit_minutes": 35,
+        "summary": "The last of the old town gates. Its collection includes thousands of medieval crossbow bolts.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "11-01",
+              "end": "04-30",
+              "hours": {}
+            },
+            {
+              "start": "05-01",
+              "end": "10-31",
+              "hours": {
+                "wed": [
+                  [
+                    "14:00",
+                    "16:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "13:00",
+                    "16:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [],
+          "holidays": "unknown",
+          "last_admission_minutes": 0,
+          "note": "Closed in winter until the end of April. Summer hours are those of the 2026 season. In 2026 it was open from 11:00 to 17:00 on most public holidays."
+        },
+        "price": {
+          "status": "free",
+          "note": ""
+        },
+        "sources": [
+          {
+            "url": "https://www.soest.de/bildung-kultur/kultur/museen/osthofentormuseum",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q2035602",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "moehnesee-dam",
+    "name": "Möhnesee and its dam",
+    "city": "Möhnesee",
+    "category": "lake",
+    "lat": 51.48967,
+    "lon": 8.05925,
+    "tagline": "Walk across a mighty stone dam with a dramatic past",
+    "summary": "The dam of the Möhnesee is 40 metres high and more than a century old. British bombers broke it in 1943, and the flood killed many hundreds of people. Today you can stroll along it with the lake on one side and a deep drop on the other.",
+    "attractions": [
+      {
+        "id": "moehnesee-dam-wall",
+        "name": "Möhne dam",
+        "lat": 51.48967,
+        "lon": 8.05925,
+        "interests": [
+          "industry",
+          "history",
+          "views",
+          "water"
+        ],
+        "indoor": false,
+        "visit_minutes": 45,
+        "summary": "Walk along the top of the curved stone wall with its towers and enjoy the wide view over the lake.",
+        "opening": {
+          "status": "always",
+          "note": ""
+        },
+        "price": {
+          "status": "free",
+          "note": ""
+        },
+        "sources": [
+          {
+            "url": "https://www.moehnesee.de/de/neusta-pois/staumauer-moehnesee",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q677151",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "moehnesee-dam-loop",
+        "name": "Loop below the dam",
+        "lat": 51.48967,
+        "lon": 8.05925,
+        "interests": [
+          "hiking",
+          "nature",
+          "water",
+          "views"
+        ],
+        "indoor": false,
+        "visit_minutes": 75,
+        "summary": "An easy loop of 3.4 kilometres around the pond below the dam, where the wall looks even bigger.",
+        "opening": {
+          "status": "always",
+          "note": "Expect about 70 metres of climbing."
+        },
+        "price": {
+          "status": "free",
+          "note": "Public walk."
+        },
+        "sources": [
+          {
+            "url": "https://www.moehnesee.de/de/import/moehnesee.de/import-neusta/inhalte/neusta-touren/staumauer-moehnesee-mit-ausgleichsweiher",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q677151",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "burg-altena",
+    "name": "Burg Altena",
+    "city": "Altena",
+    "category": "castle",
+    "lat": 51.29889,
+    "lon": 7.67528,
+    "tagline": "Ride a lift through the mountain to a castle above the river",
+    "summary": "Burg Altena sits high above the Lenne valley. Walk up, or take the lift from the town centre that goes right through the rock. The castle museums and the nearby wire museum are both free.",
+    "attractions": [
+      {
+        "id": "burg-altena-museums",
+        "name": "Burg Altena castle museums",
+        "lat": 51.29889,
+        "lon": 7.67528,
+        "interests": [
+          "history",
+          "architecture",
+          "views"
+        ],
+        "indoor": true,
+        "visit_minutes": 100,
+        "summary": "Courtyards, towers and castle rooms with exhibitions on knights, daily life and the region.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "09:30",
+                    "17:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "09:30",
+                    "17:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "09:30",
+                    "17:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "09:30",
+                    "17:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31",
+            "01-01"
+          ],
+          "closed_periods": [],
+          "holidays": "unknown",
+          "last_admission_minutes": 0,
+          "note": "On public holidays open from 11:00 to 18:00, also on Mondays."
+        },
+        "price": {
+          "status": "free",
+          "note": "Donation welcome. Event tickets are needed at the medieval festival on the first weekend of August and at the winter event on the first Advent weekend."
+        },
+        "sources": [
+          {
+            "url": "https://www.burg-altena.de/informationen/oeffnungszeiten-preise",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q1010748",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "altena-erlebnisaufzug",
+        "name": "Erlebnisaufzug (castle lift)",
+        "lat": 51.29949,
+        "lon": 7.67383,
+        "interests": [
+          "unusual",
+          "history"
+        ],
+        "indoor": true,
+        "visit_minutes": 30,
+        "summary": "Walk through a tunnel with playful scenes from local legends, then ride the lift up to the castle.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "09:00",
+                    "17:30"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "09:00",
+                    "17:30"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "09:00",
+                    "17:30"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "09:00",
+                    "17:30"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:30"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:30"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31",
+            "01-01"
+          ],
+          "closed_periods": [],
+          "holidays": "unknown",
+          "last_admission_minutes": 15,
+          "note": "The last ride is 15 minutes before closing. On public holidays open from 10:00 to 18:30, also on Mondays."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 480,
+          "student_cents": 350,
+          "note": "Student card needed. You can walk up to the castle instead."
+        },
+        "sources": [
+          {
+            "url": "https://www.burg-altena.de/erlebnisaufzug/besucherinformationen",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.openstreetmap.org/way/278661973",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "altena-drahtmuseum",
+        "name": "Deutsches Drahtmuseum",
+        "lat": 51.29466,
+        "lon": 7.67429,
+        "interests": [
+          "industry",
+          "science",
+          "unusual"
+        ],
+        "indoor": true,
+        "visit_minutes": 60,
+        "summary": "A whole museum about wire, from chain mail to bridge cables, with stations where you can try things out.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "09:30",
+                    "17:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "09:30",
+                    "17:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "09:30",
+                    "17:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "09:30",
+                    "17:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31",
+            "01-01"
+          ],
+          "closed_periods": [],
+          "holidays": "unknown",
+          "last_admission_minutes": 0,
+          "note": "On public holidays open from 11:00 to 18:00, also on Mondays. The closed days are listed for the castle museums, which share these hours."
+        },
+        "price": {
+          "status": "free",
+          "note": "Donation welcome."
+        },
+        "sources": [
+          {
+            "url": "https://www.burg-altena.de/deutsches-drahtmuseum",
+            "covers": [
+              "opening",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.burg-altena.de/informationen/oeffnungszeiten-preise",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.openstreetmap.org/node/325159736",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "attendorn-atta-cave",
+    "name": "Attendorn and the Atta cave",
+    "city": "Attendorn",
+    "category": "nature",
+    "lat": 51.12602,
+    "lon": 7.90334,
+    "tagline": "Dripstone wonders under a small Hanseatic town",
+    "summary": "Below the hills beside Attendorn lies one of Germany's best-known dripstone caves. Above ground there is a compact old town with a big Gothic church, a marked history trail and a museum in the old town hall.",
+    "attractions": [
+      {
+        "id": "atta-hoehle",
+        "name": "Atta-Höhle",
+        "lat": 51.1254,
+        "lon": 7.915,
+        "interests": [
+          "nature",
+          "science",
+          "unusual"
+        ],
+        "indoor": true,
+        "visit_minutes": 60,
+        "summary": "A guided walk past stone curtains, columns and spikes that have been growing for ages. Bring a jacket.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "01-10",
+              "hours": {
+                "mon": [
+                  [
+                    "11:00",
+                    "15:30"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "11:00",
+                    "15:30"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "15:30"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "15:30"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "15:30"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "15:30"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "15:30"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "01-11",
+              "end": "02-03",
+              "hours": {
+                "sat": [
+                  [
+                    "11:00",
+                    "15:30"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "15:30"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "02-04",
+              "end": "02-09",
+              "hours": {
+                "mon": [
+                  [
+                    "11:00",
+                    "15:30"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "11:00",
+                    "15:30"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "15:30"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "15:30"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "15:30"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "15:30"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "15:30"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "02-10",
+              "end": "03-19",
+              "hours": {
+                "sat": [
+                  [
+                    "11:00",
+                    "15:30"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "15:30"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "03-20",
+              "end": "04-30",
+              "hours": {
+                "mon": [
+                  [
+                    "10:30",
+                    "16:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:30",
+                    "16:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:30",
+                    "16:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:30",
+                    "16:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:30",
+                    "16:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:30",
+                    "16:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:30",
+                    "16:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "05-01",
+              "end": "08-29",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "16:30"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "16:30"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "16:30"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "16:30"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "16:30"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "16:30"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "16:30"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "08-30",
+              "end": "11-07",
+              "hours": {
+                "mon": [
+                  [
+                    "10:30",
+                    "16:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:30",
+                    "16:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:30",
+                    "16:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:30",
+                    "16:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:30",
+                    "16:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:30",
+                    "16:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:30",
+                    "16:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "11-08",
+              "end": "11-21",
+              "hours": {
+                "sat": [
+                  [
+                    "11:00",
+                    "15:30"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "15:30"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "11-22",
+              "end": "12-25",
+              "hours": {}
+            },
+            {
+              "start": "12-26",
+              "end": "12-31",
+              "hours": {
+                "mon": [
+                  [
+                    "11:00",
+                    "15:30"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "11:00",
+                    "15:30"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "15:30"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "15:30"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "15:30"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "15:30"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "15:30"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "Dates are those of the 2027 calendar. The closing time given here is the last admission; the tour then still takes place. The last tour only runs with at least 6 full-paying visitors (4 in 2026)."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 1500,
+          "note": "Price for 2027. 14.50 euros until the end of 2026. No student price is listed. Tickets only on site."
+        },
+        "sources": [
+          {
+            "url": "https://www.atta-hoehle.de/ihr-besuch/preise-oeffnungszeiten",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q11400",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "attendorn-suedsauerlandmuseum",
+        "name": "Südsauerlandmuseum",
+        "lat": 51.12589,
+        "lon": 7.90363,
+        "interests": [
+          "history",
+          "art"
+        ],
+        "indoor": true,
+        "visit_minutes": 60,
+        "summary": "Knights, saints, traders and fossils: the story of the region, told in the old town hall.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "15:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "13:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [
+            [
+              "2026-12-24",
+              "2026-12-28"
+            ],
+            [
+              "2026-12-31",
+              "2027-01-01"
+            ]
+          ],
+          "holidays": "unknown",
+          "last_admission_minutes": 0,
+          "note": "The museum does not state its hours on other public holidays."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 500,
+          "student_cents": 250,
+          "note": "Permanent exhibition. Special exhibitions cost more: the home page says 7.00 euros, the visitor page 6.00 euros, reduced 3.00 euros on both."
+        },
+        "sources": [
+          {
+            "url": "https://www.suedsauerlandmuseum.de/besucher-informationen/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.suedsauerlandmuseum.de/2026/11/23/das-museum-zwischen-den-feiertagen/",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q2381466",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "attendorn-history-trail",
+        "name": "Old town history trail",
+        "lat": 51.12602,
+        "lon": 7.90334,
+        "interests": [
+          "history",
+          "architecture"
+        ],
+        "indoor": false,
+        "visit_minutes": 50,
+        "summary": "Follow the signs past towers, squares and sculptures. QR codes tell you the stories behind them.",
+        "opening": {
+          "status": "always",
+          "note": ""
+        },
+        "price": {
+          "status": "free",
+          "note": "Public streets."
+        },
+        "sources": [
+          {
+            "url": "https://www.attendorn.de/Stadtinfo-Tourismus/Historischer-Stadtrundgang/",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.openstreetmap.org/way/24239240",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "freudenberg-alter-flecken",
+    "name": "Freudenberg old quarter",
+    "city": "Freudenberg",
+    "category": "old_town",
+    "lat": 50.89816,
+    "lon": 7.87423,
+    "tagline": "Row upon row of black-and-white houses, like a drawing",
+    "summary": "After a fire in 1666 Freudenberg was rebuilt to one plan, and the timbered houses still stand in neat rows. The view from the park above is a classic photo. The town museum among the houses opens on three afternoons a week.",
+    "attractions": [
+      {
+        "id": "freudenberg-old-quarter",
+        "name": "Alter Flecken",
+        "lat": 50.89816,
+        "lon": 7.87423,
+        "interests": [
+          "architecture",
+          "history"
+        ],
+        "indoor": false,
+        "visit_minutes": 45,
+        "summary": "Climb the lanes between matching timbered houses from the 17th century, all with their gables to the street.",
+        "opening": {
+          "status": "always",
+          "note": ""
+        },
+        "price": {
+          "status": "free",
+          "note": "Public streets."
+        },
+        "sources": [
+          {
+            "url": "https://www.siegen-wittgenstein.info/poi/alter-flecken-freudenberg",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.openstreetmap.org/way/43119430",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "freudenberg-photo-view",
+        "name": "Kurpark and the photo view",
+        "lat": 50.89954,
+        "lon": 7.87568,
+        "interests": [
+          "views",
+          "nature"
+        ],
+        "indoor": false,
+        "visit_minutes": 35,
+        "summary": "A hillside park with the famous view over the rows of white gables. Go early or at dusk.",
+        "opening": {
+          "status": "always",
+          "note": "The café in the park has its own hours."
+        },
+        "price": {
+          "status": "free",
+          "note": ""
+        },
+        "sources": [
+          {
+            "url": "https://www.siegen-wittgenstein.info/poi/kurpark-freudenberg",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.openstreetmap.org/node/9330360130",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "freudenberg-4fachwerk-museum",
+        "name": "4Fachwerk town museum",
+        "lat": 50.89816,
+        "lon": 7.87423,
+        "interests": [
+          "history",
+          "art"
+        ],
+        "indoor": true,
+        "visit_minutes": 50,
+        "summary": "Four floors in a timbered house: local history, changing art shows and ticking clocks made in the region.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "wed": [
+                  [
+                    "14:00",
+                    "17:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "14:00",
+                    "17:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "14:00",
+                    "17:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [
+            [
+              "2026-12-24",
+              "2026-12-26"
+            ],
+            [
+              "2026-12-31",
+              "2027-01-01"
+            ]
+          ],
+          "holidays": "unknown",
+          "last_admission_minutes": 0,
+          "note": "Open on 27 and 30 December 2026 and again from 2 January 2027. Hours on other public holidays are not stated."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 300,
+          "note": "No student price is listed."
+        },
+        "sources": [
+          {
+            "url": "https://www.4fachwerk.de/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.4fachwerk.de/category/kunstforum/",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.openstreetmap.org/way/43119430",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "freudenberg-technikmuseum",
+        "name": "Technikmuseum Freudenberg",
+        "lat": 50.90315,
+        "lon": 7.8841,
+        "interests": [
+          "industry",
+          "science"
+        ],
+        "indoor": true,
+        "visit_minutes": 75,
+        "summary": "Old machines, engines and tools, looked after by volunteers. Only open in the warmer months.",
+        "opening": {
+          "status": "unknown",
+          "closed_periods": [
+            [
+              "2026-12-26",
+              "2027-04-20"
+            ]
+          ],
+          "note": "Winter break until the end of April 2027; the exact start is not announced. Last season's hours, still to be confirmed for 2027: Wednesday 13:00 to 17:00, Sunday 10:00 to 18:00."
+        },
+        "price": {
+          "status": "unknown",
+          "note": "The museum lists 6.00 euros for adults, but says that it will update its prices before the 2027 season."
+        },
+        "sources": [
+          {
+            "url": "https://technikmuseum-freudenberg.de/oeffnungszeiten-und-eintrittspreise/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q2398998",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "externsteine",
+    "name": "Externsteine",
+    "city": "Horn-Bad Meinberg",
+    "category": "nature",
+    "lat": 51.86889,
+    "lon": 8.9175,
+    "tagline": "Giant rock towers with stairs cut into the stone",
+    "summary": "A row of sandstone towers stands suddenly in the forest beside a small lake. Medieval carvings and strange chambers have fed legends for centuries. You can admire the rocks at any time, and climb them when the ticket office is open.",
+    "attractions": [
+      {
+        "id": "externsteine-rocks",
+        "name": "The rocks from below",
+        "lat": 51.86889,
+        "lon": 8.9175,
+        "interests": [
+          "nature",
+          "history",
+          "unusual"
+        ],
+        "indoor": false,
+        "visit_minutes": 60,
+        "summary": "Walk around the foot of the towers, find the large stone relief and look at the rocks from across the water.",
+        "opening": {
+          "status": "always",
+          "note": "Paths are not cleared of snow or ice in winter."
+        },
+        "price": {
+          "status": "free",
+          "note": "The grounds are free. Car parking 4.00 euros, toilet 0.50 euros."
+        },
+        "sources": [
+          {
+            "url": "https://www.externsteine-info.de/tickets-und-anreise/tickets/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q319172",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "externsteine-climb",
+        "name": "Climbing the rocks",
+        "lat": 51.86889,
+        "lon": 8.9175,
+        "interests": [
+          "views",
+          "unusual"
+        ],
+        "indoor": false,
+        "visit_minutes": 40,
+        "summary": "Narrow steps lead up to the top, with a small bridge between the towers and a wide view over the forest.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "11-02",
+              "end": "03-31",
+              "hours": {
+                "sat": [
+                  [
+                    "11:00",
+                    "15:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "15:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "04-01",
+              "end": "10-24",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "10-25",
+              "end": "11-01",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "17:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [
+            [
+              "2026-12-21",
+              "2027-01-03"
+            ]
+          ],
+          "holidays": "unknown",
+          "last_admission_minutes": 30,
+          "note": "Depends on the weather and can close at any time. After the clocks change in October it closes at 17:00."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 500,
+          "note": "No student price is listed. Combined ticket with the Hermannsdenkmal 8.00 euros."
+        },
+        "sources": [
+          {
+            "url": "https://www.externsteine-info.de/tickets-und-anreise/tickets/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q319172",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "externsteine-info-centre",
+        "name": "Externsteine information centre",
+        "lat": 51.86842,
+        "lon": 8.9237,
+        "interests": [
+          "history",
+          "nature",
+          "science"
+        ],
+        "indoor": true,
+        "visit_minutes": 35,
+        "summary": "A small exhibition that sorts facts from legends about the rocks, in German and English.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "11-02",
+              "end": "03-31",
+              "hours": {
+                "sat": [
+                  [
+                    "11:00",
+                    "15:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "15:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "04-01",
+              "end": "11-01",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [
+            [
+              "2026-12-21",
+              "2027-01-03"
+            ]
+          ],
+          "holidays": "unknown",
+          "last_admission_minutes": 0,
+          "note": ""
+        },
+        "price": {
+          "status": "free",
+          "note": ""
+        },
+        "sources": [
+          {
+            "url": "https://www.externsteine-info.de/tickets-und-anreise/tickets/",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.externsteine-info.de/externsteine-erleben/infozentrum/",
+            "covers": [
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.openstreetmap.org/node/3498674213",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hermannsdenkmal",
+    "name": "Hermannsdenkmal",
+    "city": "Detmold",
+    "category": "culture",
+    "lat": 51.91167,
+    "lon": 8.83944,
+    "tagline": "A sword-waving giant above the Teutoburg Forest",
+    "summary": "The huge figure of Hermann remembers the Germanic leader Arminius, who defeated a Roman army. From the platform you can look far across the hills. An interactive exhibition at the foot asks who he really was.",
+    "attractions": [
+      {
+        "id": "hermannsdenkmal-platform",
+        "name": "Monument and viewing platform",
+        "lat": 51.91167,
+        "lon": 8.83944,
+        "interests": [
+          "views",
+          "history",
+          "unusual"
+        ],
+        "indoor": false,
+        "visit_minutes": 50,
+        "summary": "Climb up inside the base to the platform under the statue's feet, with a view in every direction.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "11-02",
+              "end": "03-31",
+              "hours": {
+                "mon": [
+                  [
+                    "11:00",
+                    "15:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "11:00",
+                    "15:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "11:00",
+                    "15:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "11:00",
+                    "15:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "11:00",
+                    "15:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "15:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "15:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "04-01",
+              "end": "11-01",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [
+            [
+              "2026-12-21",
+              "2027-01-03"
+            ]
+          ],
+          "holidays": "unknown",
+          "last_admission_minutes": 30,
+          "note": "Depends on the weather and can close at any time. The grounds are always open. Winter paths are only partly cleared."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 500,
+          "note": "No student price is listed. Combined ticket with the Externsteine 8.00 euros."
+        },
+        "sources": [
+          {
+            "url": "https://www.hermannsdenkmal.de/tickets/oeffnungszeiten-tickets-und-informationen-2/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q664245",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "hermannsdenkmal-hermanneum",
+        "name": "Hermanneum",
+        "lat": 51.91167,
+        "lon": 8.83944,
+        "interests": [
+          "history",
+          "science"
+        ],
+        "indoor": true,
+        "visit_minutes": 45,
+        "summary": "Screens, a quiz and a wide cinema tell the story of the monument and of the man behind the legend.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "11-02",
+              "end": "03-31",
+              "hours": {
+                "sat": [
+                  [
+                    "11:00",
+                    "15:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "15:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "04-01",
+              "end": "11-01",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [
+            [
+              "2026-12-21",
+              "2027-01-03"
+            ]
+          ],
+          "holidays": "unknown",
+          "last_admission_minutes": 0,
+          "note": ""
+        },
+        "price": {
+          "status": "unknown",
+          "note": "The official price list does not mention the Hermanneum."
+        },
+        "sources": [
+          {
+            "url": "https://www.hermannsdenkmal.de/tickets/oeffnungszeiten-tickets-und-informationen-2/",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.hermannsdenkmal.de/hermann-erleben/hermanneum/",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q664245",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "paderborn-springs-cathedral",
+    "name": "Paderborn cathedral and springs",
+    "city": "Paderborn",
+    "category": "old_town",
+    "lat": 51.71889,
+    "lon": 8.75528,
+    "tagline": "A river is born from 200 springs below the cathedral",
+    "summary": "In the middle of Paderborn water wells up from more than 200 springs and becomes Germany's shortest river, the Pader. The great cathedral stands just above. Next door, two museums show church treasures and the palace of the emperors.",
+    "attractions": [
+      {
+        "id": "paderborn-pader-springs",
+        "name": "Pader springs",
+        "lat": 51.71906,
+        "lon": 8.75013,
+        "interests": [
+          "nature",
+          "water"
+        ],
+        "indoor": false,
+        "visit_minutes": 45,
+        "summary": "Paths and little bridges lead past clear pools and streams in a green park below the cathedral.",
+        "opening": {
+          "status": "always",
+          "note": ""
+        },
+        "price": {
+          "status": "free",
+          "note": "Public park."
+        },
+        "sources": [
+          {
+            "url": "https://www.paderborn.de/tourismus-kultur/sehenswuerdigkeiten/Pader_Sehensw.php",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q2045921",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "paderborn-cathedral",
+        "name": "Paderborn Cathedral",
+        "lat": 51.71889,
+        "lon": 8.75528,
+        "interests": [
+          "history",
+          "architecture"
+        ],
+        "indoor": true,
+        "visit_minutes": 40,
+        "summary": "A broad medieval hall church with a single mighty tower and a large crypt.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "11-06",
+              "end": "02-29",
+              "hours": {
+                "mon": [
+                  [
+                    "06:30",
+                    "18:30"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "06:30",
+                    "18:30"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "06:30",
+                    "16:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "06:30",
+                    "16:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "06:30",
+                    "16:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "06:30",
+                    "16:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "06:30",
+                    "16:00"
+                  ]
+                ]
+              }
+            },
+            {
+              "start": "03-01",
+              "end": "11-05",
+              "hours": {
+                "mon": [
+                  [
+                    "06:30",
+                    "18:30"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "06:30",
+                    "18:30"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "06:30",
+                    "18:30"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "06:30",
+                    "18:30"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "06:30",
+                    "18:30"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "06:30",
+                    "18:30"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "06:30",
+                    "18:30"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [],
+          "holidays": "unknown",
+          "last_admission_minutes": 0,
+          "note": "During the light show LUMINISCENCE (6 November 2026 until some time in February 2027) closed to visitors from 16:00, Wednesday to Sunday. No visits during services. The regional tourist board lists shorter hours, 10:00 to 17:00."
+        },
+        "price": {
+          "status": "unknown",
+          "note": "The cathedral's own website does not state an entrance fee. The regional tourist board lists free entry."
+        },
+        "sources": [
+          {
+            "url": "https://www.dom-paderborn.de/faq/",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.dom-paderborn.de/news/luminiscence-lichtshow-im-paderborner-dom/",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q383958",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "paderborn-dioezesanmuseum",
+        "name": "Diözesanmuseum",
+        "lat": 51.71847,
+        "lon": 8.75514,
+        "interests": [
+          "art",
+          "history"
+        ],
+        "indoor": true,
+        "visit_minutes": 75,
+        "summary": "A thousand years of church art. The cathedral treasure lies in a medieval vault below.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31"
+          ],
+          "closed_periods": [],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "Open until 20:00 on the first Wednesday of the month. Also open on Easter Monday and Whit Monday."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 400,
+          "student_cents": 150,
+          "note": "Free for students of Paderborn University with the Kulturticket."
+        },
+        "sources": [
+          {
+            "url": "https://dioezesanmuseum-paderborn.de/besucher-informationen/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q1363869",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "paderborn-kaiserpfalz",
+        "name": "LWL-Museum in der Kaiserpfalz",
+        "lat": 51.71944,
+        "lon": 8.75528,
+        "interests": [
+          "history",
+          "architecture"
+        ],
+        "indoor": true,
+        "visit_minutes": 60,
+        "summary": "Built on the site of an imperial palace, with finds from the time of Charlemagne and after.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-31"
+          ],
+          "closed_periods": [
+            [
+              "2026-12-26",
+              "2027-01-23"
+            ]
+          ],
+          "holidays": "normal",
+          "last_admission_minutes": 30,
+          "note": "Closed for renovation. It is expected to reopen on 23 January 2027 with a free museum night from 16:00 to 22:00, with normal hours from 24 January. Open until 20:00 on the first Wednesday of the month."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 500,
+          "student_cents": 250,
+          "note": "Student price up to age 30 with a student card."
+        },
+        "sources": [
+          {
+            "url": "https://www.lwl-kaiserpfalz-paderborn.de/de/",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.lwl-kaiserpfalz-paderborn.de/de/besuch/",
+            "covers": [
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q1954725",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "monschau",
+    "name": "Monschau",
+    "city": "Monschau",
+    "category": "old_town",
+    "lat": 50.55474,
+    "lon": 6.2399,
+    "tagline": "Timbered houses squeezed into a deep Eifel valley",
+    "summary": "The river Rur rushes between tall timbered houses, with a castle on the slope above. Cloth makers once grew rich here. In winter the museums take a break, but the lanes and the old mustard mill are still worth the trip.",
+    "attractions": [
+      {
+        "id": "monschau-old-town",
+        "name": "Old town walk",
+        "lat": 50.55474,
+        "lon": 6.2399,
+        "interests": [
+          "architecture",
+          "history",
+          "views"
+        ],
+        "indoor": false,
+        "visit_minutes": 75,
+        "summary": "Follow the signed route 15 through crooked lanes, over little bridges and up to views of the castle and roofs.",
+        "opening": {
+          "status": "always",
+          "note": "The castle is used as a youth hostel."
+        },
+        "price": {
+          "status": "free",
+          "note": "Public streets. A route map costs 0.50 euros at the tourist office."
+        },
+        "sources": [
+          {
+            "url": "https://www.monschau.de/tourismus/sehenswuerdigkeiten/",
+            "covers": [
+              "opening",
+              "price",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.eifel.info/pois/burg-monschau",
+            "covers": [
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q200783",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "monschau-rotes-haus",
+        "name": "Rotes Haus",
+        "lat": 50.55485,
+        "lon": 6.24097,
+        "interests": [
+          "history",
+          "architecture"
+        ],
+        "indoor": true,
+        "visit_minutes": 60,
+        "summary": "The grand home of a cloth merchant from about 1760, with a carved oak staircase that seems to float.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "12-01",
+              "end": "03-31",
+              "hours": {}
+            },
+            {
+              "start": "04-01",
+              "end": "11-30",
+              "hours": {
+                "tue": [
+                  [
+                    "10:00",
+                    "13:00"
+                  ],
+                  [
+                    "14:00",
+                    "17:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "13:00"
+                  ],
+                  [
+                    "14:00",
+                    "17:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "13:00"
+                  ],
+                  [
+                    "14:00",
+                    "17:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "13:00"
+                  ],
+                  [
+                    "14:00",
+                    "17:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "13:00"
+                  ],
+                  [
+                    "14:00",
+                    "17:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "10:00",
+                    "13:00"
+                  ],
+                  [
+                    "14:00",
+                    "17:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [],
+          "closed_periods": [],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "Closed every year from 1 December to 31 March. Closed for lunch. The second floor is currently closed for repairs. Also open on Easter Monday and Whit Monday."
+        },
+        "price": {
+          "status": "paid",
+          "adult_cents": 500,
+          "student_cents": 300,
+          "note": ""
+        },
+        "sources": [
+          {
+            "url": "https://rotes-haus-monschau.de/",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.wikidata.org/wiki/Q2168498",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "monschau-fotografie-forum",
+        "name": "Fotografie-Forum",
+        "lat": 50.55488,
+        "lon": 6.24428,
+        "interests": [
+          "art"
+        ],
+        "indoor": true,
+        "visit_minutes": 50,
+        "summary": "Exhibitions of well-known photographers from around the world, in a small house with free entry.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-31",
+              "end": "12-20",
+              "hours": {
+                "tue": [
+                  [
+                    "14:00",
+                    "17:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "14:00",
+                    "17:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "14:00",
+                    "17:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "14:00",
+                    "17:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ],
+                "sun": [
+                  [
+                    "11:00",
+                    "17:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-25",
+            "12-26",
+            "12-31"
+          ],
+          "closed_periods": [
+            [
+              "2026-12-26",
+              "2027-01-30"
+            ]
+          ],
+          "holidays": "normal",
+          "last_admission_minutes": 0,
+          "note": "Winter break until 30 January 2027. It closes every year around New Year and in January, and sometimes between exhibitions."
+        },
+        "price": {
+          "status": "free",
+          "note": ""
+        },
+        "sources": [
+          {
+            "url": "https://www.kuk-monschau.de/",
+            "covers": [
+              "opening"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.kuk-monschau.de/index.php/fotografie-forum/besucherinformation.html",
+            "covers": [
+              "opening",
+              "price"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.openstreetmap.org/node/2095524716",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "id": "monschau-mustard-mill",
+        "name": "Historic mustard mill",
+        "lat": 50.56236,
+        "lon": 6.23814,
+        "interests": [
+          "industry",
+          "unusual"
+        ],
+        "indoor": true,
+        "visit_minutes": 35,
+        "summary": "A family has ground mustard here for generations. See the old mill and taste unusual flavours in the shop.",
+        "opening": {
+          "status": "hours",
+          "seasons": [
+            {
+              "start": "01-01",
+              "end": "12-31",
+              "hours": {
+                "mon": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "tue": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "wed": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "thu": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "fri": [
+                  [
+                    "10:00",
+                    "18:00"
+                  ]
+                ],
+                "sat": [
+                  [
+                    "10:00",
+                    "16:00"
+                  ]
+                ]
+              }
+            }
+          ],
+          "closed_on": [
+            "12-24",
+            "12-25",
+            "12-26",
+            "12-31",
+            "01-01"
+          ],
+          "closed_periods": [],
+          "holidays": "unknown",
+          "last_admission_minutes": 0,
+          "note": "These are the shop hours. The website lists none for Sunday, so we treat Sunday as closed. Mill tours only by arrangement."
+        },
+        "price": {
+          "status": "unknown",
+          "note": "The website does not state a price for looking at the mill."
+        },
+        "sources": [
+          {
+            "url": "https://www.senfmuehle.de/start/index.html",
+            "covers": [
+              "opening",
+              "facts"
+            ],
+            "checked": "2026-12-26"
+          },
+          {
+            "url": "https://www.openstreetmap.org/way/251548114",
+            "covers": [
+              "location"
+            ],
+            "checked": "2026-12-26"
+          }
+        ]
+      }
+    ]
+  }
+]

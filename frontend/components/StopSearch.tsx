@@ -51,7 +51,8 @@ export function StopSearch({ value, onChange }: { value: Origin; onChange: (stop
         aria-expanded={open} aria-controls={`${id}-list`} aria-autocomplete="list"
         aria-activedescendant={open && found.length ? `${id}-${active}` : undefined}
         aria-describedby={`${id}-note`}
-        onChange={(event) => { typed.current = true; setText(event.target.value); }}
+        // Old results would let Enter choose a stop that does not match the text.
+        onChange={(event) => { typed.current = true; setText(event.target.value); setFound([]); setOpen(false); setNote(""); }}
         onFocus={(event) => event.target.select()}
         onBlur={() => { typed.current = false; setOpen(false); setText(value.name); }}
         onKeyDown={(event) => {

@@ -2,13 +2,14 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { IdeaCard } from "@/components/IdeaCard";
 import { JourneyMap, type Pin } from "@/components/JourneyMap";
+import { Progress } from "@/components/Progress";
 import { SaveTrip } from "@/components/SaveTrip";
 import { Ticket } from "@/components/Ticket";
 import { TripForm } from "@/components/TripForm";
 import { TripView } from "@/components/TripView";
 import { api } from "@/lib/api";
 import { longDay, nextSaturday } from "@/lib/format";
-import type { Destination, Idea, Trip, TripRequest } from "@/lib/types";
+import type { Destination, Idea, PlannedTrip, TripRequest } from "@/lib/types";
 
 const START: Omit<TripRequest, "day"> = {
   origin: { stop_id: "de:05911:5194", name: "Bochum Hbf", lat: 51.4787, lon: 7.2232 },
@@ -19,63 +20,99 @@ const START: Omit<TripRequest, "day"> = {
 /** Ideas shown at first. The list is ranked, so the best come first. */
 const FIRST = 12;
 
+/** Ideas and tickets keep the request they answer. The form may have changed since. */
 type View =
   | { name: "ideas" }
-  | { name: "ticket"; idea: Idea }
-  | { name: "trip"; trip: Trip; request: TripRequest; from: "ideas" | "ticket"; idea?: Idea };
+  | { name: "ticket"; idea: Idea; request: TripRequest }
+  | { name: "trip"; planned: PlannedTrip; request: TripRequest };
+
+interface Busy { kind: "ideas" | "surprise" | "trip"; place?: string }
 
 export function Explorer() {
   const [request, setRequest] = useState<TripRequest>(() => ({ ...START, day: nextSaturday() }));
   const [places, setPlaces] = useState<Destination[]>([]);
-  const [result, setResult] = useState<{ ideas: Idea[]; considered: number; day: string } | null>(null);
-  const [view, setView] = useState<View>({ name: "ideas" });
-  const [busy, setBusy] = useState<"ideas" | "surprise" | "trip" | null>(null);
-  const [planning, setPlanning] = useState("");
-  const [problem, setProblem] = useState("");
+  const [result, setResult] = useState<{ ideas: Idea[]; considered: number; request: TripRequest } | null>(null);
+  const [views, setViews] = useState<View[]>([{ name: "ideas" }]);
+  const [busy, setBusy] = useState<Busy | null>(null);
+  const [problem, setProblem] = useState<{ text: string; place?: string } | null>(null);
   const [active, setActive] = useState<string | null>(null);
   const [all, setAll] = useState(false);
   const seen = useRef<string[]>([]);
+  const running = useRef<AbortController | null>(null);
   const results = useRef<HTMLHeadingElement>(null);
+  const view = views[views.length - 1]!;
 
   useEffect(() => { api.destinations().then(setPlaces, () => undefined); }, []);
 
-  async function run(kind: "ideas" | "surprise" | "trip", task: () => Promise<void>) {
-    setBusy(kind);
-    setProblem("");
+  const cancel = useCallback(() => {
+    running.current?.abort();
+    running.current = null;
+    setBusy(null);
+    setProblem(null);
+  }, []);
+
+  // The browser's back button leads from a trip to the ideas, not out of the app.
+  useEffect(() => {
+    const back = () => { cancel(); setViews((old) => (old.length > 1 ? old.slice(0, -1) : old)); };
+    window.addEventListener("popstate", back);
+    return () => window.removeEventListener("popstate", back);
+  }, [cancel]);
+  const goBack = () => window.history.back();
+  function open(next: View) {
+    window.history.pushState(null, "");
+    setViews((old) => [...old, next]);
+  }
+
+  /** Runs one task at a time. A newer one cancels the older, so old answers never appear. */
+  async function run(next: Busy, task: (signal: AbortSignal) => Promise<() => void>) {
+    cancel();
+    const control = new AbortController();
+    running.current = control;
+    setBusy(next);
     try {
-      await task();
+      const show = await task(control.signal);
+      if (!control.signal.aborted) show();
     } catch (error) {
-      setProblem(error instanceof Error ? error.message : "Something went wrong. Please try again.");
+      if (control.signal.aborted) return;
+      const text = error instanceof Error ? error.message : "Something went wrong. Please try again.";
+      setProblem({ text, place: next.place });
     } finally {
-      setBusy(null);
+      if (running.current === control) { running.current = null; setBusy(null); }
     }
   }
 
   function change(next: TripRequest) {
+    cancel();
     setRequest(next);
     setResult(null); // Old ideas would not fit the new wishes.
     seen.current = [];
   }
 
-  const showIdeas = () => run("ideas", async () => {
-    const found = await api.ideas(request);
-    setResult({ ...found, day: request.day });
-    setAll(false);
-    requestAnimationFrame(() => results.current?.scrollIntoView({ block: "start", behavior: "smooth" }));
+  const showIdeas = () => run({ kind: "ideas" }, async (signal) => {
+    const found = await api.ideas(request, signal);
+    return () => {
+      setResult({ ...found, request });
+      setAll(false);
+      requestAnimationFrame(() => results.current?.scrollIntoView({ block: "start", behavior: "smooth" }));
+    };
   });
 
-  const surprise = () => run("surprise", async () => {
-    const idea = await api.surprise(request, seen.current);
-    seen.current = [...seen.current, idea.destination.id];
-    setView({ name: "ticket", idea });
-    window.scrollTo({ top: 0 });
+  const surprise = () => run({ kind: "surprise" }, async (signal) => {
+    const idea = await api.surprise(request, seen.current, signal);
+    return () => {
+      seen.current = [...seen.current, idea.destination.id];
+      const ticket: View = { name: "ticket", idea, request };
+      if (view.name === "ticket") setViews((old) => [...old.slice(0, -1), ticket]);
+      else open(ticket);
+      window.scrollTo({ top: 0 });
+    };
   });
 
-  const plan = (idea: Idea, from: "ideas" | "ticket") => {
-    setPlanning(idea.destination.name);
-    return run("trip", async () => {
-      const trip = await api.trip(request, idea.destination.id);
-      setView({ name: "trip", trip, request, from, idea });
+  const plan = (idea: Idea, wish: TripRequest) => {
+    const place = idea.destination.id;
+    return run({ kind: "trip", place }, async (signal) => {
+      const planned = await api.trip(wish, place, signal);
+      return () => open({ name: "trip", planned, request: wish });
     });
   };
 
@@ -94,29 +131,26 @@ export function Explorer() {
     document.getElementById(`idea-${id}`)?.scrollIntoView({ block: "center", behavior: "smooth" });
   }, []);
 
-  const status = (
-    <div role="status" className="status">
-      {busy === "trip" && <p className="working">Looking up trains and buses for {planning}, there and back…</p>}
-      {problem && <p className="problem">{problem}</p>}
-    </div>
-  );
-
   if (view.name === "trip") {
-    const { trip, idea, from } = view;
+    const ticket = views[views.length - 2]?.name === "ticket";
     return (
       <TripView
-        trip={trip} request={view.request}
-        back={<button className="back" type="button" onClick={() => setView(from === "ticket" && idea ? { name: "ticket", idea } : { name: "ideas" })}>{from === "ticket" ? "Back to the ticket" : "Back to all ideas"}</button>}
+        trip={view.planned.trip} request={view.request}
+        back={<button className="back" type="button" onClick={goBack}>{ticket ? "Back to the ticket" : "Back to all ideas"}</button>}
       >
-        <SaveTrip trip={trip} request={view.request} />
+        <SaveTrip planned={view.planned} day={view.request.day} />
       </TripView>
     );
   }
   if (view.name === "ticket") {
     return (
       <main className="ticket-page">
-        <Ticket key={view.idea.destination.id} idea={view.idea} request={request} busy={busy !== null} onPlan={() => plan(view.idea, "ticket")} onAnother={surprise} onClose={() => { setProblem(""); setView({ name: "ideas" }); }} />
-        {status}
+        <Ticket
+          key={view.idea.destination.id} idea={view.idea} request={view.request} busy={busy !== null}
+          onPlan={() => plan(view.idea, view.request)} onAnother={surprise} onClose={goBack}
+        >
+          <Progress looking={busy?.kind === "trip"} problem={problem?.text} />
+        </Ticket>
       </main>
     );
   }
@@ -124,17 +158,29 @@ export function Explorer() {
     <main className="explore">
       <div className="column">
         <h1>One free day.<br />Where will the train take you?</h1>
-        <TripForm value={request} busy={busy === "trip" ? "ideas" : busy} onChange={change} onIdeas={showIdeas} onSurprise={surprise} />
-        {status}
+        <TripForm value={request} busy={busy?.kind ?? null} onChange={change} onIdeas={showIdeas} onSurprise={surprise} />
+        {!problem?.place && <Progress problem={problem?.text} />}
         {result && (
           <section className="results" aria-label="Ideas">
-            <h2 ref={results}>{result.ideas.length === 0 ? "No place fits this day" : `${result.ideas.length} ${result.ideas.length === 1 ? "idea" : "ideas"} for ${longDay(result.day)}`}</h2>
+            <h2 ref={results}>{result.ideas.length === 0 ? "No place fits this day" : `${result.ideas.length} ${result.ideas.length === 1 ? "idea" : "ideas"} for ${longDay(result.request.day)}`}</h2>
             <p>
               {result.ideas.length === 0
                 ? "Try more time, a bigger budget or other interests."
                 : `Chosen from ${result.considered} places by opening times, budget, weather and distance. Connections are looked up when you pick one.`}
             </p>
-            <ol>{shown.map((idea) => <IdeaCard key={idea.destination.id} idea={idea} active={active === idea.destination.id} onHover={setActive} onChoose={() => plan(idea, "ideas")} />)}</ol>
+            <ol>
+              {shown.map((idea) => (
+                <IdeaCard
+                  key={idea.destination.id} idea={idea} active={active === idea.destination.id} busy={busy !== null}
+                  onHover={setActive} onChoose={() => plan(idea, result.request)}
+                >
+                  <Progress
+                    looking={busy?.place === idea.destination.id}
+                    problem={problem?.place === idea.destination.id ? problem.text : undefined}
+                  />
+                </IdeaCard>
+              ))}
+            </ol>
             {shown.length < result.ideas.length && <button className="secondary more" type="button" onClick={() => setAll(true)}>Show all {result.ideas.length} ideas</button>}
           </section>
         )}

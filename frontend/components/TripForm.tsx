@@ -5,7 +5,7 @@ import type { Interest, TripRequest } from "@/lib/types";
 
 export function TripForm({ value, busy, onChange, onIdeas, onSurprise }: {
   value: TripRequest;
-  busy: "ideas" | "surprise" | null;
+  busy: "ideas" | "surprise" | "trip" | null;
   onChange: (request: TripRequest) => void;
   onIdeas: () => void;
   onSurprise: () => void;
@@ -20,7 +20,7 @@ export function TripForm({ value, busy, onChange, onIdeas, onSurprise }: {
 
   return (
     <form className="planner" onSubmit={(event) => { event.preventDefault(); onIdeas(); }}>
-      <StopSearch key={value.origin.stop_id} value={value.origin} onChange={(origin) => set({ origin })} />
+      <StopSearch value={value.origin} onChange={(origin) => set({ origin })} />
       <div className="row three">
         <div className="field">
           <label htmlFor="day">Day</label>
@@ -78,7 +78,7 @@ export function TripForm({ value, busy, onChange, onIdeas, onSurprise }: {
 
       <div className="actions">
         <button className="primary" type="submit" disabled={busy !== null}>{busy === "ideas" ? "Looking…" : "Show ideas"}</button>
-        <button className="secondary" type="button" disabled={busy !== null} onClick={onSurprise}>{busy === "surprise" ? "Sealing a ticket…" : "Surprise me"}</button>
+        <button className="secondary" type="button" disabled={busy !== null} onClick={(event) => event.currentTarget.form?.reportValidity() && onSurprise()}>{busy === "surprise" ? "Sealing a ticket…" : "Surprise me"}</button>
       </div>
     </form>
   );

@@ -1,10 +1,12 @@
 import { Scene } from "@/components/Scene";
 import { weatherText } from "@/components/WeatherNote";
 import { CATEGORIES, duration } from "@/lib/format";
+import type { ReactNode } from "react";
 import type { Idea } from "@/lib/types";
 
-export function IdeaCard({ idea, active, onHover, onChoose }: {
-  idea: Idea; active: boolean; onHover: (id: string | null) => void; onChoose: () => void;
+export function IdeaCard({ idea, active, busy, onHover, onChoose, children }: {
+  idea: Idea; active: boolean; busy: boolean; onHover: (id: string | null) => void; onChoose: () => void;
+  children?: ReactNode;
 }) {
   const { destination } = idea;
   return (
@@ -25,10 +27,11 @@ export function IdeaCard({ idea, active, onHover, onChoose }: {
         )}
         <div className="idea-foot">
           <p>Roughly {duration(idea.travel_minutes_estimate)} each way<br />{weatherText(idea.weather)}</p>
-          <button className="primary small" type="button" onClick={onChoose} onFocus={() => onHover(destination.id)}>
+          <button className="primary small" type="button" disabled={busy} onClick={onChoose} onFocus={() => onHover(destination.id)}>
             Plan this day<span className="hidden"> in {destination.name}</span>
           </button>
         </div>
+        {children}
       </div>
     </li>
   );

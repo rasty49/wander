@@ -12,6 +12,12 @@ export const longDay = (day: string) =>
     weekday: "long", day: "numeric", month: "long", timeZone: "UTC",
   }).format(new Date(`${day}T00:00:00Z`));
 
+/** For a date or a moment, in German time: "26 December 2026". */
+export const shortDay = (moment: string) =>
+  new Intl.DateTimeFormat("en-GB", {
+    day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Berlin",
+  }).format(new Date(moment));
+
 export const weekday = (day: string) => longDay(day).split(" ")[0]?.replace(",", "") ?? "";
 
 export function duration(minutes: number): string {

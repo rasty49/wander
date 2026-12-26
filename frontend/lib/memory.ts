@@ -1,5 +1,5 @@
 "use client";
-/** Small browser memory: the last request and the ids of saved adventures. */
+/** Small browser memory: the ids of saved adventures. */
 
 function read<T>(key: string, fallback: T): T {
   try {
@@ -23,3 +23,5 @@ export interface SavedEntry { id: string; name: string; day: string }
 export const savedAdventures = () => read<SavedEntry[]>("wander.saved", []);
 export const rememberAdventure = (entry: SavedEntry) =>
   write("wander.saved", [entry, ...savedAdventures().filter((item) => item.id !== entry.id)]);
+export const forgetAdventure = (id: string) =>
+  write("wander.saved", savedAdventures().filter((item) => item.id !== id));

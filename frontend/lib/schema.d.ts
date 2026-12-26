@@ -140,7 +140,8 @@ export interface paths {
         get: operations["saved_api_adventures__adventure_id__get"];
         put?: never;
         post?: never;
-        delete?: never;
+        /** Delete */
+        delete: operations["delete_api_adventures__adventure_id__delete"];
         options?: never;
         head?: never;
         patch?: never;
@@ -176,8 +177,14 @@ export interface components {
         Adventure: {
             /** Id */
             id: string;
-            request: components["schemas"]["TripRequest"];
-            trip: components["schemas"]["Trip"];
+            /**
+             * Day
+             * Format: date
+             */
+            day: string;
+            memory: components["schemas"]["Memory"];
+            request?: components["schemas"]["TripRequest"] | null;
+            trip?: components["schemas"]["Trip"] | null;
             /**
              * Created At
              * Format: date-time
@@ -208,6 +215,8 @@ export interface components {
             price: components["schemas"]["Price"];
             /** Sources */
             sources: components["schemas"]["Source"][];
+            /** Confirmed */
+            confirmed?: string | null;
         };
         /**
          * Category
@@ -268,6 +277,8 @@ export interface components {
             destinations: number;
             /** Saving */
             saving: boolean;
+            /** Demo */
+            demo: boolean;
         };
         /** Idea */
         Idea: {
@@ -285,6 +296,8 @@ export interface components {
             weather: components["schemas"]["Weather"];
             /** Options */
             options: components["schemas"]["Option"][];
+            /** Things To Do */
+            things_to_do: number;
         };
         /** Ideas */
         Ideas: {
@@ -292,21 +305,31 @@ export interface components {
             ideas: components["schemas"]["Idea"][];
             /** Considered */
             considered: number;
-            /**
-             * Weather Source
-             * @default Weather: Open-Meteo.com, CC BY 4.0
-             */
-            weather_source: string;
         };
         /**
          * Interest
          * @enum {string}
          */
         Interest: "history" | "art" | "science" | "architecture" | "industry" | "nature" | "hiking" | "water" | "views" | "unusual";
+        /**
+         * Memory
+         * @description What stays after the day is over.
+         */
+        Memory: {
+            /** Name */
+            name: string;
+            /** City */
+            city: string;
+            category: components["schemas"]["Category"];
+            /** Visits */
+            visits: string[];
+            /** Admissions Cents */
+            admissions_cents: number;
+        };
         /** NewAdventure */
         NewAdventure: {
-            request: components["schemas"]["TripRequest"];
-            trip: components["schemas"]["Trip"];
+            /** Plan Id */
+            plan_id: string;
         };
         /**
          * OpenState
@@ -344,6 +367,8 @@ export interface components {
              * @enum {string}
              */
             holidays: "normal" | "closed" | "unknown";
+            /** Valid Until */
+            valid_until?: string | null;
             /**
              * Last Admission Minutes
              * @default 0
@@ -385,6 +410,12 @@ export interface components {
             /** Lon */
             lon: number;
         };
+        /** PlannedTrip */
+        PlannedTrip: {
+            /** Plan Id */
+            plan_id: string;
+            trip: components["schemas"]["Trip"];
+        };
         /** Price */
         Price: {
             /**
@@ -396,6 +427,8 @@ export interface components {
             adult_cents?: number | null;
             /** Student Cents */
             student_cents?: number | null;
+            /** Valid Until */
+            valid_until?: string | null;
             /**
              * Note
              * @default
@@ -677,6 +710,11 @@ export interface components {
             rain_mm?: number | null;
             /** Wind Kmh */
             wind_kmh?: number | null;
+            /**
+             * Source
+             * @default Weather: Open-Meteo.com, CC BY 4.0
+             */
+            source: string;
         };
     };
     responses: never;
@@ -843,7 +881,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["Trip"];
+                    "application/json": components["schemas"]["PlannedTrip"];
                 };
             };
             /** @description Validation Error */
@@ -909,6 +947,35 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["Adventure"];
                 };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    delete_api_adventures__adventure_id__delete: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                adventure_id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
             };
             /** @description Validation Error */
             422: {

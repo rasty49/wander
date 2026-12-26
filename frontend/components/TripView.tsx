@@ -3,8 +3,10 @@ import { useEffect, useMemo, useRef, type ReactNode } from "react";
 import { JourneyMap, MODE_COLOURS, type Pin } from "@/components/JourneyMap";
 import { Scene } from "@/components/Scene";
 import { weatherText } from "@/components/WeatherNote";
-import { CATEGORIES, duration, euros, longDay, modeGroup, time } from "@/lib/format";
+import { CATEGORIES, duration, euros, longDay, modeGroup, shortDay, time } from "@/lib/format";
 import type { Leg, Ride, Trip, TripRequest } from "@/lib/types";
+
+const RIDES = { covered: "covered", unknown: "not known", not_covered: "extra ticket" } as const;
 
 /** One complete day: the way there, the visits and the way home, drawn as a transit line. */
 export function TripView({ trip, request, back, children }: {
@@ -93,7 +95,7 @@ export function TripView({ trip, request, back, children }: {
             <table>
               <tbody>
                 {trip.stays.map((stay) => <tr key={stay.attraction.id}><th scope="row">{stay.attraction.name}</th><td>{stay.cost_cents === 0 ? "free" : euros(stay.cost_cents)}</td></tr>)}
-                <tr><th scope="row">Rides</th><td>{costs.transport === "covered" ? "covered" : "not known"}</td></tr>
+                <tr><th scope="row">Rides</th><td>{RIDES[costs.transport]}</td></tr>
                 <tr className="sum"><th scope="row">Left of {euros(costs.budget_cents)}</th><td>{costs.complete ? "" : "up to "}{euros(costs.left_cents)}</td></tr>
               </tbody>
             </table>
@@ -118,7 +120,7 @@ export function TripView({ trip, request, back, children }: {
             </ul>
           </section>
           <p className="small-print">
-            Connections: {trip.outbound.source} Checked at {time(trip.outbound.checked_at)}. Weather: Open-Meteo.com, CC BY 4.0.
+            Connections: {trip.outbound.source} Checked on {shortDay(trip.outbound.checked_at)} at {time(trip.outbound.checked_at)}. {trip.weather.source}.
           </p>
         </aside>
       </div>
@@ -131,15 +133,18 @@ function Gap({ children }: { children: ReactNode }) {
 }
 
 function SourceLinks({ trip, index }: { trip: Trip; index: number }) {
-  const sources = trip.stays[index]!.attraction.sources.filter((source) => source.covers.some((topic) => topic === "opening" || topic === "price"));
+  const { sources, confirmed } = trip.stays[index]!.attraction;
+  const facts = sources.filter((source) => source.covers.some((topic) => topic === "opening" || topic === "price"));
+  if (!facts.length) return null;
+  const checked = facts.map((source) => source.checked).sort()[0]!;
   return (
     <p className="sources">
-      Checked on the official pages: {sources.map((source, i) => (
+      {facts.map((source, i) => (
         <span key={source.url}>
           {i > 0 && ", "}
-          <a href={source.url} target="_blank" rel="noreferrer">{source.covers.includes("opening") ? (source.covers.includes("price") ? "opening times and prices" : "opening times") : "prices"}</a> ({longDay(source.checked).replace(/^\w+,? /, "")})
+          <a href={source.url} target="_blank" rel="noreferrer">{source.covers.includes("opening") ? (source.covers.includes("price") ? "Opening times and prices" : "Opening times") : "Prices"}</a>
         </span>
-      ))}
+      ))} from {shortDay(checked)}. {confirmed ? "Confirmed by a second reading." : <b>Read only once, so please check.</b>}
     </p>
   );
 }

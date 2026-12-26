@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Scene } from "@/components/Scene";
 import { weatherText } from "@/components/WeatherNote";
 import { CATEGORIES, duration, weekday } from "@/lib/format";
@@ -14,15 +14,14 @@ function direction(from: { lat: number; lon: number }, to: { lat: number; lon: n
 }
 
 /** Surprise mode: a sealed ticket with true hints. Tearing it open reveals the place. */
-export function Ticket({ idea, request, busy, onPlan, onAnother, onClose }: {
+export function Ticket({ idea, request, busy, onPlan, onAnother, onClose, children }: {
   idea: Idea; request: TripRequest; busy: boolean;
-  onPlan: () => void; onAnother: () => void; onClose: () => void;
+  onPlan: () => void; onAnother: () => void; onClose: () => void; children?: ReactNode;
 }) {
   const [open, setOpen] = useState(false);
   const heading = useRef<HTMLHeadingElement>(null);
   const { destination } = idea;
   useEffect(() => heading.current?.focus({ preventScroll: true }), [open]);
-  const stops = idea.options.filter((option) => option.state === "open" && option.cost_cents !== null).length;
 
   return (
     <section className="surprise" aria-label="Surprise adventure">
@@ -40,6 +39,7 @@ export function Ticket({ idea, request, busy, onPlan, onAnother, onClose }: {
                 <button className="primary" type="button" disabled={busy} onClick={onPlan}>Plan this day</button>
                 <button className="secondary" type="button" disabled={busy} onClick={onAnother}>Another ticket</button>
               </div>
+              {children}
             </div>
           )}
         </div>
@@ -49,7 +49,7 @@ export function Ticket({ idea, request, busy, onPlan, onAnother, onClose }: {
             <dl>
               <div><dt>Heading</dt><dd>{direction(request.origin, destination)}</dd></div>
               <div><dt>Travel, roughly</dt><dd>{duration(idea.travel_minutes_estimate)}</dd></div>
-              <div><dt>Things to see</dt><dd>{stops}</dd></div>
+              <div><dt>Things to see</dt><dd>{idea.things_to_do}</dd></div>
               <div><dt>Weather</dt><dd>{weatherText(idea.weather)}</dd></div>
             </dl>
             <button className="tear" type="button" onClick={() => setOpen(true)}>Tear it open</button>

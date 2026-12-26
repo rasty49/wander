@@ -9,6 +9,7 @@ export type Destination = Schemas["Destination"];
 export type Category = Destination["category"];
 export type Interest = NonNullable<TripRequest["interests"]>[number];
 export type Trip = Schemas["Trip"];
+export type PlannedTrip = Schemas["PlannedTrip"];
 export type Ride = Trip["outbound"];
 export type Leg = Ride["legs"][number];
 export type Stay = Trip["stays"][number];

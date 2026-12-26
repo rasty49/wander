@@ -1,7 +1,7 @@
 /* Colours come from the subject: line colours of a transit map on a pale winter sky. */
 :root {
   --sky: #d9ebea; --page: #eef5f3; --surface: #fbfdfc; --ink: #12241f; --soft: #4c5f59;
-  --edge: #c3d6d1; --signal: #ff4b2b; --signal-deep: #c92f12; --forest: #0b5d4b; --sun: #ffc933; --water: #2c5fe5;
+  --edge: #c3d6d1; --field: #758d86; --signal: #ff4b2b; --signal-deep: #c92f12; --forest: #0b5d4b; --sun: #ffc933; --water: #2c5fe5;
   --display: "Barlow Condensed", "Arial Narrow", sans-serif;
   --text: "Overpass Variable", system-ui, sans-serif;
 }
@@ -26,6 +26,8 @@ button:disabled { cursor: progress; opacity: 0.6; }
 .logo { display: inline-flex; align-items: center; gap: 10px; font: 700 28px/1 var(--display); color: var(--signal-deep); }
 .logo svg { width: 44px; }
 
+.demo { padding: 10px 20px; background: var(--sun); }
+
 /* Buttons and fields */
 .primary, .secondary { min-height: 52px; padding: 12px 22px; border-radius: 10px; border: 2px solid transparent; font-weight: 700; }
 .primary { background: var(--signal-deep); color: #fff; }
@@ -39,7 +41,7 @@ button:disabled { cursor: progress; opacity: 0.6; }
 .field { display: flex; flex-direction: column; gap: 4px; min-width: 0; position: relative; }
 .field label, legend { font-size: 15px; font-weight: 650; }
 legend { padding: 0; margin-bottom: 8px; }
-.field input:not([type="range"]) { width: 100%; min-height: 48px; padding: 8px 12px; border: 2px solid var(--edge); border-radius: 10px; background: #fff; }
+.field input:not([type="range"]) { width: 100%; min-height: 48px; padding: 8px 12px; border: 2px solid var(--field); border-radius: 10px; background: #fff; }
 .field input:hover { border-color: var(--soft); }
 .search input { font: 600 26px/1.1 var(--display) !important; }
 .note:empty { display: none; }
@@ -56,10 +58,10 @@ legend { padding: 0; margin-bottom: 8px; }
 .check { display: flex; align-items: center; gap: 10px; min-height: 32px; }
 .check input { width: 22px; height: 22px; accent-color: var(--forest); }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
-.chip { min-height: 44px; padding: 6px 15px; border: 2px solid var(--edge); border-radius: 22px; background: #fff; }
+.chip { min-height: 44px; padding: 6px 15px; border: 2px solid var(--field); border-radius: 22px; background: #fff; }
 .chip:hover { border-color: var(--soft); }
 .chip[aria-pressed="true"] { background: var(--forest); border-color: var(--forest); color: #fff; }
-.segments { display: grid; grid-template-columns: repeat(3, 1fr); border: 2px solid var(--edge); border-radius: 10px; overflow: hidden; background: #fff; }
+.segments { display: grid; grid-template-columns: repeat(3, 1fr); border: 2px solid var(--field); border-radius: 10px; overflow: hidden; background: #fff; }
 .segments input { position: absolute; opacity: 0; pointer-events: none; }
 .segments span { display: grid; place-items: center; min-height: 44px; cursor: pointer; }
 .segments label { position: relative; }

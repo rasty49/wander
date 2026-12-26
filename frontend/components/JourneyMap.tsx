@@ -26,6 +26,7 @@ export function JourneyMap({ pins, trip, active, onPick }: {
 
   useEffect(() => {
     let gone = false;
+    let loaded = false;
     void import("maplibre-gl").then(({ default: maplibre }) => {
       if (gone || !box.current) return;
       try {
@@ -35,7 +36,8 @@ export function JourneyMap({ pins, trip, active, onPick }: {
           attributionControl: { compact: false },
         });
         created.addControl(new maplibre.NavigationControl({ showCompass: false }), "top-right");
-        created.on("load", () => setReady(true));
+        created.on("load", () => { loaded = true; setReady(true); });
+        created.on("error", () => { if (!loaded) setFailed(true); }); // No network.
         map.current = created;
       } catch {
         setFailed(true); // No WebGL. Everything on the map is also in the text.

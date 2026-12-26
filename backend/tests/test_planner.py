@@ -198,3 +198,11 @@ async def test_an_unproven_plan_says_so(monkeypatch: pytest.MonkeyPatch) -> None
     trip = await plan()
     assert not trip.proven_best
     assert any("ran out of time" in line for line in trip.warnings)
+
+
+@pytest.mark.parametrize(("visit", "far"), [(15, True), (240, False)])
+async def test_a_day_of_mostly_travelling_is_a_warning_not_a_reason(visit: int, far: bool) -> None:
+    trip = await plan(town(attraction("museum", visit_minutes=visit)))
+    assert (trip.times.travel_minutes * 2 > trip.times.total_minutes) is far
+    assert any("spent travelling" in line for line in trip.warnings) is far
+    assert any("spent travelling" in line for line in trip.reasons) is not far

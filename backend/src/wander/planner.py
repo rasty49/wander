@@ -30,6 +30,8 @@ RETURN_BUFFER = 10
 """Minutes to spare before the walk to the stop begins."""
 TIGHT_CHANGE = 4
 """A change with fewer spare minutes gets a warning."""
+MAX_TRAVEL_SHARE = 50
+"""Per cent. A day with more travelling than this comes with a warning."""
 WALKING_PENALTY = 1
 """Score lost per minute on foot."""
 
@@ -170,6 +172,8 @@ async def plan_trip(
 
     costs = _costs(request, (outbound, homebound), plan.cost_cents)
     times = _times(outbound, homebound, stays, walk_back)
+    if (share := _travel_share(times)) > MAX_TRAVEL_SHARE:
+        warnings.insert(0, f"A long way for one day: {share} % of it is spent travelling")
     planned = {stay.attraction.id for stay in stays}
     return Trip(
         destination=destination,
@@ -284,20 +288,26 @@ def _why(option: Option, weather: Weather) -> str:
     return text[0].upper() + text[1:]
 
 
+def _travel_share(times: Times) -> int:
+    """Per cent of the day spent on the way there and back."""
+    return round(100 * times.travel_minutes / times.total_minutes)
+
+
 def _trip_reasons(
     request: TripRequest, stays: list[Stay], costs: Costs, times: Times, homebound: Ride
 ) -> list[str]:
-    share = round(100 * times.travel_minutes / times.total_minutes)
+    share = _travel_share(times)
     spare = round((request.latest_return - homebound.arrive).total_seconds() / 60)
     margin = f"{spare // 60} h {spare % 60} min" if spare >= 60 else f"{spare} min"
     reasons = [
         f"{len(stays)} {'stop' if len(stays) == 1 else 'stops'}, all open when you get there",
         f"{euros(costs.admissions_cents)} for admissions, "
         f"{euros(costs.left_cents)} of your budget left",
-        f"{share} % of the day is spent travelling",
         f"Home at {homebound.arrive:%H:%M}, {margin} before your limit",
     ]
     found = sorted({i for stay in stays for i in stay.attraction.interests & request.interests})
+    if share <= MAX_TRAVEL_SHARE:
+        reasons.insert(2, f"{share} % of the day is spent travelling")
     if found:
         reasons.insert(0, f"Covers {', '.join(found)} from your interests")
     return reasons

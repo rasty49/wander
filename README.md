@@ -81,7 +81,7 @@ The tests use an invented town and an invented railway. They never call real ser
 ## Limitations
 
 - **For personal use only so far.** VRR asks for a registration before an app is offered to the public.
-- **One destination per day.** Short trips can end early in the afternoon.
+- **One destination per day.** Short trips can end early in the afternoon, and distant places can mean more travelling than visiting. Wander warns about that.
 - **Opening times age.** They were checked in December 2026, mainly for the winter. Follow the source links before you go.
 - **Walking times are estimates**, and rides are drawn straight from stop to stop.
 - **Fares are unknown** without a Deutschlandticket.

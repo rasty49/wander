@@ -1,12 +1,14 @@
 from __future__ import annotations
 
+import asyncio
+import time
 from datetime import date, timedelta
 from typing import Any
 
 import pytest
 
 from tests.fakes import Railway, at, attraction, hours, ride, town, trip_request
-from wander.catalogue import Destination, OpenState, load, opening_on
+from wander.catalogue import Destination, OpenState, load
 from wander.optimizer import Plan, PlanStatus, Problem, optimize
 from wander.planner import RETURN_BUFFER, NoTrip, Trip, plan_trip
 from wander.weather import Weather
@@ -143,7 +145,8 @@ async def test_rain_is_mentioned_for_outdoor_plans() -> None:
         (town(), Railway(last="07:00"), {}, "No connection to this place"),
         (town(), Railway(first="20:45"), {}, "No connection home|leave no time|No connection to"),
         (town(), Railway(last="09:30"), {}, "leave no time"),
-        (town(), Railway(), {"budget_cents": 100}, "No visit"),
+        (town(), Railway(), {"budget_cents": 100}, "budget and walking"),
+        (town(attraction("a", opening=hours("06:00", "07:30"))), Railway(), {}, "No visit"),
     ],
 )
 async def test_impossible_trips_say_why(
@@ -177,7 +180,7 @@ async def test_every_real_destination_keeps_its_promises(day: date) -> None:
         planned += 1
         check(trip, day=day)
         for stay in trip.stays:
-            state, periods = opening_on(stay.attraction.opening, day)
+            state, periods = stay.attraction.opening_on(day)
             assert state is OpenState.OPEN
             midnight = stay.start.replace(hour=0, minute=0)
             start, end = (
@@ -206,3 +209,58 @@ async def test_a_day_of_mostly_travelling_is_a_warning_not_a_reason(visit: int, 
     assert (trip.times.travel_minutes * 2 > trip.times.total_minutes) is far
     assert any("spent travelling" in line for line in trip.warnings) is far
     assert any("spent travelling" in line for line in trip.reasons) is not far
+
+
+async def test_an_unaffordable_place_does_not_set_the_alarm_clock() -> None:
+    """Regression: the plan left at 08:00 for a place that was over the budget."""
+    place = town(
+        attraction(
+            "palace", opening=hours("08:00", "18:00"), price={"status": "paid", "adult_cents": 9900}
+        ),
+        attraction("museum", opening=hours("14:00", "18:00")),
+    )
+    trip = await plan(place)
+    assert trip.outbound.depart == at("13:00")
+    assert "Palace: over your budget" in trip.left_out
+
+
+async def test_walking_limit_and_penalty() -> None:
+    ruin = attraction("ruin", lat=51.515, visit_minutes=30)
+    trip = await plan(town(attraction("museum"), ruin), activity="easy")
+    assert [stay.attraction.id for stay in trip.stays] == ["museum"]
+    assert trip.left_out == ("Ruin: a longer walk than you want",)
+    trip = await plan(town(attraction("museum"), ruin), activity="active")
+    assert len(trip.stays) == 2
+    # Two ways to spend the budget. The nearer one wins, because walking costs score.
+    pair = town(attraction("far", lat=51.505), attraction("near", lat=51.501))
+    trip = await plan(pair, budget_cents=600)
+    assert [stay.attraction.id for stay in trip.stays] == ["near"]
+
+
+async def test_other_travellers_do_not_wait_for_the_solver(monkeypatch: pytest.MonkeyPatch) -> None:
+    def slow(problem: Problem, **values: Any) -> Plan:
+        time.sleep(0.2)
+        return optimize(problem, **values)
+
+    monkeypatch.setattr("wander.planner.optimize", slow)
+    ticks = 0
+
+    async def others() -> None:
+        nonlocal ticks
+        while True:
+            await asyncio.sleep(0.01)
+            ticks += 1
+
+    task = asyncio.create_task(others())
+    await plan()
+    task.cancel()
+    assert ticks >= 5
+
+
+async def test_a_wet_walk_to_a_dull_place_is_not_worth_it() -> None:
+    dull = attraction("meadow", lat=51.51, indoor=False, interests=["nature"], visit_minutes=30)
+    place = town(attraction("gallery", interests=["art"]), dull)
+    trip = await plan(place, weather=RAIN, interests=["art"], activity="active")
+    assert [stay.attraction.id for stay in trip.stays] == ["gallery"]
+    trip = await plan(place, interests=["art"], activity="active")
+    assert len(trip.stays) == 2

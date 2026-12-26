@@ -5,9 +5,9 @@ from typing import Any
 
 import pytest
 
-from tests.fakes import attraction, hours, town, trip_request
+from tests.fakes import SATURDAY, attraction, hours, town, trip_request
 from wander.catalogue import Destination, OpenState
-from wander.ideas import Idea, cost_for, options_on, suggest, surprise
+from wander.ideas import Idea, options_on, suggest, surprise
 from wander.weather import Weather
 
 RAIN = Weather(available=True, label="Rain", rain_mm=8, rain_probability=90)
@@ -63,10 +63,10 @@ def test_unconfirmed_facts_are_named() -> None:
 
 def test_student_price_only_for_students_and_only_if_known() -> None:
     place = town().attractions[0]
-    assert cost_for(place, student=True) == 600
-    assert cost_for(place, student=False) == 1000
+    assert place.cost_on(SATURDAY, student=True) == 600
+    assert place.cost_on(SATURDAY, student=False) == 1000
     without = town(attraction("a", price={"status": "paid", "adult_cents": 700})).attractions[0]
-    assert cost_for(without, student=True) == 700
+    assert without.cost_on(SATURDAY, student=True) == 700
 
 
 def test_rain_prefers_indoors() -> None:
@@ -112,3 +112,58 @@ def test_surprise_is_repeatable_varied_and_respects_exclusions() -> None:
 def test_trip_needs_three_hours() -> None:
     with pytest.raises(ValueError, match="three hours"):
         trip_request(depart="10:00", return_by="12:00")
+
+
+def test_daylight_does_not_matter_indoors() -> None:
+    tower = attraction("tower", interests=["views"], opening={"status": "always"})
+    assert options_on(town(tower), trip_request(), Weather())[0].periods[0][1] == 22 * 60
+
+
+def test_near_places_and_matching_visits_score_higher() -> None:
+    near, far = town(), town(attraction("museum", lon=6.60), id="far", lon=6.60)
+    ideas = suggest([far, near], trip_request(), [Weather()] * 2)
+    assert [idea.destination.id for idea in ideas] == ["town", "far"]
+    place = town(attraction("a", interests=["art"]), attraction("b", interests=["history"]))
+    art, history = options_on(place, trip_request(interests=["art"]), Weather())
+    assert art.score > history.score
+
+
+def test_better_places_are_drawn_more_often() -> None:
+    good = town(attraction("a", interests=["art"]))
+    weak = [
+        town(
+            attraction(f"m{i}", interests=["art"], visit_minutes=15, lon=6.70),
+            id=f"weak-{i}", lon=6.70,
+        )
+        for i in range(5)
+    ]  # fmt: skip
+    ideas = suggest([*weak, good], trip_request(interests=["art"]), [Weather()] * 6)
+    assert len(ideas) == 6
+    picks = [surprise(ideas, seed=seed).destination.id for seed in range(300)]
+    counts = {name: picks.count(name) for name in set(picks)}
+    assert max(counts, key=lambda name: counts[name]) == "town"
+    assert len(counts) == 3, "only the better half is drawn"
+
+
+def test_far_walks_are_not_promised() -> None:
+    """Regression: ideas named places that the plan then left out."""
+    place = town(attraction("near"), attraction("ruin", lat=51.515))  # 29 minutes each way
+    easy, active = rate(place, activity="easy"), rate(place, activity="active")
+    assert easy is not None
+    assert active is not None
+    assert (easy.things_to_do, active.things_to_do) == (1, 2)
+    assert "Ruin is a longer walk than you want" in easy.cautions
+    assert not any("Ruin" in reason for reason in easy.reasons)
+
+
+def test_things_to_do_counts_only_what_you_can_afford() -> None:
+    place = town(attraction("dear"), attraction("free", price={"status": "free"}))
+    idea = rate(place, budget_cents=0)
+    assert idea is not None
+    assert idea.things_to_do == 1
+
+
+@pytest.mark.parametrize(("depart", "back"), [("20:00", "00:30"), ("10:00", "10:00")])
+def test_days_end_before_midnight(depart: str, back: str) -> None:
+    with pytest.raises(ValueError, match="before midnight"):
+        trip_request(depart=depart, return_by=back)

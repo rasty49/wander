@@ -31,6 +31,7 @@ class Weather(BaseModel):
     """Highest hourly probability in per cent."""
     rain_mm: float | None = None
     wind_kmh: float | None = None
+    source: str = ATTRIBUTION
 
     @property
     def wet(self) -> bool:

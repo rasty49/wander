@@ -237,7 +237,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "muenster-picasso-museum",
@@ -464,7 +465,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       }
     ]
   },
@@ -616,7 +618,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "burg-luedinghausen-outside",
@@ -988,7 +991,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "soest-museum-morgner",
@@ -1091,7 +1095,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "soest-osthofentor",
@@ -1362,7 +1367,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "altena-erlebnisaufzug",
@@ -1455,7 +1461,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "altena-drahtmuseum",
@@ -1555,7 +1562,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       }
     ]
   },
@@ -1960,7 +1968,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "attendorn-suedsauerlandmuseum",
@@ -2064,7 +2073,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "attendorn-history-trail",
@@ -2278,7 +2288,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "freudenberg-technikmuseum",
@@ -2537,7 +2548,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "externsteine-info-centre",
@@ -2660,7 +2672,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       }
     ]
   },
@@ -2819,7 +2832,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "hermannsdenkmal-hermanneum",
@@ -3229,7 +3243,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "paderborn-kaiserpfalz",
@@ -3332,7 +3347,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       }
     ]
   },
@@ -3508,7 +3524,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "monschau-fotografie-forum",
@@ -3609,7 +3626,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "monschau-mustard-mill",
@@ -3624,62 +3642,8 @@
         "visit_minutes": 35,
         "summary": "A family has ground mustard here for generations. See the old mill and taste unusual flavours in the shop.",
         "opening": {
-          "status": "hours",
-          "seasons": [
-            {
-              "start": "01-01",
-              "end": "12-31",
-              "hours": {
-                "mon": [
-                  [
-                    "10:00",
-                    "18:00"
-                  ]
-                ],
-                "tue": [
-                  [
-                    "10:00",
-                    "18:00"
-                  ]
-                ],
-                "wed": [
-                  [
-                    "10:00",
-                    "18:00"
-                  ]
-                ],
-                "thu": [
-                  [
-                    "10:00",
-                    "18:00"
-                  ]
-                ],
-                "fri": [
-                  [
-                    "10:00",
-                    "18:00"
-                  ]
-                ],
-                "sat": [
-                  [
-                    "10:00",
-                    "16:00"
-                  ]
-                ]
-              }
-            }
-          ],
-          "closed_on": [
-            "12-24",
-            "12-25",
-            "12-26",
-            "12-31",
-            "01-01"
-          ],
-          "closed_periods": [],
-          "holidays": "unknown",
-          "last_admission_minutes": 0,
-          "note": "These are the shop hours. The website lists none for Sunday, so we treat Sunday as closed. Mill tours only by arrangement."
+          "status": "unknown",
+          "note": "We could not confirm which hours apply to the mill in Monschau. Mill tours only by arrangement."
         },
         "price": {
           "status": "unknown",

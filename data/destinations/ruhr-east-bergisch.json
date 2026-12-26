@@ -213,7 +213,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       }
     ]
   },
@@ -410,7 +411,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       }
     ]
   },
@@ -536,7 +538,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "muttental-mining-trail",
@@ -767,7 +770,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       }
     ]
   },
@@ -1039,7 +1043,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "mkk-dortmund",
@@ -1133,7 +1138,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       }
     ]
   },
@@ -1253,7 +1259,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       }
     ]
   },
@@ -1360,7 +1367,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       }
     ]
   },
@@ -1463,31 +1471,71 @@
                 "mon": [
                   [
                     "10:30",
-                    "16:10"
+                    "12:00"
+                  ],
+                  [
+                    "12:00",
+                    "13:30"
+                  ],
+                  [
+                    "14:00",
+                    "15:30"
                   ]
                 ],
                 "tue": [
                   [
                     "10:30",
-                    "16:10"
+                    "12:00"
+                  ],
+                  [
+                    "12:00",
+                    "13:30"
+                  ],
+                  [
+                    "14:00",
+                    "15:30"
                   ]
                 ],
                 "wed": [
                   [
                     "10:30",
-                    "16:10"
+                    "12:00"
+                  ],
+                  [
+                    "12:00",
+                    "13:30"
+                  ],
+                  [
+                    "14:00",
+                    "15:30"
                   ]
                 ],
                 "thu": [
                   [
                     "10:30",
-                    "16:10"
+                    "12:00"
+                  ],
+                  [
+                    "12:00",
+                    "13:30"
+                  ],
+                  [
+                    "14:00",
+                    "15:30"
                   ]
                 ],
                 "fri": [
                   [
                     "10:30",
-                    "16:10"
+                    "12:00"
+                  ],
+                  [
+                    "12:00",
+                    "13:30"
+                  ],
+                  [
+                    "14:00",
+                    "15:30"
                   ]
                 ],
                 "sat": [
@@ -1511,31 +1559,91 @@
                 "mon": [
                   [
                     "10:30",
-                    "17:10"
+                    "12:00"
+                  ],
+                  [
+                    "12:00",
+                    "13:30"
+                  ],
+                  [
+                    "13:30",
+                    "15:00"
+                  ],
+                  [
+                    "15:00",
+                    "16:30"
                   ]
                 ],
                 "tue": [
                   [
                     "10:30",
-                    "17:10"
+                    "12:00"
+                  ],
+                  [
+                    "12:00",
+                    "13:30"
+                  ],
+                  [
+                    "13:30",
+                    "15:00"
+                  ],
+                  [
+                    "15:00",
+                    "16:30"
                   ]
                 ],
                 "wed": [
                   [
                     "10:30",
-                    "17:10"
+                    "12:00"
+                  ],
+                  [
+                    "12:00",
+                    "13:30"
+                  ],
+                  [
+                    "13:30",
+                    "15:00"
+                  ],
+                  [
+                    "15:00",
+                    "16:30"
                   ]
                 ],
                 "thu": [
                   [
                     "10:30",
-                    "17:10"
+                    "12:00"
+                  ],
+                  [
+                    "12:00",
+                    "13:30"
+                  ],
+                  [
+                    "13:30",
+                    "15:00"
+                  ],
+                  [
+                    "15:00",
+                    "16:30"
                   ]
                 ],
                 "fri": [
                   [
                     "10:30",
-                    "17:10"
+                    "12:00"
+                  ],
+                  [
+                    "12:00",
+                    "13:30"
+                  ],
+                  [
+                    "13:30",
+                    "15:00"
+                  ],
+                  [
+                    "15:00",
+                    "16:30"
                   ]
                 ],
                 "sat": [
@@ -1559,31 +1667,71 @@
                 "mon": [
                   [
                     "10:30",
-                    "16:10"
+                    "12:00"
+                  ],
+                  [
+                    "12:00",
+                    "13:30"
+                  ],
+                  [
+                    "14:00",
+                    "15:30"
                   ]
                 ],
                 "tue": [
                   [
                     "10:30",
-                    "16:10"
+                    "12:00"
+                  ],
+                  [
+                    "12:00",
+                    "13:30"
+                  ],
+                  [
+                    "14:00",
+                    "15:30"
                   ]
                 ],
                 "wed": [
                   [
                     "10:30",
-                    "16:10"
+                    "12:00"
+                  ],
+                  [
+                    "12:00",
+                    "13:30"
+                  ],
+                  [
+                    "14:00",
+                    "15:30"
                   ]
                 ],
                 "thu": [
                   [
                     "10:30",
-                    "16:10"
+                    "12:00"
+                  ],
+                  [
+                    "12:00",
+                    "13:30"
+                  ],
+                  [
+                    "14:00",
+                    "15:30"
                   ]
                 ],
                 "fri": [
                   [
                     "10:30",
-                    "16:10"
+                    "12:00"
+                  ],
+                  [
+                    "12:00",
+                    "13:30"
+                  ],
+                  [
+                    "14:00",
+                    "15:30"
                   ]
                 ],
                 "sat": [
@@ -1676,7 +1824,7 @@
           "closed_periods": [],
           "holidays": "normal",
           "last_admission_minutes": 40,
-          "note": "Entry only with a tour; the times here run from the first tour to the end of the last. Weekends, holidays and school holidays: a tour about every 40 to 50 minutes. Mon to Fri in March and November: 10:30, 12:00, 14:00, 15:30. Mon to Fri from April to October: 10:30, 12:00, 13:30, 15:00, 16:30. In January, February and December only on weekends, public holidays and in the NRW Christmas holidays. On 24 and 26 December 2026 only special Christmas tours. No booking for individuals."
+          "note": "Entry only with a tour. From Monday to Friday the plan starts at a tour time. Weekends, holidays and school holidays: a tour about every 40 to 50 minutes. Mon to Fri in March and November: 10:30, 12:00, 14:00, 15:30. Mon to Fri from April to October: 10:30, 12:00, 13:30, 15:00, 16:30. In January, February and December only on weekends, public holidays and in the NRW Christmas holidays. On 24 and 26 December 2026 only special Christmas tours. No booking for individuals."
         },
         "price": {
           "status": "paid",
@@ -1708,7 +1856,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "sonderhorst-burgberg-walk",
@@ -1891,7 +2040,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "luisenviertel-wuppertal",
@@ -2179,7 +2329,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       }
     ]
   },
@@ -2331,7 +2482,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       }
     ]
   },
@@ -2554,7 +2706,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       }
     ]
   }

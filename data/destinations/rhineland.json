@@ -212,7 +212,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "cologne-cathedral-tower",
@@ -370,7 +371,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "cologne-museum-ludwig",
@@ -520,7 +522,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "cologne-roman-museum-belgisches-haus",
@@ -625,7 +628,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       }
     ]
   },
@@ -786,7 +790,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "koenigswinter-drachenfels-ruin",
@@ -1010,7 +1015,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       }
     ]
   },
@@ -1581,7 +1587,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "bonn-bundeskunsthalle",
@@ -2184,7 +2191,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "bonn-kunstmuseum",
@@ -2285,7 +2293,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       }
     ]
   },
@@ -2382,7 +2391,8 @@
           "status": "paid",
           "adult_cents": 1700,
           "student_cents": 1200,
-          "note": "Price during the Warhol exhibition, until 5 April 2027. The usual price is 15 euros, students 10 euros. From 17:00 the ticket costs 10 euros. Students of the University of Bonn enter free."
+          "note": "Price during the Warhol exhibition, until 5 April 2027. The usual price is 15 euros, students 10 euros. From 17:00 the ticket costs 10 euros. Students of the University of Bonn enter free.",
+          "valid_until": "2027-04-05"
         },
         "sources": [
           {
@@ -2755,7 +2765,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "moyland-sculpture-park",
@@ -3058,7 +3069,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       }
     ]
   },
@@ -3314,7 +3326,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "neanderthal-discovery-site",
@@ -3558,7 +3571,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "neanderthal-art-trail",
@@ -3991,7 +4005,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "duesseldorf-old-town-rhine-promenade",
@@ -4236,7 +4251,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       }
     ]
   },
@@ -4647,7 +4663,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "aachen-cathedral-treasury",
@@ -4814,7 +4831,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "aachen-centre-charlemagne",
@@ -4910,7 +4928,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "aachen-town-hall",
@@ -5061,7 +5080,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       }
     ]
   },
@@ -5577,7 +5597,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       }
     ]
   },
@@ -5745,7 +5766,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "hombroich-rocket-station",
@@ -5839,7 +5861,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "hombroich-langen-foundation",
@@ -5979,7 +6002,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       }
     ]
   }

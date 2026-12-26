@@ -117,3 +117,69 @@ def test_public_holidays() -> None:
     assert {date(2027, 3, 26), date(2027, 3, 29), date(2027, 5, 6), date(2027, 5, 27)} <= days
     assert date(2027, 1, 6) not in days  # Epiphany is no holiday in NRW
     assert len(days) == 11
+
+
+def test_the_first_matching_season_wins() -> None:
+    """Special days are listed before the season that contains them."""
+    week = {day: [["10:00", "18:00"]] for day in ("fri", "sat")}
+    special = {"start": "05-08", "end": "05-08", "hours": {"sat": [["12:00", "14:00"]]}}
+    values = {
+        "status": "hours",
+        "seasons": [special, {"start": "01-01", "end": "12-31", "hours": week}],
+    }
+    assert opening_on(Opening.model_validate(values), date(2027, 5, 8))[1] == ((720, 840),)
+
+
+def whole_year(**values: Any) -> Opening:
+    week = {day: [["10:00", "18:00"]] for day in ("tue", "wed", "thu", "fri", "sat", "sun")}
+    seasons = [{"start": "01-01", "end": "12-31", "hours": week}]
+    return Opening.model_validate({"status": "hours", "seasons": seasons} | values)
+
+
+@pytest.mark.parametrize(
+    ("opening", "day", "state"),
+    [
+        (whole_year(holidays="closed"), date(2027, 10, 3), "closed"),
+        (whole_year(holidays="normal"), date(2027, 10, 3), "open"),
+        # Easter Monday: normal hours would say closed, but many places open then.
+        (whole_year(holidays="normal"), date(2027, 3, 29), "unknown"),
+        (whole_year(holidays="normal"), date(2027, 4, 5), "closed"),
+        # Christmas Eve is no public holiday, and a normal week does not describe it.
+        (whole_year(), date(2027, 12, 24), "unknown"),
+        (whole_year(), date(2027, 12, 31), "unknown"),
+        (whole_year(closed_on=["12-24"]), date(2027, 12, 24), "closed"),
+        (whole_year(valid_until="2027-11-28"), date(2027, 11, 28), "open"),
+        (whole_year(valid_until="2027-11-28"), date(2027, 11, 30), "unknown"),
+    ],
+)
+def test_silence_is_not_a_fact(opening: Opening, day: date, state: str) -> None:
+    assert opening_on(opening, day)[0] == state
+
+
+def test_facts_expire() -> None:
+    """Checked on 26 December 2026, trusted for 270 days."""
+    place = Destination.model_validate(changed(opening=whole_year().model_dump())).attractions[0]
+    last, later = date(2027, 9, 22), date(2027, 9, 23)
+    assert place.opening_on(last)[0] is OpenState.OPEN
+    assert place.opening_on(later)[0] is OpenState.UNKNOWN
+    assert place.cost_on(last, student=False) == 800
+    assert place.cost_on(later, student=False) is None
+
+
+def test_a_price_can_end_earlier() -> None:
+    price = {"status": "paid", "adult_cents": 1700, "valid_until": "2027-04-05"}
+    place = Destination.model_validate(changed(price=price)).attractions[0]
+    assert place.cost_on(date(2027, 4, 5), student=True) == 1700
+    assert place.cost_on(date(2027, 4, 6), student=True) is None
+
+
+def test_a_free_street_stays_free() -> None:
+    street = changed(opening={"status": "always"}, price={"status": "free"})
+    place = Destination.model_validate(street).attractions[0]
+    assert place.opening_on(date(2030, 7, 6))[0] is OpenState.OPEN
+    assert place.cost_on(date(2030, 7, 6), student=False) == 0
+
+
+def test_a_missing_catalogue_is_an_error(tmp_path: Path) -> None:
+    with pytest.raises(FileNotFoundError, match="No destinations"):
+        load(tmp_path)

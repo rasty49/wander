@@ -11,4 +11,10 @@ class Settings(BaseSettings):
     )
 
     database_url: str = ""
-    """PostgreSQL address. Without it everything works except saving adventures."""
+    """PostgreSQL address. Without it everything works except saving days."""
+    contact: str = ""
+    """URL or e-mail address shown to VRR. It lets them reach whoever runs this copy."""
+    demo: bool = False
+    """Invented connections and weather. Works offline."""
+    demo_delay_seconds: float = 0
+    """Pretends that each question to the timetable takes this long. For benchmarks."""

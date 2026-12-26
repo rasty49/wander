@@ -58,8 +58,10 @@ class TripRequest(BaseModel):
 
     @model_validator(mode="after")
     def _long_enough(self) -> Self:
+        if self.return_by <= self.depart:
+            raise ValueError("Wander plans days that end before midnight.")
         if self.latest_return - self.earliest_departure < timedelta(hours=3):
-            raise ValueError("a trip needs at least three hours")
+            raise ValueError("A trip needs at least three hours.")
         return self
 
     @property

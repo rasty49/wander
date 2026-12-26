@@ -1,8 +1,9 @@
-"""The hand-checked catalogue of destinations.
+"""The catalogue of destinations.
 
 A destination is an area you travel to. It holds one or more attractions within walking
 distance of each other. Facts that change, meaning opening times and prices, need a source
-and a date. What is not known is marked unknown. It is never guessed.
+and a date. What is not known is marked unknown. It is never guessed. Facts also expire,
+because opening times and prices change.
 
 Check the files with ``python -m wander.catalogue``.
 """
@@ -19,6 +20,10 @@ from typing import Annotated, Literal, Self
 from pydantic import BaseModel, ConfigDict, Field, HttpUrl, StringConstraints, model_validator
 
 DATA = Path(__file__).resolve().parents[3] / "data" / "destinations"
+TRUST = timedelta(days=270)
+"""Opening times and prices older than this count as unknown."""
+SILENT_DAYS = ("12-24", "12-31")
+"""No public holidays, but many places close early. A normal week does not cover them."""
 WEEKDAYS = ("mon", "tue", "wed", "thu", "fri", "sat", "sun")
 
 Slug = Annotated[str, StringConstraints(pattern=r"^[a-z0-9]+(-[a-z0-9]+)*$")]
@@ -82,6 +87,11 @@ class Season(_Model):
             return self.start <= key <= self.end
         return key >= self.start or key <= self.end
 
+    @property
+    def days(self) -> int:
+        start, end = (date.fromisoformat(f"2028-{key}") for key in (self.start, self.end))
+        return (end - start).days % 366 + 1
+
 
 class Opening(_Model):
     status: Literal["always", "hours", "unknown"]
@@ -93,6 +103,8 @@ class Opening(_Model):
     """Announced closures, such as renovation. Both ends included."""
     holidays: Literal["normal", "closed", "unknown"] = "unknown"
     """What the source says about public holidays not listed in ``closed_on``."""
+    valid_until: date | None = None
+    """Last day for which the source gives these hours, such as the end of an exhibition."""
     last_admission_minutes: int = Field(default=0, ge=0, le=240)
     """Last admission this long before closing."""
     note: str = ""
@@ -109,6 +121,8 @@ class Price(_Model):
     adult_cents: int | None = Field(default=None, ge=0)
     student_cents: int | None = Field(default=None, ge=0)
     """Regular price for university students. ``None`` if the source names none."""
+    valid_until: date | None = None
+    """Last day for which the source gives this price."""
     note: str = ""
 
     @model_validator(mode="after")
@@ -133,6 +147,8 @@ class Attraction(_Model):
     opening: Opening
     price: Price
     sources: tuple[Source, ...] = Field(min_length=1)
+    confirmed: date | None = None
+    """When a second, independent reading of the sources gave the same facts."""
 
     @model_validator(mode="after")
     def _sourced(self) -> Self:
@@ -142,6 +158,29 @@ class Attraction(_Model):
         if self.price.status != "unknown" and "price" not in covered:
             raise ValueError(f"{self.id}: the price needs a source")
         return self
+
+    def opening_on(self, day: date) -> tuple[OpenState, tuple[tuple[int, int], ...]]:
+        if self.opening.status == "hours" and day > self._checked("opening") + TRUST:
+            return OpenState.UNKNOWN, ()
+        return opening_on(self.opening, day)
+
+    def cost_on(self, day: date, *, student: bool) -> int | None:
+        """What a visit costs in cents. ``None`` means that nobody knows."""
+        price = self.price
+        if price.status == "free" and self.opening.status == "always":
+            return 0  # a street or a landscape
+        if price.status == "unknown" or day > self._checked("price") + TRUST:
+            return None
+        if price.valid_until is not None and day > price.valid_until:
+            return None
+        if price.status == "free":
+            return 0
+        if student and price.student_cents is not None:
+            return price.student_cents
+        return price.adult_cents
+
+    def _checked(self, topic: str) -> date:
+        return min(source.checked for source in self.sources if topic in source.covers)
 
 
 class Destination(_Model):
@@ -159,6 +198,8 @@ class Destination(_Model):
 
 def load(folder: Path = DATA) -> tuple[Destination, ...]:
     """Read and check all files. Names must be unique across files."""
+    if not any(folder.glob("*.json")):
+        raise FileNotFoundError(f"No destinations in {folder}. Run Wander from its repository.")
     found: list[Destination] = []
     for path in sorted(folder.glob("*.json")):
         for entry in json.loads(path.read_text(encoding="utf-8")):
@@ -178,22 +219,29 @@ class OpenState(StrEnum):
 
 def opening_on(opening: Opening, day: date) -> tuple[OpenState, tuple[tuple[int, int], ...]]:
     """Opening periods of one day in minutes after midnight, or why there are none."""
+    key = f"{day:%m-%d}"
     if any(start <= day <= end for start, end in opening.closed_periods):
         return OpenState.CLOSED, ()
-    if f"{day:%m-%d}" in opening.closed_on:
+    if key in opening.closed_on:
         return OpenState.CLOSED, ()
     if opening.status == "always":
         return OpenState.OPEN, ((0, 24 * 60),)
     if opening.status == "unknown":
         return OpenState.UNKNOWN, ()
-    if day in public_holidays(day.year) and opening.holidays != "normal":
+    if opening.valid_until is not None and day > opening.valid_until:
+        return OpenState.UNKNOWN, ()
+    holiday = day in public_holidays(day.year)
+    if holiday and opening.holidays != "normal":
         closed = opening.holidays == "closed"
         return (OpenState.CLOSED if closed else OpenState.UNKNOWN), ()
     for season in opening.seasons:
         if season.covers(day):
+            if key in SILENT_DAYS and season.days > 31:
+                return OpenState.UNKNOWN, ()
             periods = season.hours.get(WEEKDAYS[day.weekday()], ())  # type: ignore[call-overload]
             if not periods:
-                return OpenState.CLOSED, ()
+                # Many museums open on a holiday that falls on their closing day.
+                return (OpenState.UNKNOWN if holiday else OpenState.CLOSED), ()
             return OpenState.OPEN, tuple((minutes(a), minutes(b)) for a, b in periods)
     return OpenState.UNKNOWN, ()
 

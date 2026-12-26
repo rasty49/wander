@@ -1,1649 +1,1798 @@
 {
- "openapi": "3.1.0",
- "info": {
-  "title": "Wander",
-  "version": "0.1.0"
- },
- "paths": {
-  "/api/health": {
-   "get": {
-    "summary": "Health",
-    "operationId": "health_api_health_get",
-    "responses": {
-     "200": {
-      "description": "Successful Response",
-      "content": {
-       "application/json": {
-        "schema": {
-         "$ref": "#/components/schemas/Health"
-        }
-       }
-      }
-     }
-    }
-   }
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Wander",
+    "version": "0.1.0"
   },
-  "/api/destinations": {
-   "get": {
-    "summary": "Catalogue",
-    "operationId": "catalogue_api_destinations_get",
-    "responses": {
-     "200": {
-      "description": "Successful Response",
-      "content": {
-       "application/json": {
-        "schema": {
-         "items": {
-          "$ref": "#/components/schemas/Destination"
-         },
-         "type": "array",
-         "title": "Response Catalogue Api Destinations Get"
+  "paths": {
+    "/api/health": {
+      "get": {
+        "summary": "Health",
+        "operationId": "health_api_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Health"
+                }
+              }
+            }
+          }
         }
-       }
       }
-     }
-    }
-   }
-  },
-  "/api/stops": {
-   "get": {
-    "summary": "Stops",
-    "operationId": "stops_api_stops_get",
-    "parameters": [
-     {
-      "name": "q",
-      "in": "query",
-      "required": true,
-      "schema": {
-       "type": "string",
-       "minLength": 3,
-       "maxLength": 80,
-       "title": "Q"
-      }
-     }
-    ],
-    "responses": {
-     "200": {
-      "description": "Successful Response",
-      "content": {
-       "application/json": {
-        "schema": {
-         "type": "array",
-         "items": {
-          "$ref": "#/components/schemas/Origin"
-         },
-         "title": "Response Stops Api Stops Get"
+    },
+    "/api/destinations": {
+      "get": {
+        "summary": "Catalogue",
+        "operationId": "catalogue_api_destinations_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/Destination"
+                  },
+                  "type": "array",
+                  "title": "Response Catalogue Api Destinations Get"
+                }
+              }
+            }
+          }
         }
-       }
       }
-     },
-     "422": {
-      "description": "Validation Error",
-      "content": {
-       "application/json": {
-        "schema": {
-         "$ref": "#/components/schemas/HTTPValidationError"
-        }
-       }
-      }
-     }
-    }
-   }
-  },
-  "/api/ideas": {
-   "post": {
-    "summary": "Ideas",
-    "description": "Ranked from local data only. No live transport request is made.",
-    "operationId": "ideas_api_ideas_post",
-    "requestBody": {
-     "content": {
-      "application/json": {
-       "schema": {
-        "$ref": "#/components/schemas/TripRequest"
-       }
-      }
-     },
-     "required": true
     },
-    "responses": {
-     "200": {
-      "description": "Successful Response",
-      "content": {
-       "application/json": {
-        "schema": {
-         "$ref": "#/components/schemas/Ideas"
-        }
-       }
-      }
-     },
-     "422": {
-      "description": "Validation Error",
-      "content": {
-       "application/json": {
-        "schema": {
-         "$ref": "#/components/schemas/HTTPValidationError"
-        }
-       }
-      }
-     }
-    }
-   }
-  },
-  "/api/surprise": {
-   "post": {
-    "summary": "Surprise Me",
-    "operationId": "surprise_me_api_surprise_post",
-    "requestBody": {
-     "content": {
-      "application/json": {
-       "schema": {
-        "$ref": "#/components/schemas/SurpriseRequest"
-       }
-      }
-     },
-     "required": true
-    },
-    "responses": {
-     "200": {
-      "description": "Successful Response",
-      "content": {
-       "application/json": {
-        "schema": {
-         "$ref": "#/components/schemas/Idea"
-        }
-       }
-      }
-     },
-     "422": {
-      "description": "Validation Error",
-      "content": {
-       "application/json": {
-        "schema": {
-         "$ref": "#/components/schemas/HTTPValidationError"
-        }
-       }
-      }
-     }
-    }
-   }
-  },
-  "/api/trips": {
-   "post": {
-    "summary": "Trips",
-    "description": "A complete day with live connections, for one destination the traveller chose.",
-    "operationId": "trips_api_trips_post",
-    "requestBody": {
-     "content": {
-      "application/json": {
-       "schema": {
-        "$ref": "#/components/schemas/TripChoice"
-       }
-      }
-     },
-     "required": true
-    },
-    "responses": {
-     "200": {
-      "description": "Successful Response",
-      "content": {
-       "application/json": {
-        "schema": {
-         "$ref": "#/components/schemas/Trip"
-        }
-       }
-      }
-     },
-     "422": {
-      "description": "Validation Error",
-      "content": {
-       "application/json": {
-        "schema": {
-         "$ref": "#/components/schemas/HTTPValidationError"
-        }
-       }
-      }
-     }
-    }
-   }
-  },
-  "/api/adventures": {
-   "post": {
-    "summary": "Save",
-    "operationId": "save_api_adventures_post",
-    "requestBody": {
-     "content": {
-      "application/json": {
-       "schema": {
-        "$ref": "#/components/schemas/NewAdventure"
-       }
-      }
-     },
-     "required": true
-    },
-    "responses": {
-     "201": {
-      "description": "Successful Response",
-      "content": {
-       "application/json": {
-        "schema": {
-         "$ref": "#/components/schemas/Adventure"
-        }
-       }
-      }
-     },
-     "422": {
-      "description": "Validation Error",
-      "content": {
-       "application/json": {
-        "schema": {
-         "$ref": "#/components/schemas/HTTPValidationError"
-        }
-       }
-      }
-     }
-    }
-   }
-  },
-  "/api/adventures/{adventure_id}": {
-   "get": {
-    "summary": "Saved",
-    "operationId": "saved_api_adventures__adventure_id__get",
-    "parameters": [
-     {
-      "name": "adventure_id",
-      "in": "path",
-      "required": true,
-      "schema": {
-       "type": "string",
-       "title": "Adventure Id"
-      }
-     }
-    ],
-    "responses": {
-     "200": {
-      "description": "Successful Response",
-      "content": {
-       "application/json": {
-        "schema": {
-         "$ref": "#/components/schemas/Adventure"
-        }
-       }
-      }
-     },
-     "422": {
-      "description": "Validation Error",
-      "content": {
-       "application/json": {
-        "schema": {
-         "$ref": "#/components/schemas/HTTPValidationError"
-        }
-       }
-      }
-     }
-    }
-   }
-  },
-  "/api/adventures/{adventure_id}/completed": {
-   "post": {
-    "summary": "Completed",
-    "operationId": "completed_api_adventures__adventure_id__completed_post",
-    "parameters": [
-     {
-      "name": "adventure_id",
-      "in": "path",
-      "required": true,
-      "schema": {
-       "type": "string",
-       "title": "Adventure Id"
-      }
-     }
-    ],
-    "responses": {
-     "200": {
-      "description": "Successful Response",
-      "content": {
-       "application/json": {
-        "schema": {
-         "$ref": "#/components/schemas/Adventure"
-        }
-       }
-      }
-     },
-     "422": {
-      "description": "Validation Error",
-      "content": {
-       "application/json": {
-        "schema": {
-         "$ref": "#/components/schemas/HTTPValidationError"
-        }
-       }
-      }
-     }
-    }
-   }
-  }
- },
- "components": {
-  "schemas": {
-   "Activity": {
-    "type": "string",
-    "enum": [
-     "easy",
-     "normal",
-     "active"
-    ],
-    "title": "Activity"
-   },
-   "Adventure": {
-    "properties": {
-     "id": {
-      "type": "string",
-      "title": "Id"
-     },
-     "request": {
-      "$ref": "#/components/schemas/TripRequest"
-     },
-     "trip": {
-      "$ref": "#/components/schemas/Trip"
-     },
-     "created_at": {
-      "type": "string",
-      "format": "date-time",
-      "title": "Created At"
-     },
-     "completed_at": {
-      "anyOf": [
-       {
-        "type": "string",
-        "format": "date-time"
-       },
-       {
-        "type": "null"
-       }
-      ],
-      "title": "Completed At"
-     }
-    },
-    "type": "object",
-    "required": [
-     "id",
-     "request",
-     "trip",
-     "created_at"
-    ],
-    "title": "Adventure"
-   },
-   "Attraction": {
-    "properties": {
-     "id": {
-      "type": "string",
-      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
-      "title": "Id"
-     },
-     "name": {
-      "type": "string",
-      "title": "Name"
-     },
-     "lat": {
-      "type": "number",
-      "maximum": 52.6,
-      "minimum": 50.3,
-      "title": "Lat"
-     },
-     "lon": {
-      "type": "number",
-      "maximum": 9.5,
-      "minimum": 5.8,
-      "title": "Lon"
-     },
-     "interests": {
-      "items": {
-       "$ref": "#/components/schemas/Interest"
-      },
-      "type": "array",
-      "minItems": 1,
-      "uniqueItems": true,
-      "title": "Interests"
-     },
-     "indoor": {
-      "type": "boolean",
-      "title": "Indoor"
-     },
-     "visit_minutes": {
-      "type": "integer",
-      "maximum": 300.0,
-      "minimum": 15.0,
-      "title": "Visit Minutes"
-     },
-     "summary": {
-      "type": "string",
-      "maxLength": 240,
-      "minLength": 20,
-      "title": "Summary"
-     },
-     "opening": {
-      "$ref": "#/components/schemas/Opening"
-     },
-     "price": {
-      "$ref": "#/components/schemas/Price"
-     },
-     "sources": {
-      "items": {
-       "$ref": "#/components/schemas/Source"
-      },
-      "type": "array",
-      "minItems": 1,
-      "title": "Sources"
-     }
-    },
-    "additionalProperties": false,
-    "type": "object",
-    "required": [
-     "id",
-     "name",
-     "lat",
-     "lon",
-     "interests",
-     "indoor",
-     "visit_minutes",
-     "summary",
-     "opening",
-     "price",
-     "sources"
-    ],
-    "title": "Attraction"
-   },
-   "Category": {
-    "type": "string",
-    "enum": [
-     "castle",
-     "old_town",
-     "museum",
-     "industry",
-     "nature",
-     "lake",
-     "culture",
-     "unusual"
-    ],
-    "title": "Category"
-   },
-   "Costs": {
-    "properties": {
-     "transport": {
-      "type": "string",
-      "enum": [
-       "covered",
-       "unknown",
-       "not_covered"
-      ],
-      "title": "Transport"
-     },
-     "transport_note": {
-      "type": "string",
-      "title": "Transport Note"
-     },
-     "admissions_cents": {
-      "type": "integer",
-      "title": "Admissions Cents"
-     },
-     "budget_cents": {
-      "type": "integer",
-      "title": "Budget Cents"
-     },
-     "left_cents": {
-      "type": "integer",
-      "title": "Left Cents"
-     },
-     "complete": {
-      "type": "boolean",
-      "title": "Complete"
-     }
-    },
-    "type": "object",
-    "required": [
-     "transport",
-     "transport_note",
-     "admissions_cents",
-     "budget_cents",
-     "left_cents",
-     "complete"
-    ],
-    "title": "Costs"
-   },
-   "Destination": {
-    "properties": {
-     "id": {
-      "type": "string",
-      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
-      "title": "Id"
-     },
-     "name": {
-      "type": "string",
-      "title": "Name"
-     },
-     "city": {
-      "type": "string",
-      "title": "City"
-     },
-     "category": {
-      "$ref": "#/components/schemas/Category"
-     },
-     "lat": {
-      "type": "number",
-      "maximum": 52.6,
-      "minimum": 50.3,
-      "title": "Lat"
-     },
-     "lon": {
-      "type": "number",
-      "maximum": 9.5,
-      "minimum": 5.8,
-      "title": "Lon"
-     },
-     "tagline": {
-      "type": "string",
-      "maxLength": 80,
-      "minLength": 10,
-      "title": "Tagline"
-     },
-     "summary": {
-      "type": "string",
-      "maxLength": 400,
-      "minLength": 40,
-      "title": "Summary"
-     },
-     "attractions": {
-      "items": {
-       "$ref": "#/components/schemas/Attraction"
-      },
-      "type": "array",
-      "maxItems": 8,
-      "minItems": 1,
-      "title": "Attractions"
-     }
-    },
-    "additionalProperties": false,
-    "type": "object",
-    "required": [
-     "id",
-     "name",
-     "city",
-     "category",
-     "lat",
-     "lon",
-     "tagline",
-     "summary",
-     "attractions"
-    ],
-    "title": "Destination"
-   },
-   "HTTPValidationError": {
-    "properties": {
-     "detail": {
-      "items": {
-       "$ref": "#/components/schemas/ValidationError"
-      },
-      "type": "array",
-      "title": "Detail"
-     }
-    },
-    "type": "object",
-    "title": "HTTPValidationError"
-   },
-   "Health": {
-    "properties": {
-     "status": {
-      "type": "string",
-      "title": "Status",
-      "default": "ok"
-     },
-     "destinations": {
-      "type": "integer",
-      "title": "Destinations"
-     },
-     "saving": {
-      "type": "boolean",
-      "title": "Saving"
-     }
-    },
-    "type": "object",
-    "required": [
-     "destinations",
-     "saving"
-    ],
-    "title": "Health"
-   },
-   "Idea": {
-    "properties": {
-     "destination": {
-      "$ref": "#/components/schemas/Destination"
-     },
-     "score": {
-      "type": "integer",
-      "title": "Score"
-     },
-     "reasons": {
-      "items": {
-       "type": "string"
-      },
-      "type": "array",
-      "title": "Reasons"
-     },
-     "cautions": {
-      "items": {
-       "type": "string"
-      },
-      "type": "array",
-      "title": "Cautions"
-     },
-     "travel_minutes_estimate": {
-      "type": "integer",
-      "title": "Travel Minutes Estimate"
-     },
-     "distance_km": {
-      "type": "integer",
-      "title": "Distance Km"
-     },
-     "weather": {
-      "$ref": "#/components/schemas/Weather"
-     },
-     "options": {
-      "items": {
-       "$ref": "#/components/schemas/Option"
-      },
-      "type": "array",
-      "title": "Options"
-     }
-    },
-    "type": "object",
-    "required": [
-     "destination",
-     "score",
-     "reasons",
-     "cautions",
-     "travel_minutes_estimate",
-     "distance_km",
-     "weather",
-     "options"
-    ],
-    "title": "Idea"
-   },
-   "Ideas": {
-    "properties": {
-     "ideas": {
-      "items": {
-       "$ref": "#/components/schemas/Idea"
-      },
-      "type": "array",
-      "title": "Ideas"
-     },
-     "considered": {
-      "type": "integer",
-      "title": "Considered"
-     },
-     "weather_source": {
-      "type": "string",
-      "title": "Weather Source",
-      "default": "Weather: Open-Meteo.com, CC BY 4.0"
-     }
-    },
-    "type": "object",
-    "required": [
-     "ideas",
-     "considered"
-    ],
-    "title": "Ideas"
-   },
-   "Interest": {
-    "type": "string",
-    "enum": [
-     "history",
-     "art",
-     "science",
-     "architecture",
-     "industry",
-     "nature",
-     "hiking",
-     "water",
-     "views",
-     "unusual"
-    ],
-    "title": "Interest"
-   },
-   "NewAdventure": {
-    "properties": {
-     "request": {
-      "$ref": "#/components/schemas/TripRequest"
-     },
-     "trip": {
-      "$ref": "#/components/schemas/Trip"
-     }
-    },
-    "type": "object",
-    "required": [
-     "request",
-     "trip"
-    ],
-    "title": "NewAdventure"
-   },
-   "OpenState": {
-    "type": "string",
-    "enum": [
-     "open",
-     "closed",
-     "unknown"
-    ],
-    "title": "OpenState"
-   },
-   "Opening": {
-    "properties": {
-     "status": {
-      "type": "string",
-      "enum": [
-       "always",
-       "hours",
-       "unknown"
-      ],
-      "title": "Status"
-     },
-     "seasons": {
-      "items": {
-       "$ref": "#/components/schemas/Season"
-      },
-      "type": "array",
-      "title": "Seasons",
-      "default": []
-     },
-     "closed_on": {
-      "items": {
-       "type": "string",
-       "pattern": "^(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$"
-      },
-      "type": "array",
-      "title": "Closed On",
-      "default": []
-     },
-     "closed_periods": {
-      "items": {
-       "prefixItems": [
-        {
-         "type": "string",
-         "format": "date"
-        },
-        {
-         "type": "string",
-         "format": "date"
-        }
-       ],
-       "type": "array",
-       "maxItems": 2,
-       "minItems": 2
-      },
-      "type": "array",
-      "title": "Closed Periods",
-      "default": []
-     },
-     "holidays": {
-      "type": "string",
-      "enum": [
-       "normal",
-       "closed",
-       "unknown"
-      ],
-      "title": "Holidays",
-      "default": "unknown"
-     },
-     "last_admission_minutes": {
-      "type": "integer",
-      "maximum": 240.0,
-      "minimum": 0.0,
-      "title": "Last Admission Minutes",
-      "default": 0
-     },
-     "note": {
-      "type": "string",
-      "title": "Note",
-      "default": ""
-     }
-    },
-    "additionalProperties": false,
-    "type": "object",
-    "required": [
-     "status"
-    ],
-    "title": "Opening"
-   },
-   "Option": {
-    "properties": {
-     "attraction": {
-      "$ref": "#/components/schemas/Attraction"
-     },
-     "state": {
-      "$ref": "#/components/schemas/OpenState"
-     },
-     "periods": {
-      "items": {
-       "prefixItems": [
-        {
-         "type": "integer"
-        },
-        {
-         "type": "integer"
-        }
-       ],
-       "type": "array",
-       "maxItems": 2,
-       "minItems": 2
-      },
-      "type": "array",
-      "title": "Periods"
-     },
-     "cost_cents": {
-      "anyOf": [
-       {
-        "type": "integer"
-       },
-       {
-        "type": "null"
-       }
-      ],
-      "title": "Cost Cents"
-     },
-     "score": {
-      "type": "integer",
-      "title": "Score"
-     },
-     "matches": {
-      "items": {
-       "$ref": "#/components/schemas/Interest"
-      },
-      "type": "array",
-      "title": "Matches"
-     }
-    },
-    "type": "object",
-    "required": [
-     "attraction",
-     "state",
-     "periods",
-     "cost_cents",
-     "score",
-     "matches"
-    ],
-    "title": "Option",
-    "description": "An attraction as it is on the chosen day."
-   },
-   "Origin": {
-    "properties": {
-     "stop_id": {
-      "type": "string",
-      "maxLength": 60,
-      "minLength": 1,
-      "title": "Stop Id"
-     },
-     "name": {
-      "type": "string",
-      "maxLength": 120,
-      "minLength": 1,
-      "title": "Name"
-     },
-     "lat": {
-      "type": "number",
-      "maximum": 55.1,
-      "minimum": 47.0,
-      "title": "Lat"
-     },
-     "lon": {
-      "type": "number",
-      "maximum": 15.1,
-      "minimum": 5.8,
-      "title": "Lon"
-     }
-    },
-    "type": "object",
-    "required": [
-     "stop_id",
-     "name",
-     "lat",
-     "lon"
-    ],
-    "title": "Origin"
-   },
-   "Price": {
-    "properties": {
-     "status": {
-      "type": "string",
-      "enum": [
-       "free",
-       "paid",
-       "unknown"
-      ],
-      "title": "Status"
-     },
-     "adult_cents": {
-      "anyOf": [
-       {
-        "type": "integer",
-        "minimum": 0.0
-       },
-       {
-        "type": "null"
-       }
-      ],
-      "title": "Adult Cents"
-     },
-     "student_cents": {
-      "anyOf": [
-       {
-        "type": "integer",
-        "minimum": 0.0
-       },
-       {
-        "type": "null"
-       }
-      ],
-      "title": "Student Cents"
-     },
-     "note": {
-      "type": "string",
-      "title": "Note",
-      "default": ""
-     }
-    },
-    "additionalProperties": false,
-    "type": "object",
-    "required": [
-     "status"
-    ],
-    "title": "Price"
-   },
-   "Ride": {
-    "properties": {
-     "legs": {
-      "items": {
-       "$ref": "#/components/schemas/RideLeg"
-      },
-      "type": "array",
-      "title": "Legs"
-     },
-     "depart": {
-      "type": "string",
-      "format": "date-time",
-      "title": "Depart"
-     },
-     "arrive": {
-      "type": "string",
-      "format": "date-time",
-      "title": "Arrive"
-     },
-     "transfers": {
-      "type": "integer",
-      "title": "Transfers"
-     },
-     "ticket": {
-      "type": "string",
-      "enum": [
-       "eligible",
-       "not_eligible",
-       "unknown"
-      ],
-      "title": "Ticket"
-     },
-     "ticket_reason": {
-      "type": "string",
-      "title": "Ticket Reason"
-     },
-     "shortest_change_minutes": {
-      "anyOf": [
-       {
-        "type": "integer"
-       },
-       {
-        "type": "null"
-       }
-      ],
-      "title": "Shortest Change Minutes"
-     },
-     "source": {
-      "type": "string",
-      "title": "Source"
-     },
-     "checked_at": {
-      "type": "string",
-      "format": "date-time",
-      "title": "Checked At"
-     }
-    },
-    "type": "object",
-    "required": [
-     "legs",
-     "depart",
-     "arrive",
-     "transfers",
-     "ticket",
-     "ticket_reason",
-     "source",
-     "checked_at"
-    ],
-    "title": "Ride",
-    "description": "A complete connection from door to door."
-   },
-   "RideLeg": {
-    "properties": {
-     "kind": {
-      "type": "string",
-      "enum": [
-       "walk",
-       "ride"
-      ],
-      "title": "Kind"
-     },
-     "line": {
-      "anyOf": [
-       {
-        "type": "string"
-       },
-       {
-        "type": "null"
-       }
-      ],
-      "title": "Line"
-     },
-     "mode": {
-      "anyOf": [
-       {
-        "type": "string"
-       },
-       {
-        "type": "null"
-       }
-      ],
-      "title": "Mode"
-     },
-     "direction": {
-      "anyOf": [
-       {
-        "type": "string"
-       },
-       {
-        "type": "null"
-       }
-      ],
-      "title": "Direction"
-     },
-     "start_name": {
-      "type": "string",
-      "title": "Start Name"
-     },
-     "end_name": {
-      "type": "string",
-      "title": "End Name"
-     },
-     "depart": {
-      "type": "string",
-      "format": "date-time",
-      "title": "Depart"
-     },
-     "arrive": {
-      "type": "string",
-      "format": "date-time",
-      "title": "Arrive"
-     },
-     "live": {
-      "type": "boolean",
-      "title": "Live",
-      "default": false
-     },
-     "delay_minutes": {
-      "anyOf": [
-       {
-        "type": "integer"
-       },
-       {
-        "type": "null"
-       }
-      ],
-      "title": "Delay Minutes"
-     },
-     "platform": {
-      "anyOf": [
-       {
-        "type": "string"
-       },
-       {
-        "type": "null"
-       }
-      ],
-      "title": "Platform"
-     },
-     "distance_m": {
-      "anyOf": [
-       {
-        "type": "integer"
-       },
-       {
-        "type": "null"
-       }
-      ],
-      "title": "Distance M"
-     },
-     "notices": {
-      "items": {
-       "type": "string"
-      },
-      "type": "array",
-      "title": "Notices",
-      "default": []
-     },
-     "path": {
-      "items": {
-       "prefixItems": [
-        {
-         "type": "number"
-        },
-        {
-         "type": "number"
-        }
-       ],
-       "type": "array",
-       "maxItems": 2,
-       "minItems": 2
-      },
-      "type": "array",
-      "title": "Path",
-      "default": []
-     }
-    },
-    "type": "object",
-    "required": [
-     "kind",
-     "start_name",
-     "end_name",
-     "depart",
-     "arrive"
-    ],
-    "title": "RideLeg"
-   },
-   "Season": {
-    "properties": {
-     "start": {
-      "type": "string",
-      "pattern": "^(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$",
-      "title": "Start"
-     },
-     "end": {
-      "type": "string",
-      "pattern": "^(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$",
-      "title": "End"
-     },
-     "hours": {
-      "additionalProperties": {
-       "items": {
-        "prefixItems": [
-         {
-          "type": "string",
-          "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$|^24:00$"
-         },
-         {
-          "type": "string",
-          "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$|^24:00$"
-         }
+    "/api/stops": {
+      "get": {
+        "summary": "Stops",
+        "operationId": "stops_api_stops_get",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 3,
+              "maxLength": 80,
+              "title": "Q"
+            }
+          }
         ],
-        "type": "array",
-        "maxItems": 2,
-        "minItems": 2
-       },
-       "type": "array"
-      },
-      "propertyNames": {
-       "enum": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri",
-        "sat",
-        "sun"
-       ]
-      },
-      "type": "object",
-      "title": "Hours"
-     }
-    },
-    "additionalProperties": false,
-    "type": "object",
-    "required": [
-     "start",
-     "end",
-     "hours"
-    ],
-    "title": "Season",
-    "description": "Weekly hours between two days of the year, both included. May cross New Year."
-   },
-   "Source": {
-    "properties": {
-     "url": {
-      "type": "string",
-      "maxLength": 2083,
-      "minLength": 1,
-      "format": "uri",
-      "title": "Url"
-     },
-     "covers": {
-      "items": {
-       "type": "string",
-       "enum": [
-        "opening",
-        "price",
-        "location",
-        "facts"
-       ]
-      },
-      "type": "array",
-      "minItems": 1,
-      "uniqueItems": true,
-      "title": "Covers"
-     },
-     "checked": {
-      "type": "string",
-      "format": "date",
-      "title": "Checked"
-     }
-    },
-    "additionalProperties": false,
-    "type": "object",
-    "required": [
-     "url",
-     "covers",
-     "checked"
-    ],
-    "title": "Source"
-   },
-   "Stay": {
-    "properties": {
-     "attraction": {
-      "$ref": "#/components/schemas/Attraction"
-     },
-     "walk_minutes": {
-      "type": "integer",
-      "title": "Walk Minutes"
-     },
-     "start": {
-      "type": "string",
-      "format": "date-time",
-      "title": "Start"
-     },
-     "end": {
-      "type": "string",
-      "format": "date-time",
-      "title": "End"
-     },
-     "wait_minutes": {
-      "type": "integer",
-      "title": "Wait Minutes"
-     },
-     "cost_cents": {
-      "type": "integer",
-      "title": "Cost Cents"
-     },
-     "why": {
-      "type": "string",
-      "title": "Why"
-     }
-    },
-    "type": "object",
-    "required": [
-     "attraction",
-     "walk_minutes",
-     "start",
-     "end",
-     "wait_minutes",
-     "cost_cents",
-     "why"
-    ],
-    "title": "Stay",
-    "description": "One visit in the plan."
-   },
-   "SurpriseRequest": {
-    "properties": {
-     "request": {
-      "$ref": "#/components/schemas/TripRequest"
-     },
-     "exclude": {
-      "items": {
-       "type": "string"
-      },
-      "type": "array",
-      "maxItems": 200,
-      "uniqueItems": true,
-      "title": "Exclude",
-      "default": []
-     },
-     "seed": {
-      "anyOf": [
-       {
-        "type": "integer"
-       },
-       {
-        "type": "null"
-       }
-      ],
-      "title": "Seed"
-     }
-    },
-    "type": "object",
-    "required": [
-     "request"
-    ],
-    "title": "SurpriseRequest"
-   },
-   "Ticket": {
-    "type": "string",
-    "enum": [
-     "deutschlandticket",
-     "none"
-    ],
-    "title": "Ticket"
-   },
-   "Times": {
-    "properties": {
-     "travel_minutes": {
-      "type": "integer",
-      "title": "Travel Minutes"
-     },
-     "visiting_minutes": {
-      "type": "integer",
-      "title": "Visiting Minutes"
-     },
-     "walking_minutes": {
-      "type": "integer",
-      "title": "Walking Minutes"
-     },
-     "free_minutes": {
-      "type": "integer",
-      "title": "Free Minutes"
-     },
-     "total_minutes": {
-      "type": "integer",
-      "title": "Total Minutes"
-     }
-    },
-    "type": "object",
-    "required": [
-     "travel_minutes",
-     "visiting_minutes",
-     "walking_minutes",
-     "free_minutes",
-     "total_minutes"
-    ],
-    "title": "Times"
-   },
-   "Trip": {
-    "properties": {
-     "destination": {
-      "$ref": "#/components/schemas/Destination"
-     },
-     "outbound": {
-      "$ref": "#/components/schemas/Ride"
-     },
-     "stays": {
-      "items": {
-       "$ref": "#/components/schemas/Stay"
-      },
-      "type": "array",
-      "title": "Stays"
-     },
-     "walk_back_minutes": {
-      "type": "integer",
-      "title": "Walk Back Minutes"
-     },
-     "homebound": {
-      "$ref": "#/components/schemas/Ride"
-     },
-     "last_chance": {
-      "$ref": "#/components/schemas/Ride"
-     },
-     "costs": {
-      "$ref": "#/components/schemas/Costs"
-     },
-     "times": {
-      "$ref": "#/components/schemas/Times"
-     },
-     "weather": {
-      "$ref": "#/components/schemas/Weather"
-     },
-     "reasons": {
-      "items": {
-       "type": "string"
-      },
-      "type": "array",
-      "title": "Reasons"
-     },
-     "warnings": {
-      "items": {
-       "type": "string"
-      },
-      "type": "array",
-      "title": "Warnings"
-     },
-     "left_out": {
-      "items": {
-       "type": "string"
-      },
-      "type": "array",
-      "title": "Left Out"
-     },
-     "proven_best": {
-      "type": "boolean",
-      "title": "Proven Best"
-     }
-    },
-    "type": "object",
-    "required": [
-     "destination",
-     "outbound",
-     "stays",
-     "walk_back_minutes",
-     "homebound",
-     "last_chance",
-     "costs",
-     "times",
-     "weather",
-     "reasons",
-     "warnings",
-     "left_out",
-     "proven_best"
-    ],
-    "title": "Trip"
-   },
-   "TripChoice": {
-    "properties": {
-     "request": {
-      "$ref": "#/components/schemas/TripRequest"
-     },
-     "destination_id": {
-      "type": "string",
-      "title": "Destination Id"
-     }
-    },
-    "type": "object",
-    "required": [
-     "request",
-     "destination_id"
-    ],
-    "title": "TripChoice"
-   },
-   "TripRequest": {
-    "properties": {
-     "origin": {
-      "$ref": "#/components/schemas/Origin"
-     },
-     "day": {
-      "type": "string",
-      "format": "date",
-      "title": "Day"
-     },
-     "depart": {
-      "type": "string",
-      "format": "time",
-      "title": "Depart"
-     },
-     "return_by": {
-      "type": "string",
-      "format": "time",
-      "title": "Return By"
-     },
-     "budget_cents": {
-      "type": "integer",
-      "maximum": 100000.0,
-      "minimum": 0.0,
-      "title": "Budget Cents"
-     },
-     "ticket": {
-      "$ref": "#/components/schemas/Ticket",
-      "default": "deutschlandticket"
-     },
-     "student": {
-      "type": "boolean",
-      "title": "Student",
-      "default": false
-     },
-     "interests": {
-      "items": {
-       "$ref": "#/components/schemas/Interest"
-      },
-      "type": "array",
-      "uniqueItems": true,
-      "title": "Interests",
-      "default": []
-     },
-     "activity": {
-      "$ref": "#/components/schemas/Activity",
-      "default": "normal"
-     }
-    },
-    "type": "object",
-    "required": [
-     "origin",
-     "day",
-     "depart",
-     "return_by",
-     "budget_cents"
-    ],
-    "title": "TripRequest"
-   },
-   "ValidationError": {
-    "properties": {
-     "loc": {
-      "items": {
-       "anyOf": [
-        {
-         "type": "string"
-        },
-        {
-         "type": "integer"
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Origin"
+                  },
+                  "title": "Response Stops Api Stops Get"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
         }
-       ]
+      }
+    },
+    "/api/ideas": {
+      "post": {
+        "summary": "Ideas",
+        "description": "Ranked from local data only. No live transport request is made.",
+        "operationId": "ideas_api_ideas_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TripRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Ideas"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/surprise": {
+      "post": {
+        "summary": "Surprise Me",
+        "operationId": "surprise_me_api_surprise_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SurpriseRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Idea"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/trips": {
+      "post": {
+        "summary": "Trips",
+        "description": "A complete day with live connections, for one destination the traveller chose.",
+        "operationId": "trips_api_trips_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TripChoice"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PlannedTrip"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/adventures": {
+      "post": {
+        "summary": "Save",
+        "operationId": "save_api_adventures_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NewAdventure"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Adventure"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/adventures/{adventure_id}": {
+      "get": {
+        "summary": "Saved",
+        "operationId": "saved_api_adventures__adventure_id__get",
+        "parameters": [
+          {
+            "name": "adventure_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Adventure Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Adventure"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
       },
-      "type": "array",
-      "title": "Location"
-     },
-     "msg": {
-      "type": "string",
-      "title": "Message"
-     },
-     "type": {
-      "type": "string",
-      "title": "Error Type"
-     },
-     "input": {
-      "title": "Input"
-     },
-     "ctx": {
-      "type": "object",
-      "title": "Context"
-     }
+      "delete": {
+        "summary": "Delete",
+        "operationId": "delete_api_adventures__adventure_id__delete",
+        "parameters": [
+          {
+            "name": "adventure_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Adventure Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
     },
-    "type": "object",
-    "required": [
-     "loc",
-     "msg",
-     "type"
-    ],
-    "title": "ValidationError"
-   },
-   "Weather": {
-    "properties": {
-     "available": {
-      "type": "boolean",
-      "title": "Available",
-      "default": false
-     },
-     "label": {
-      "type": "string",
-      "title": "Label",
-      "default": "No forecast yet"
-     },
-     "temperature_max": {
-      "anyOf": [
-       {
-        "type": "number"
-       },
-       {
-        "type": "null"
-       }
-      ],
-      "title": "Temperature Max"
-     },
-     "temperature_min": {
-      "anyOf": [
-       {
-        "type": "number"
-       },
-       {
-        "type": "null"
-       }
-      ],
-      "title": "Temperature Min"
-     },
-     "rain_probability": {
-      "anyOf": [
-       {
-        "type": "integer"
-       },
-       {
-        "type": "null"
-       }
-      ],
-      "title": "Rain Probability"
-     },
-     "rain_mm": {
-      "anyOf": [
-       {
-        "type": "number"
-       },
-       {
-        "type": "null"
-       }
-      ],
-      "title": "Rain Mm"
-     },
-     "wind_kmh": {
-      "anyOf": [
-       {
-        "type": "number"
-       },
-       {
-        "type": "null"
-       }
-      ],
-      "title": "Wind Kmh"
-     }
-    },
-    "type": "object",
-    "title": "Weather",
-    "description": "Forecast for the daytime. All values are ``None`` if there is no forecast."
-   }
+    "/api/adventures/{adventure_id}/completed": {
+      "post": {
+        "summary": "Completed",
+        "operationId": "completed_api_adventures__adventure_id__completed_post",
+        "parameters": [
+          {
+            "name": "adventure_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Adventure Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Adventure"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Activity": {
+        "type": "string",
+        "enum": [
+          "easy",
+          "normal",
+          "active"
+        ],
+        "title": "Activity"
+      },
+      "Adventure": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "day": {
+            "type": "string",
+            "format": "date",
+            "title": "Day"
+          },
+          "memory": {
+            "$ref": "#/components/schemas/Memory"
+          },
+          "request": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/TripRequest"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "trip": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Trip"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Created At"
+          },
+          "completed_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Completed At"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "day",
+          "memory",
+          "created_at"
+        ],
+        "title": "Adventure"
+      },
+      "Attraction": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "title": "Id"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "lat": {
+            "type": "number",
+            "maximum": 52.6,
+            "minimum": 50.3,
+            "title": "Lat"
+          },
+          "lon": {
+            "type": "number",
+            "maximum": 9.5,
+            "minimum": 5.8,
+            "title": "Lon"
+          },
+          "interests": {
+            "items": {
+              "$ref": "#/components/schemas/Interest"
+            },
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "title": "Interests"
+          },
+          "indoor": {
+            "type": "boolean",
+            "title": "Indoor"
+          },
+          "visit_minutes": {
+            "type": "integer",
+            "maximum": 300.0,
+            "minimum": 15.0,
+            "title": "Visit Minutes"
+          },
+          "summary": {
+            "type": "string",
+            "maxLength": 240,
+            "minLength": 20,
+            "title": "Summary"
+          },
+          "opening": {
+            "$ref": "#/components/schemas/Opening"
+          },
+          "price": {
+            "$ref": "#/components/schemas/Price"
+          },
+          "sources": {
+            "items": {
+              "$ref": "#/components/schemas/Source"
+            },
+            "type": "array",
+            "minItems": 1,
+            "title": "Sources"
+          },
+          "confirmed": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Confirmed"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "lat",
+          "lon",
+          "interests",
+          "indoor",
+          "visit_minutes",
+          "summary",
+          "opening",
+          "price",
+          "sources"
+        ],
+        "title": "Attraction"
+      },
+      "Category": {
+        "type": "string",
+        "enum": [
+          "castle",
+          "old_town",
+          "museum",
+          "industry",
+          "nature",
+          "lake",
+          "culture",
+          "unusual"
+        ],
+        "title": "Category"
+      },
+      "Costs": {
+        "properties": {
+          "transport": {
+            "type": "string",
+            "enum": [
+              "covered",
+              "unknown",
+              "not_covered"
+            ],
+            "title": "Transport"
+          },
+          "transport_note": {
+            "type": "string",
+            "title": "Transport Note"
+          },
+          "admissions_cents": {
+            "type": "integer",
+            "title": "Admissions Cents"
+          },
+          "budget_cents": {
+            "type": "integer",
+            "title": "Budget Cents"
+          },
+          "left_cents": {
+            "type": "integer",
+            "title": "Left Cents"
+          },
+          "complete": {
+            "type": "boolean",
+            "title": "Complete"
+          }
+        },
+        "type": "object",
+        "required": [
+          "transport",
+          "transport_note",
+          "admissions_cents",
+          "budget_cents",
+          "left_cents",
+          "complete"
+        ],
+        "title": "Costs"
+      },
+      "Destination": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "title": "Id"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "city": {
+            "type": "string",
+            "title": "City"
+          },
+          "category": {
+            "$ref": "#/components/schemas/Category"
+          },
+          "lat": {
+            "type": "number",
+            "maximum": 52.6,
+            "minimum": 50.3,
+            "title": "Lat"
+          },
+          "lon": {
+            "type": "number",
+            "maximum": 9.5,
+            "minimum": 5.8,
+            "title": "Lon"
+          },
+          "tagline": {
+            "type": "string",
+            "maxLength": 80,
+            "minLength": 10,
+            "title": "Tagline"
+          },
+          "summary": {
+            "type": "string",
+            "maxLength": 400,
+            "minLength": 40,
+            "title": "Summary"
+          },
+          "attractions": {
+            "items": {
+              "$ref": "#/components/schemas/Attraction"
+            },
+            "type": "array",
+            "maxItems": 8,
+            "minItems": 1,
+            "title": "Attractions"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "city",
+          "category",
+          "lat",
+          "lon",
+          "tagline",
+          "summary",
+          "attractions"
+        ],
+        "title": "Destination"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "Health": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "title": "Status",
+            "default": "ok"
+          },
+          "destinations": {
+            "type": "integer",
+            "title": "Destinations"
+          },
+          "saving": {
+            "type": "boolean",
+            "title": "Saving"
+          },
+          "demo": {
+            "type": "boolean",
+            "title": "Demo"
+          }
+        },
+        "type": "object",
+        "required": [
+          "destinations",
+          "saving",
+          "demo"
+        ],
+        "title": "Health"
+      },
+      "Idea": {
+        "properties": {
+          "destination": {
+            "$ref": "#/components/schemas/Destination"
+          },
+          "score": {
+            "type": "integer",
+            "title": "Score"
+          },
+          "reasons": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Reasons"
+          },
+          "cautions": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Cautions"
+          },
+          "travel_minutes_estimate": {
+            "type": "integer",
+            "title": "Travel Minutes Estimate"
+          },
+          "distance_km": {
+            "type": "integer",
+            "title": "Distance Km"
+          },
+          "weather": {
+            "$ref": "#/components/schemas/Weather"
+          },
+          "options": {
+            "items": {
+              "$ref": "#/components/schemas/Option"
+            },
+            "type": "array",
+            "title": "Options"
+          },
+          "things_to_do": {
+            "type": "integer",
+            "title": "Things To Do"
+          }
+        },
+        "type": "object",
+        "required": [
+          "destination",
+          "score",
+          "reasons",
+          "cautions",
+          "travel_minutes_estimate",
+          "distance_km",
+          "weather",
+          "options",
+          "things_to_do"
+        ],
+        "title": "Idea"
+      },
+      "Ideas": {
+        "properties": {
+          "ideas": {
+            "items": {
+              "$ref": "#/components/schemas/Idea"
+            },
+            "type": "array",
+            "title": "Ideas"
+          },
+          "considered": {
+            "type": "integer",
+            "title": "Considered"
+          }
+        },
+        "type": "object",
+        "required": [
+          "ideas",
+          "considered"
+        ],
+        "title": "Ideas"
+      },
+      "Interest": {
+        "type": "string",
+        "enum": [
+          "history",
+          "art",
+          "science",
+          "architecture",
+          "industry",
+          "nature",
+          "hiking",
+          "water",
+          "views",
+          "unusual"
+        ],
+        "title": "Interest"
+      },
+      "Memory": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "city": {
+            "type": "string",
+            "title": "City"
+          },
+          "category": {
+            "$ref": "#/components/schemas/Category"
+          },
+          "visits": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Visits"
+          },
+          "admissions_cents": {
+            "type": "integer",
+            "title": "Admissions Cents"
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "city",
+          "category",
+          "visits",
+          "admissions_cents"
+        ],
+        "title": "Memory",
+        "description": "What stays after the day is over."
+      },
+      "NewAdventure": {
+        "properties": {
+          "plan_id": {
+            "type": "string",
+            "maxLength": 60,
+            "title": "Plan Id"
+          }
+        },
+        "type": "object",
+        "required": [
+          "plan_id"
+        ],
+        "title": "NewAdventure"
+      },
+      "OpenState": {
+        "type": "string",
+        "enum": [
+          "open",
+          "closed",
+          "unknown"
+        ],
+        "title": "OpenState"
+      },
+      "Opening": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "enum": [
+              "always",
+              "hours",
+              "unknown"
+            ],
+            "title": "Status"
+          },
+          "seasons": {
+            "items": {
+              "$ref": "#/components/schemas/Season"
+            },
+            "type": "array",
+            "title": "Seasons",
+            "default": []
+          },
+          "closed_on": {
+            "items": {
+              "type": "string",
+              "pattern": "^(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$"
+            },
+            "type": "array",
+            "title": "Closed On",
+            "default": []
+          },
+          "closed_periods": {
+            "items": {
+              "prefixItems": [
+                {
+                  "type": "string",
+                  "format": "date"
+                },
+                {
+                  "type": "string",
+                  "format": "date"
+                }
+              ],
+              "type": "array",
+              "maxItems": 2,
+              "minItems": 2
+            },
+            "type": "array",
+            "title": "Closed Periods",
+            "default": []
+          },
+          "holidays": {
+            "type": "string",
+            "enum": [
+              "normal",
+              "closed",
+              "unknown"
+            ],
+            "title": "Holidays",
+            "default": "unknown"
+          },
+          "valid_until": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Valid Until"
+          },
+          "last_admission_minutes": {
+            "type": "integer",
+            "maximum": 240.0,
+            "minimum": 0.0,
+            "title": "Last Admission Minutes",
+            "default": 0
+          },
+          "note": {
+            "type": "string",
+            "title": "Note",
+            "default": ""
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "status"
+        ],
+        "title": "Opening"
+      },
+      "Option": {
+        "properties": {
+          "attraction": {
+            "$ref": "#/components/schemas/Attraction"
+          },
+          "state": {
+            "$ref": "#/components/schemas/OpenState"
+          },
+          "periods": {
+            "items": {
+              "prefixItems": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "integer"
+                }
+              ],
+              "type": "array",
+              "maxItems": 2,
+              "minItems": 2
+            },
+            "type": "array",
+            "title": "Periods"
+          },
+          "cost_cents": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Cost Cents"
+          },
+          "score": {
+            "type": "integer",
+            "title": "Score"
+          },
+          "matches": {
+            "items": {
+              "$ref": "#/components/schemas/Interest"
+            },
+            "type": "array",
+            "title": "Matches"
+          }
+        },
+        "type": "object",
+        "required": [
+          "attraction",
+          "state",
+          "periods",
+          "cost_cents",
+          "score",
+          "matches"
+        ],
+        "title": "Option",
+        "description": "An attraction as it is on the chosen day."
+      },
+      "Origin": {
+        "properties": {
+          "stop_id": {
+            "type": "string",
+            "maxLength": 60,
+            "minLength": 1,
+            "title": "Stop Id"
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Name"
+          },
+          "lat": {
+            "type": "number",
+            "maximum": 55.1,
+            "minimum": 47.0,
+            "title": "Lat"
+          },
+          "lon": {
+            "type": "number",
+            "maximum": 15.1,
+            "minimum": 5.8,
+            "title": "Lon"
+          }
+        },
+        "type": "object",
+        "required": [
+          "stop_id",
+          "name",
+          "lat",
+          "lon"
+        ],
+        "title": "Origin"
+      },
+      "PlannedTrip": {
+        "properties": {
+          "plan_id": {
+            "type": "string",
+            "title": "Plan Id"
+          },
+          "trip": {
+            "$ref": "#/components/schemas/Trip"
+          }
+        },
+        "type": "object",
+        "required": [
+          "plan_id",
+          "trip"
+        ],
+        "title": "PlannedTrip"
+      },
+      "Price": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "enum": [
+              "free",
+              "paid",
+              "unknown"
+            ],
+            "title": "Status"
+          },
+          "adult_cents": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Adult Cents"
+          },
+          "student_cents": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Student Cents"
+          },
+          "valid_until": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Valid Until"
+          },
+          "note": {
+            "type": "string",
+            "title": "Note",
+            "default": ""
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "status"
+        ],
+        "title": "Price"
+      },
+      "Ride": {
+        "properties": {
+          "legs": {
+            "items": {
+              "$ref": "#/components/schemas/RideLeg"
+            },
+            "type": "array",
+            "title": "Legs"
+          },
+          "depart": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Depart"
+          },
+          "arrive": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Arrive"
+          },
+          "transfers": {
+            "type": "integer",
+            "title": "Transfers"
+          },
+          "ticket": {
+            "type": "string",
+            "enum": [
+              "eligible",
+              "not_eligible",
+              "unknown"
+            ],
+            "title": "Ticket"
+          },
+          "ticket_reason": {
+            "type": "string",
+            "title": "Ticket Reason"
+          },
+          "shortest_change_minutes": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Shortest Change Minutes"
+          },
+          "source": {
+            "type": "string",
+            "title": "Source"
+          },
+          "checked_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Checked At"
+          }
+        },
+        "type": "object",
+        "required": [
+          "legs",
+          "depart",
+          "arrive",
+          "transfers",
+          "ticket",
+          "ticket_reason",
+          "source",
+          "checked_at"
+        ],
+        "title": "Ride",
+        "description": "A complete connection from door to door."
+      },
+      "RideLeg": {
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "walk",
+              "ride"
+            ],
+            "title": "Kind"
+          },
+          "line": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Line"
+          },
+          "mode": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Mode"
+          },
+          "direction": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Direction"
+          },
+          "start_name": {
+            "type": "string",
+            "title": "Start Name"
+          },
+          "end_name": {
+            "type": "string",
+            "title": "End Name"
+          },
+          "depart": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Depart"
+          },
+          "arrive": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Arrive"
+          },
+          "live": {
+            "type": "boolean",
+            "title": "Live",
+            "default": false
+          },
+          "delay_minutes": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Delay Minutes"
+          },
+          "platform": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Platform"
+          },
+          "distance_m": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Distance M"
+          },
+          "notices": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Notices",
+            "default": []
+          },
+          "path": {
+            "items": {
+              "prefixItems": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                }
+              ],
+              "type": "array",
+              "maxItems": 2,
+              "minItems": 2
+            },
+            "type": "array",
+            "title": "Path",
+            "default": []
+          }
+        },
+        "type": "object",
+        "required": [
+          "kind",
+          "start_name",
+          "end_name",
+          "depart",
+          "arrive"
+        ],
+        "title": "RideLeg"
+      },
+      "Season": {
+        "properties": {
+          "start": {
+            "type": "string",
+            "pattern": "^(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$",
+            "title": "Start"
+          },
+          "end": {
+            "type": "string",
+            "pattern": "^(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$",
+            "title": "End"
+          },
+          "hours": {
+            "additionalProperties": {
+              "items": {
+                "prefixItems": [
+                  {
+                    "type": "string",
+                    "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$|^24:00$"
+                  },
+                  {
+                    "type": "string",
+                    "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$|^24:00$"
+                  }
+                ],
+                "type": "array",
+                "maxItems": 2,
+                "minItems": 2
+              },
+              "type": "array"
+            },
+            "propertyNames": {
+              "enum": [
+                "mon",
+                "tue",
+                "wed",
+                "thu",
+                "fri",
+                "sat",
+                "sun"
+              ]
+            },
+            "type": "object",
+            "title": "Hours"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "start",
+          "end",
+          "hours"
+        ],
+        "title": "Season",
+        "description": "Weekly hours between two days of the year, both included. May cross New Year."
+      },
+      "Source": {
+        "properties": {
+          "url": {
+            "type": "string",
+            "maxLength": 2083,
+            "minLength": 1,
+            "format": "uri",
+            "title": "Url"
+          },
+          "covers": {
+            "items": {
+              "type": "string",
+              "enum": [
+                "opening",
+                "price",
+                "location",
+                "facts"
+              ]
+            },
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "title": "Covers"
+          },
+          "checked": {
+            "type": "string",
+            "format": "date",
+            "title": "Checked"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "url",
+          "covers",
+          "checked"
+        ],
+        "title": "Source"
+      },
+      "Stay": {
+        "properties": {
+          "attraction": {
+            "$ref": "#/components/schemas/Attraction"
+          },
+          "walk_minutes": {
+            "type": "integer",
+            "title": "Walk Minutes"
+          },
+          "start": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Start"
+          },
+          "end": {
+            "type": "string",
+            "format": "date-time",
+            "title": "End"
+          },
+          "wait_minutes": {
+            "type": "integer",
+            "title": "Wait Minutes"
+          },
+          "cost_cents": {
+            "type": "integer",
+            "title": "Cost Cents"
+          },
+          "why": {
+            "type": "string",
+            "title": "Why"
+          }
+        },
+        "type": "object",
+        "required": [
+          "attraction",
+          "walk_minutes",
+          "start",
+          "end",
+          "wait_minutes",
+          "cost_cents",
+          "why"
+        ],
+        "title": "Stay",
+        "description": "One visit in the plan."
+      },
+      "SurpriseRequest": {
+        "properties": {
+          "request": {
+            "$ref": "#/components/schemas/TripRequest"
+          },
+          "exclude": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "maxItems": 200,
+            "uniqueItems": true,
+            "title": "Exclude",
+            "default": []
+          },
+          "seed": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Seed"
+          }
+        },
+        "type": "object",
+        "required": [
+          "request"
+        ],
+        "title": "SurpriseRequest"
+      },
+      "Ticket": {
+        "type": "string",
+        "enum": [
+          "deutschlandticket",
+          "none"
+        ],
+        "title": "Ticket"
+      },
+      "Times": {
+        "properties": {
+          "travel_minutes": {
+            "type": "integer",
+            "title": "Travel Minutes"
+          },
+          "visiting_minutes": {
+            "type": "integer",
+            "title": "Visiting Minutes"
+          },
+          "walking_minutes": {
+            "type": "integer",
+            "title": "Walking Minutes"
+          },
+          "free_minutes": {
+            "type": "integer",
+            "title": "Free Minutes"
+          },
+          "total_minutes": {
+            "type": "integer",
+            "title": "Total Minutes"
+          }
+        },
+        "type": "object",
+        "required": [
+          "travel_minutes",
+          "visiting_minutes",
+          "walking_minutes",
+          "free_minutes",
+          "total_minutes"
+        ],
+        "title": "Times"
+      },
+      "Trip": {
+        "properties": {
+          "destination": {
+            "$ref": "#/components/schemas/Destination"
+          },
+          "outbound": {
+            "$ref": "#/components/schemas/Ride"
+          },
+          "stays": {
+            "items": {
+              "$ref": "#/components/schemas/Stay"
+            },
+            "type": "array",
+            "title": "Stays"
+          },
+          "walk_back_minutes": {
+            "type": "integer",
+            "title": "Walk Back Minutes"
+          },
+          "homebound": {
+            "$ref": "#/components/schemas/Ride"
+          },
+          "last_chance": {
+            "$ref": "#/components/schemas/Ride"
+          },
+          "costs": {
+            "$ref": "#/components/schemas/Costs"
+          },
+          "times": {
+            "$ref": "#/components/schemas/Times"
+          },
+          "weather": {
+            "$ref": "#/components/schemas/Weather"
+          },
+          "reasons": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Reasons"
+          },
+          "warnings": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Warnings"
+          },
+          "left_out": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Left Out"
+          },
+          "proven_best": {
+            "type": "boolean",
+            "title": "Proven Best"
+          }
+        },
+        "type": "object",
+        "required": [
+          "destination",
+          "outbound",
+          "stays",
+          "walk_back_minutes",
+          "homebound",
+          "last_chance",
+          "costs",
+          "times",
+          "weather",
+          "reasons",
+          "warnings",
+          "left_out",
+          "proven_best"
+        ],
+        "title": "Trip"
+      },
+      "TripChoice": {
+        "properties": {
+          "request": {
+            "$ref": "#/components/schemas/TripRequest"
+          },
+          "destination_id": {
+            "type": "string",
+            "title": "Destination Id"
+          }
+        },
+        "type": "object",
+        "required": [
+          "request",
+          "destination_id"
+        ],
+        "title": "TripChoice"
+      },
+      "TripRequest": {
+        "properties": {
+          "origin": {
+            "$ref": "#/components/schemas/Origin"
+          },
+          "day": {
+            "type": "string",
+            "format": "date",
+            "title": "Day"
+          },
+          "depart": {
+            "type": "string",
+            "format": "time",
+            "title": "Depart"
+          },
+          "return_by": {
+            "type": "string",
+            "format": "time",
+            "title": "Return By"
+          },
+          "budget_cents": {
+            "type": "integer",
+            "maximum": 100000.0,
+            "minimum": 0.0,
+            "title": "Budget Cents"
+          },
+          "ticket": {
+            "$ref": "#/components/schemas/Ticket",
+            "default": "deutschlandticket"
+          },
+          "student": {
+            "type": "boolean",
+            "title": "Student",
+            "default": false
+          },
+          "interests": {
+            "items": {
+              "$ref": "#/components/schemas/Interest"
+            },
+            "type": "array",
+            "uniqueItems": true,
+            "title": "Interests",
+            "default": []
+          },
+          "activity": {
+            "$ref": "#/components/schemas/Activity",
+            "default": "normal"
+          }
+        },
+        "type": "object",
+        "required": [
+          "origin",
+          "day",
+          "depart",
+          "return_by",
+          "budget_cents"
+        ],
+        "title": "TripRequest"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      },
+      "Weather": {
+        "properties": {
+          "available": {
+            "type": "boolean",
+            "title": "Available",
+            "default": false
+          },
+          "label": {
+            "type": "string",
+            "title": "Label",
+            "default": "No forecast yet"
+          },
+          "temperature_max": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Temperature Max"
+          },
+          "temperature_min": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Temperature Min"
+          },
+          "rain_probability": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rain Probability"
+          },
+          "rain_mm": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rain Mm"
+          },
+          "wind_kmh": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Wind Kmh"
+          },
+          "source": {
+            "type": "string",
+            "title": "Source",
+            "default": "Weather: Open-Meteo.com, CC BY 4.0"
+          }
+        },
+        "type": "object",
+        "title": "Weather",
+        "description": "Forecast for the daytime. All values are ``None`` if there is no forecast."
+      }
+    }
   }
- }
 }

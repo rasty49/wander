@@ -12,9 +12,11 @@ import sys
 from datetime import date, time, timedelta
 
 import httpx
+from transitcore import Settings as TransitSettings
 from transitcore import TransitClient
 
 from wander.catalogue import Interest, load
+from wander.config import Settings
 from wander.ideas import euros, suggest
 from wander.planner import NoTrip, plan_trip
 from wander.requests import Origin, TripRequest
@@ -30,7 +32,10 @@ def next_saturday() -> date:
 async def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")  # type: ignore[union-attr]
     places = load()
-    async with TransitClient() as transit, httpx.AsyncClient() as web:
+    async with (
+        TransitClient("vrr", settings=TransitSettings(contact=Settings().contact)) as transit,
+        httpx.AsyncClient() as web,
+    ):
         gateway = VrrGateway(transit)
         origin: Origin = (await gateway.stops("Bochum Hbf"))[0]
         request = TripRequest(

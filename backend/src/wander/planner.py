@@ -5,11 +5,13 @@
 3. Optimise the visits between the two.
 4. Look up the connection home that fits the end of the visits.
 
-At most five requests go to the transport provider, and only for a trip a user has chosen.
+That is at most four questions to the transport provider, and only for a trip a user has
+chosen. A question is asked twice if no connection clearly accepts the Deutschlandticket.
 """
 
 from __future__ import annotations
 
+import asyncio
 from datetime import datetime, timedelta
 from typing import Literal
 
@@ -17,10 +19,11 @@ from pydantic import BaseModel, ConfigDict
 
 from wander.catalogue import Attraction, Destination
 from wander.geo import BERLIN, Point, StraightLineEstimator, TravelEstimator, walking_minutes
-from wander.ideas import Option, euros, options_on
+from wander.ideas import Option, euros, options_on, too_far
 from wander.optimizer import Attraction as Place
 from wander.optimizer import PlanStatus, Problem, optimize
 from wander.requests import Ticket, TripRequest
+from wander.timing import span
 from wander.transit import Ride, TransitGateway
 from wander.weather import Weather
 
@@ -107,9 +110,18 @@ async def plan_trip(
     estimator = estimator or StraightLineEstimator()
     anchor: Point = (destination.lat, destination.lon)
     options = options_on(destination, request, weather)
-    ready = [option for option in options if option.plannable]
-    if not ready:
+    confirmed = [option for option in options if option.plannable]
+    if not confirmed:
         raise NoTrip(f"Nothing at {destination.name} is confirmed as open that day.")
+    # What cannot be visited anyway must not decide when the train leaves.
+    ready = [
+        option
+        for option in confirmed
+        if (option.cost_cents or 0) <= request.budget_cents
+        and not too_far(option.attraction, anchor, request)
+    ]
+    if not ready:
+        raise NoTrip(f"Nothing at {destination.name} fits your budget and walking distance.")
 
     outbound = await _outbound(request, anchor, ready, gateway, estimator)
     last_chance = await _last_ride_home(request, anchor, gateway)
@@ -137,7 +149,9 @@ async def plan_trip(
         max_walking=request.activity.max_walking,
         walking_penalty=WALKING_PENALTY,
     )
-    plan = optimize(problem, time_limit_seconds=3)
+    # In a thread, so that other travellers do not wait for this plan.
+    with span("solver"):
+        plan = await asyncio.to_thread(optimize, problem, time_limit_seconds=3)
     if not plan.visits:
         raise NoTrip(f"No visit at {destination.name} fits opening times, budget and connections.")
 
@@ -187,7 +201,9 @@ async def plan_trip(
         weather=weather,
         reasons=tuple(_trip_reasons(request, stays, costs, times, homebound)),
         warnings=tuple(warnings),
-        left_out=tuple(_left_out(o, request) for o in options if o.attraction.id not in planned),
+        left_out=tuple(
+            _left_out(o, anchor, request) for o in options if o.attraction.id not in planned
+        ),
         proven_best=proven,
     )
 
@@ -344,7 +360,7 @@ def _warnings(
     return list(dict.fromkeys(found + notes))
 
 
-def _left_out(option: Option, request: TripRequest) -> str:
+def _left_out(option: Option, start: Point, request: TripRequest) -> str:
     name = option.attraction.name
     if option.state.value == "closed":
         return f"{name}: closed on this day"
@@ -354,6 +370,8 @@ def _left_out(option: Option, request: TripRequest) -> str:
         return f"{name}: price not confirmed, please check yourself"
     if option.cost_cents > request.budget_cents:
         return f"{name}: over your budget"
+    if too_far(option.attraction, start, request):
+        return f"{name}: a longer walk than you want"
     return f"{name}: does not fit with the rest of the day"
 
 

@@ -71,6 +71,7 @@ class Client:
         return [
             Stop(id="1", name=query, provider="x", location=GeoPoint(lat=51, lon=7)),
             Stop(id="2", name="No place", provider="x"),
+            Stop(id="3", name="Amsterdam", provider="x", location=GeoPoint(lat=52.38, lon=4.9)),
         ]
 
 
@@ -134,5 +135,5 @@ async def test_provider_failure_is_not_an_empty_result() -> None:
         await gateway(client).stops("Bochum")
 
 
-async def test_stops_without_position_are_skipped() -> None:
+async def test_unusable_stops_do_not_hide_the_others() -> None:
     assert [stop.stop_id for stop in await gateway(Client()).stops("Bochum")] == ["1"]

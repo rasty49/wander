@@ -11,8 +11,15 @@ from collections.abc import Iterable, Sequence
 
 from pydantic import BaseModel, ConfigDict
 
-from wander.catalogue import Attraction, Destination, Interest, OpenState, opening_on
-from wander.geo import StraightLineEstimator, TravelEstimator, daylight, distance_km
+from wander.catalogue import Attraction, Destination, Interest, OpenState
+from wander.geo import (
+    Point,
+    StraightLineEstimator,
+    TravelEstimator,
+    daylight,
+    distance_km,
+    walking_minutes,
+)
 from wander.requests import TripRequest
 from wander.weather import Weather
 
@@ -54,6 +61,8 @@ class Idea(BaseModel):
     distance_km: int
     weather: Weather
     options: tuple[Option, ...]
+    things_to_do: int
+    """How many attractions are open, affordable and close enough on this day."""
 
 
 def suggest(
@@ -89,7 +98,7 @@ def options_on(destination: Destination, request: TripRequest, weather: Weather)
 
 
 def _option(attraction: Attraction, request: TripRequest, weather: Weather) -> Option:
-    state, periods = opening_on(attraction.opening, request.day)
+    state, periods = attraction.opening_on(request.day)
     if attraction.opening.status == "always" and state is OpenState.OPEN:
         start, end = DAY_START, DAY_END
         if not attraction.indoor and attraction.interests & NEEDS_DAYLIGHT:
@@ -112,19 +121,16 @@ def _option(attraction: Attraction, request: TripRequest, weather: Weather) -> O
         attraction=attraction,
         state=state,
         periods=periods,
-        cost_cents=cost_for(attraction, student=request.student),
+        cost_cents=attraction.cost_on(request.day, student=request.student),
         score=score,
         matches=matches,
     )
 
 
-def cost_for(attraction: Attraction, *, student: bool) -> int | None:
-    price = attraction.price
-    if price.status == "free":
-        return 0
-    if student and price.student_cents is not None:
-        return price.student_cents
-    return price.adult_cents
+def too_far(attraction: Attraction, start: Point, request: TripRequest) -> bool:
+    """Whether the walk there and back alone is more than the traveller wants."""
+    walk = walking_minutes(start, (attraction.lat, attraction.lon))
+    return 2 * walk > request.activity.max_walking
 
 
 def _rate(
@@ -145,6 +151,7 @@ def _rate(
         for option in options
         if option.plannable
         and (option.cost_cents or 0) <= request.budget_cents
+        and not too_far(option.attraction, place, request)
         and any(
             min(b, last) - max(a, first) >= option.attraction.visit_minutes
             for a, b in option.periods
@@ -168,11 +175,12 @@ def _rate(
         destination=destination,
         score=round(score),
         reasons=tuple(_reasons(usable, found, request, weather, travel)),
-        cautions=tuple(_cautions(options, request)),
+        cautions=tuple(_cautions(options, place, request)),
         travel_minutes_estimate=travel,
         distance_km=round(distance_km(request.origin.point, place)),
         weather=weather,
         options=tuple(options),
+        things_to_do=len(usable),
     )
 
 
@@ -203,7 +211,7 @@ def _reasons(
         yield "Close by, so more of the day is left"
 
 
-def _cautions(options: list[Option], request: TripRequest) -> Iterable[str]:
+def _cautions(options: list[Option], start: Point, request: TripRequest) -> Iterable[str]:
     for option in options:
         name = option.attraction.name
         if option.state is OpenState.CLOSED:
@@ -214,6 +222,8 @@ def _cautions(options: list[Option], request: TripRequest) -> Iterable[str]:
             yield f"The price of {name} is not confirmed"
         elif option.cost_cents > request.budget_cents:
             yield f"{name} costs more than your budget"
+        elif too_far(option.attraction, start, request):
+            yield f"{name} is a longer walk than you want"
 
 
 def euros(cents: int) -> str:

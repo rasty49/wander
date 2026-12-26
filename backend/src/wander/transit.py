@@ -8,13 +8,14 @@ from __future__ import annotations
 from datetime import datetime
 from typing import Literal, Protocol
 
-from pydantic import BaseModel, ConfigDict
+from pydantic import BaseModel, ConfigDict, ValidationError
 from transitcore import TransitClient
 from transitcore.errors import TransitError
-from transitcore.models import GeoPoint, Journey, Leg, TimeStatus
+from transitcore.models import GeoPoint, Journey, Leg, Stop, TimeStatus
 
 from wander.geo import BERLIN, Point
 from wander.requests import Origin
+from wander.timing import span
 
 
 class _Model(BaseModel):
@@ -89,11 +90,7 @@ class VrrGateway:
             found = await self._client.search_stations(query, limit=6)
         except TransitError as error:
             raise TransitUnavailable(str(error)) from error
-        return [
-            Origin(stop_id=stop.id, name=stop.name, lat=stop.location.lat, lon=stop.location.lon)
-            for stop in found
-            if stop.location is not None
-        ]
+        return [origin for stop in found if (origin := _origin(stop)) is not None]
 
     async def rides(
         self,
@@ -111,20 +108,31 @@ class VrrGateway:
         """
         try:
             for strict in (True, False) if local_only else (False,):
-                journeys = await self._client.journeys(
-                    _place(start),
-                    _place(end),
-                    when=when,
-                    arrive_by=arrive_by,
-                    limit=3,
-                    deutschlandticket_only=strict,
-                )
+                with span("transit"):
+                    journeys = await self._client.journeys(
+                        _place(start),
+                        _place(end),
+                        when=when,
+                        arrive_by=arrive_by,
+                        limit=3,
+                        deutschlandticket_only=strict,
+                    )
                 rides = _usable(journeys)
                 if rides:
                     return rides
         except TransitError as error:
             raise TransitUnavailable(str(error)) from error
         return []
+
+
+def _origin(stop: Stop) -> Origin | None:
+    """``None`` for a stop outside Germany or without a position. It must not hide the others."""
+    if stop.location is None:
+        return None
+    try:
+        return Origin(stop_id=stop.id, name=stop.name, lat=stop.location.lat, lon=stop.location.lon)
+    except ValidationError:
+        return None
 
 
 def _place(place: Origin | Point) -> str | GeoPoint:

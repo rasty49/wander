@@ -114,7 +114,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "zollverein-red-dot",
@@ -221,7 +222,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "zollverein-grounds",
@@ -442,15 +444,9 @@
               "location"
             ],
             "checked": "2026-12-26"
-          },
-          {
-            "url": "https://www.openstreetmap.org/way/528380610",
-            "covers": [
-              "location"
-            ],
-            "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       }
     ]
   },
@@ -931,7 +927,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "grugapark-essen",
@@ -1293,9 +1290,9 @@
         },
         "price": {
           "status": "paid",
-          "adult_cents": 250,
-          "student_cents": 150,
-          "note": "Winter price. Free until 1 January 2027 while the ticket desks are closed. In the main season 5 euros, students 3 euros. Entry is free after 16:00 in winter, except during Parkleuchten."
+          "adult_cents": 500,
+          "student_cents": 300,
+          "note": "Price of the main season. Cheaper in winter (2.50 euros, students 1.50 euros) and free until 1 January 2027 while the ticket desks are closed. From 23 January to 28 February 2027 the Parkleuchten light show costs 10 euros from 15:00."
         },
         "sources": [
           {
@@ -1888,7 +1885,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "stadtmuseum-duisburg",
@@ -1988,7 +1986,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "innenhafen-garden-of-memories",
@@ -2166,7 +2165,8 @@
           "closed_periods": [],
           "holidays": "normal",
           "last_admission_minutes": 60,
-          "note": "Also open on Mondays in the NRW school holidays. The ticket desk closes at 17:00 and the roof is cleared at 17:45. The exhibition ends on 28 November 2027. Not heated."
+          "note": "Also open on Mondays in the NRW school holidays. The ticket desk closes at 17:00 and the roof is cleared at 17:45. The exhibition ends on 28 November 2027. Not heated.",
+          "valid_until": "2027-11-28"
         },
         "price": {
           "status": "paid",
@@ -2196,7 +2196,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "ludwiggalerie-oberhausen",
@@ -2303,7 +2304,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "tiergehege-kaisergarten",
@@ -2442,7 +2444,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       }
     ]
   },
@@ -2701,7 +2704,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       },
       {
         "id": "recklinghausen-altstadt",
@@ -2930,7 +2934,8 @@
             ],
             "checked": "2026-12-26"
           }
-        ]
+        ],
+        "confirmed": "2026-12-26"
       }
     ]
   }

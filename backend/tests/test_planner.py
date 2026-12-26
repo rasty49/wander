@@ -1,12 +1,13 @@
 from __future__ import annotations
 
-from datetime import timedelta
+from datetime import date, timedelta
 from typing import Any
 
 import pytest
 
 from tests.fakes import Railway, at, attraction, hours, ride, town, trip_request
-from wander.catalogue import Destination
+from wander.catalogue import Destination, OpenState, load, opening_on
+from wander.optimizer import Plan, PlanStatus, Problem, optimize
 from wander.planner import RETURN_BUFFER, NoTrip, Trip, plan_trip
 from wander.weather import Weather
 
@@ -159,3 +160,41 @@ async def test_outbound_before_the_wish_is_not_offered() -> None:
 
     trip = await plan(railway=Early())
     assert trip.outbound.depart >= at("08:00")
+
+
+@pytest.mark.parametrize(
+    "day",
+    [date(2027, 1, 2), date(2027, 1, 16), date(2027, 2, 6), date(2027, 5, 1), date(2027, 7, 14)],
+)
+async def test_every_real_destination_keeps_its_promises(day: date) -> None:
+    """The real catalogue with the invented railway: winter, carnival, a holiday, summer."""
+    planned = 0
+    for place in load():
+        try:
+            trip = await plan(place, Railway(day=day), day=day)
+        except NoTrip:
+            continue
+        planned += 1
+        check(trip, day=day)
+        for stay in trip.stays:
+            state, periods = opening_on(stay.attraction.opening, day)
+            assert state is OpenState.OPEN
+            midnight = stay.start.replace(hour=0, minute=0)
+            start, end = (
+                (moment - midnight).total_seconds() / 60 for moment in (stay.start, stay.end)
+            )
+            assert any(opens <= start and end <= closes for opens, closes in periods)
+            last = stay.attraction.opening.last_admission_minutes
+            assert any(opens <= start <= closes - last for opens, closes in periods)
+    assert planned >= 15
+
+
+async def test_an_unproven_plan_says_so(monkeypatch: pytest.MonkeyPatch) -> None:
+    def cut_short(problem: Problem, **values: Any) -> Plan:
+        return optimize(problem, **values).model_copy(update={"status": PlanStatus.FEASIBLE})
+
+    assert not any("ran out of time" in line for line in (await plan()).warnings)
+    monkeypatch.setattr("wander.planner.optimize", cut_short)
+    trip = await plan()
+    assert not trip.proven_best
+    assert any("ran out of time" in line for line in trip.warnings)

@@ -163,6 +163,11 @@ async def plan_trip(
         request, anchor, _clock(plan.back_at_station, request), last_chance, gateway
     )
 
+    proven = plan.status is PlanStatus.OPTIMAL
+    warnings = _warnings(request, outbound, homebound, last_chance, weather, stays)
+    if not proven:
+        warnings.append("Planning ran out of time, so an even better day may exist")
+
     costs = _costs(request, (outbound, homebound), plan.cost_cents)
     times = _times(outbound, homebound, stays, walk_back)
     planned = {stay.attraction.id for stay in stays}
@@ -177,9 +182,9 @@ async def plan_trip(
         times=times,
         weather=weather,
         reasons=tuple(_trip_reasons(request, stays, costs, times, homebound)),
-        warnings=tuple(_warnings(request, outbound, homebound, last_chance, weather, stays)),
+        warnings=tuple(warnings),
         left_out=tuple(_left_out(o, request) for o in options if o.attraction.id not in planned),
-        proven_best=plan.status is PlanStatus.OPTIMAL,
+        proven_best=proven,
     )
 
 
@@ -284,12 +289,13 @@ def _trip_reasons(
 ) -> list[str]:
     share = round(100 * times.travel_minutes / times.total_minutes)
     spare = round((request.latest_return - homebound.arrive).total_seconds() / 60)
+    margin = f"{spare // 60} h {spare % 60} min" if spare >= 60 else f"{spare} min"
     reasons = [
         f"{len(stays)} {'stop' if len(stays) == 1 else 'stops'}, all open when you get there",
         f"{euros(costs.admissions_cents)} for admissions, "
         f"{euros(costs.left_cents)} of your budget left",
         f"{share} % of the day is spent travelling",
-        f"Home at {homebound.arrive:%H:%M}, {spare} minutes before your limit",
+        f"Home at {homebound.arrive:%H:%M}, {margin} before your limit",
     ]
     found = sorted({i for stay in stays for i in stay.attraction.interests & request.interests})
     if found:

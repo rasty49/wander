@@ -38,11 +38,15 @@ async def main() -> None:
             budget_cents=2500, student=True,
             interests=frozenset({Interest.HISTORY, Interest.ART, Interest.ARCHITECTURE}),
         )  # fmt: skip
-        forecasts = await WeatherService(web).forecast(request.day, [(p.lat, p.lon) for p in places])
+        forecasts = await WeatherService(web).forecast(
+            request.day, [(p.lat, p.lon) for p in places]
+        )
         ideas = suggest(places, request, forecasts)
-        print(f"{request.day:%A %d %B %Y}, from {origin.name}. {len(ideas)} of {len(places)} places fit:")
+        print(f"{request.day:%A %d %B %Y}, from {origin.name}.")
+        print(f"{len(ideas)} of {len(places)} places fit:")
         for idea in ideas:
-            print(f"  {idea.score:3} {idea.destination.name}, about {idea.travel_minutes_estimate} min")
+            name, minutes = idea.destination.name, idea.travel_minutes_estimate
+            print(f"  {idea.score:3} {name}, about {minutes} min")
         wanted = sys.argv[1] if len(sys.argv) > 1 else ideas[0].destination.id
         chosen = next(idea for idea in ideas if idea.destination.id == wanted)
         try:
@@ -51,18 +55,22 @@ async def main() -> None:
             print(f"\n{chosen.destination.name}: {problem}")
             return
 
-    print(f"\n{trip.destination.name}: {trip.destination.tagline}\nWhy: {'; '.join(chosen.reasons)}")
+    print(f"\n{trip.destination.name}: {trip.destination.tagline}")
+    print(f"Why: {'; '.join(chosen.reasons)}")
     show(trip.outbound)
     for stay in trip.stays:
         print(
-            f"  {stay.start:%H:%M}-{stay.end:%H:%M} {stay.attraction.name}, {euros(stay.cost_cents)}"
-            f" (walk {stay.walk_minutes} min, free time before {stay.wait_minutes} min). {stay.why}"
+            f"  {stay.start:%H:%M}-{stay.end:%H:%M} {stay.attraction.name}, "
+            f"{euros(stay.cost_cents)} (walk {stay.walk_minutes} min, "
+            f"free time before {stay.wait_minutes} min). {stay.why}"
         )
     show(trip.homebound)
-    print(f"Latest way home: {trip.last_chance.depart:%H:%M}, arriving {trip.last_chance.arrive:%H:%M}")
+    last = trip.last_chance
+    print(f"Latest way home: {last.depart:%H:%M}, arriving {last.arrive:%H:%M}")
     print(f"Costs: {euros(trip.costs.admissions_cents)} admissions. {trip.costs.transport_note}")
     print(f"Times in minutes: {trip.times}")
-    for title, lines in (("Reasons", trip.reasons), ("Note", trip.warnings), ("Left out", trip.left_out)):
+    texts = {"Reasons": trip.reasons, "Note": trip.warnings, "Left out": trip.left_out}
+    for title, lines in texts.items():
         for line in lines:
             print(f"{title}: {line}")
     print(f"Sources: {trip.outbound.source}; opening times and prices: see the catalogue")

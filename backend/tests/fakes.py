@@ -71,8 +71,8 @@ def trip_request(**values: Any) -> TripRequest:
     )
 
 
-def at(clock: str) -> datetime:
-    return datetime.combine(SATURDAY, time.fromisoformat(clock), tzinfo=BERLIN)
+def at(clock: str, day: date = SATURDAY) -> datetime:
+    return datetime.combine(day, time.fromisoformat(clock), tzinfo=BERLIN)
 
 
 def ride(depart: datetime, minutes: int = 40, **values: Any) -> Ride:
@@ -98,8 +98,10 @@ def ride(depart: datetime, minutes: int = 40, **values: Any) -> Ride:
 class Railway:
     """A train every 30 minutes from ``first`` to ``last``, 40 minutes each way."""
 
-    def __init__(self, first: str = "05:00", last: str = "23:00", **ride_values: Any) -> None:
-        self.first, self.last, self.values = at(first), at(last), ride_values
+    def __init__(
+        self, first: str = "05:00", last: str = "23:00", *, day: date = SATURDAY, **ride_values: Any
+    ) -> None:
+        self.first, self.last, self.values = at(first, day), at(last, day), ride_values
         self.requests: list[tuple[str, datetime, bool]] = []
         self.offline = False
 

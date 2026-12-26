@@ -6,11 +6,12 @@ ids are long and the browser keeps its own list.
 
 from __future__ import annotations
 
+import asyncio
 import secrets
 from datetime import datetime
 from typing import Any, Protocol
 
-from psycopg import AsyncConnection
+import psycopg
 from psycopg.rows import dict_row
 from psycopg.types.json import Jsonb
 from pydantic import BaseModel, ConfigDict
@@ -47,14 +48,17 @@ class AdventureStore(Protocol):
 
 
 class PostgresStore:
-    """Opens one short connection per call. Enough for a small app, and simple."""
+    """Opens one short connection per call. Enough for a small app, and simple.
+
+    Calls run in a thread, because psycopg's async mode does not work with the standard
+    event loop on Windows.
+    """
 
     def __init__(self, url: str) -> None:
         self._url = url
 
     async def prepare(self) -> None:
-        async with await AsyncConnection.connect(self._url, connect_timeout=5) as connection:
-            await connection.execute(SCHEMA)
+        await asyncio.to_thread(self._run, SCHEMA)
 
     async def save(self, request: TripRequest, trip: Trip) -> Adventure:
         row = await self._one(
@@ -80,9 +84,10 @@ class PostgresStore:
         )
 
     async def _one(self, query: str, *values: Any) -> Adventure | None:
-        async with await AsyncConnection.connect(
-            self._url, connect_timeout=5, row_factory=dict_row
-        ) as connection:
-            cursor = await connection.execute(query, values)
-            row = await cursor.fetchone()
+        row = await asyncio.to_thread(self._run, query, *values)
         return None if row is None else Adventure.model_validate(row)
+
+    def _run(self, query: str, *values: Any) -> dict[str, Any] | None:
+        with psycopg.connect(self._url, connect_timeout=5, row_factory=dict_row) as connection:
+            cursor = connection.execute(query, values)
+            return cursor.fetchone() if cursor.description else None

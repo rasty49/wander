@@ -1,0 +1,115 @@
+{
+  "measured": "2026-12-27",
+  "machine": "Windows laptop, 8 logical processors, Python 3.12.4",
+  "most_places_at_one_destination": 4,
+  "optimiser": {
+    "sizes": [
+      {
+        "places": 4,
+        "median_s": 0.0168,
+        "slowest_s": 0.0347,
+        "proven": 20,
+        "problems": 20,
+        "brute_force_median_s": 0.000321
+      },
+      {
+        "places": 6,
+        "median_s": 0.0215,
+        "slowest_s": 0.249,
+        "proven": 20,
+        "problems": 20,
+        "brute_force_median_s": 0.0271
+      },
+      {
+        "places": 8,
+        "median_s": 0.0323,
+        "slowest_s": 0.0537,
+        "proven": 20,
+        "problems": 20,
+        "brute_force_median_s": 1.12
+      },
+      {
+        "places": 16,
+        "median_s": 0.0851,
+        "slowest_s": 0.201,
+        "proven": 20,
+        "problems": 20
+      },
+      {
+        "places": 25,
+        "median_s": 0.165,
+        "slowest_s": 3.33,
+        "proven": 20,
+        "problems": 20
+      }
+    ],
+    "greedy": {
+      "problems": 84,
+      "greedy_misses_best": 29,
+      "greedy_mean_share": 0.866,
+      "greedy_worst_share": 0.0
+    }
+  },
+  "requests": [
+    {
+      "request": "ideas",
+      "travellers": 1,
+      "pretended_delay_ms": 0,
+      "requests": 25,
+      "median_ms": 29.8,
+      "p95_ms": 45.3,
+      "median_waiting_for_timetable_ms": 0,
+      "median_optimiser_ms": 0
+    },
+    {
+      "request": "ideas",
+      "travellers": 10,
+      "pretended_delay_ms": 0,
+      "requests": 30,
+      "median_ms": 215.0,
+      "p95_ms": 306.0,
+      "median_waiting_for_timetable_ms": 0.0,
+      "median_optimiser_ms": 0.0
+    },
+    {
+      "request": "trips",
+      "travellers": 1,
+      "pretended_delay_ms": 0,
+      "requests": 25,
+      "median_ms": 49.6,
+      "p95_ms": 70.1,
+      "median_waiting_for_timetable_ms": 0.1,
+      "median_optimiser_ms": 30.8
+    },
+    {
+      "request": "trips",
+      "travellers": 10,
+      "pretended_delay_ms": 0,
+      "requests": 30,
+      "median_ms": 214.0,
+      "p95_ms": 813.0,
+      "median_waiting_for_timetable_ms": 0.3,
+      "median_optimiser_ms": 37.7
+    },
+    {
+      "request": "trips",
+      "travellers": 1,
+      "pretended_delay_ms": 500.0,
+      "requests": 11,
+      "median_ms": 1560.0,
+      "p95_ms": 1610.0,
+      "median_waiting_for_timetable_ms": 1520.0,
+      "median_optimiser_ms": 30.1
+    },
+    {
+      "request": "trips",
+      "travellers": 10,
+      "pretended_delay_ms": 500.0,
+      "requests": 20,
+      "median_ms": 1770.0,
+      "p95_ms": 1960.0,
+      "median_waiting_for_timetable_ms": 1520.0,
+      "median_optimiser_ms": 45.3
+    }
+  ]
+}

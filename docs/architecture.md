@@ -32,18 +32,22 @@ flowchart LR
 | `planner.py` | Combine connections, visits, costs and warnings into one day | Only through `TransitGateway` |
 | `transit.py` | Turn TransitCore journeys into the rides Wander shows | Yes |
 | `weather.py` | One forecast request for all places, kept for an hour | Yes |
-| `store.py` | Save, load and complete a day | Database |
+| `demo.py` | Invented connections and weather | No |
+| `timing.py` | Measures the parts of a request for the `Server-Timing` header | No |
+| `store.py` | Save, load, complete and delete a day | Database |
 | `api.py` | HTTP, error messages | Connects the parts |
 
 ## Decisions
 
 **The catalogue is JSON in Git, not in the database.** It is small, changes rarely, and every change should be reviewable with its source. Trade-off: editing needs a commit.
 
-**A saved day is stored whole, as JSON.** It shows what was planned at that time, even if the catalogue changes later. Trade-off: searching inside saved days is harder. The place and the date have their own columns.
+**A saved day is stored whole, as JSON, until it is over.** It shows what was planned at that time, even if the catalogue changes later. After the day, the connections and the home stop are deleted, and only the place, the visits and the admission costs stay. The timetable data belongs to VRR, and nobody needs to know where a trip began.
 
-**No accounts.** Each saved day has a long random address, and the browser remembers the list. Trade-offs: whoever has the address can open the day and mark it as done, and clearing the browser loses the list.
+**Only trips planned by the server can be saved.** The browser sends the number of a plan, not the plan. Otherwise anyone could publish invented trips under this address. Trade-off: the last 500 plans are kept in memory, so the backend must run as a single process, and a restart forgets plans that were not saved.
 
-**Types come from the backend.** `npm run types` turns the OpenAPI description into TypeScript, so a changed field fails the build instead of the page. The file `openapi.json` must be exported again after a change.
+**No accounts.** Each saved day has a long random address, and the browser remembers the list. Trade-offs: whoever has the address can open, complete and delete the day, and clearing the browser loses the list.
+
+**Types come from the backend.** `npm run types` turns the OpenAPI description into TypeScript, so a changed field fails the build instead of the page. A test fails if `openapi.json` is out of date and says how to renew it.
 
 **The database is optional.** Without it, everything except saving works.
 
@@ -56,5 +60,17 @@ flowchart LR
 | VRR does not answer | Clear message; ideas still work |
 | No weather | Ideas and trips appear, marked as without forecast |
 | Map does not load | The itinerary is complete without it |
-| Database missing | Saving is hidden |
+| Database missing at the start | Saving is hidden, everything else works |
+| Database lost later | Clear message on saved days; planning still works |
 | Optimiser hits its time limit of 3 seconds | The best plan so far, with a note that a better one may exist |
+
+## Running it for real
+
+```bash
+cd frontend && npm ci && npm run build && npm start
+cd backend && uv sync --no-dev && uv run --no-dev uvicorn wander.api:create_app --factory --port 8100
+```
+
+Set `WANDER_BACKEND_URL` before `npm run build` if the backend has another address: Next.js fixes it at build time. The database tables are created at the first start.
+
+This is enough for a private installation. A public one also needs the registration at VRR, a limit on requests per visitor, a weather source that allows the use, and an imprint and privacy notice under German law.

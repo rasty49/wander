@@ -13,7 +13,7 @@ flowchart LR
 
 VRR allows its timetable service for live questions from users. Asking for connections to 47 places at once would be bulk retrieval. So ideas are ranked from local data:
 
-1. **Exclude** places that cannot work: nothing confirmed as open, over budget, no matching interest, or less than 90 minutes on site.
+1. **Exclude** places that cannot work: nothing confirmed as open, over budget, too far to walk, no matching interest, or less than 90 minutes on site.
 2. **Score** the rest from 0 to 100:
 
 | Part | Points |
@@ -41,7 +41,7 @@ Each question first asks for connections that clearly accept the Deutschlandtick
 
 ## 3. The day on site
 
-`optimizer.py` picks and orders the visits. It maximises the score of the visited places minus walking, within opening hours, budget, walking limit and the last way home. Among equally good days it takes the one that ends first. See [learning/optimizer.md](learning/optimizer.md).
+`optimizer.py` picks and orders the visits. It maximises the score of the visited places minus walking, within opening hours, budget, walking limit and the last way home. Among equally good days it takes the one that ends first. See [optimizer.md](optimizer.md).
 
 - **Daylight:** views, nature and water without closing times are planned only between sunrise and sunset.
 - **Buffers:** 5 minutes after arriving, 10 minutes before leaving.
@@ -52,16 +52,16 @@ Each question first asks for connections that clearly accept the Deutschlandtick
 | Unknown | What Wander does |
 |---|---|
 | Opening times | Does not plan the place, lists it as "not confirmed" |
-| Public holiday, source is silent | Treats the day as unknown |
+| Public holiday, Christmas Eve or New Year's Eve, source is silent | Treats the day as unknown |
+| Facts read more than 270 days before the trip | Treats them as unknown |
 | Price | Does not plan the place, lists it |
 | Student price | Uses the full price |
 | Deutschlandticket | Shows "not known" and does not call the cost a total |
 | Fare without the ticket | Says that the fare is missing |
 | Weather too far ahead | Says that there is no forecast |
 
-## Ready for Transitous
+The rules for opening times and prices are in [catalogue.md](catalogue.md).
 
-Two small interfaces separate Wander from the provider:
+## Replacing the provider
 
-- `TransitGateway` (in `transit.py`): search stops, find connections.
-- `TravelEstimator` (in `geo.py`): the rough guess. Transitous can answer "what can I reach in 90 minutes?" and replace it.
+Two small interfaces separate Wander from VRR: `TransitGateway` (in `transit.py`) searches stops and finds connections, `TravelEstimator` (in `geo.py`) makes the rough guess. Demo mode is a second `TransitGateway`.

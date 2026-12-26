@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 700" role="img" font-family="system-ui, 'Segoe UI', sans-serif">
+<title>The same day planned greedily and exactly</title>
+<rect x="0.0" y="0.0" width="860.0" height="700" rx="12.0" fill="#fbfdfc"/>
+<rect x="24.0" y="26.0" width="26.0" height="16" rx="4.0" fill="#cfe3dd"/>
+<text x="58.0" y="40.0" font-size="14" fill="#12241f" >open</text>
+<rect x="112.0" y="26.0" width="26.0" height="16" rx="4.0" fill="#00806a"/>
+<text x="146.0" y="40.0" font-size="14" fill="#12241f" >visit</text>
+<path d="M200 34H226" stroke="#12241f" stroke-width="2"/>
+<text x="234.0" y="40.0" font-size="14" fill="#12241f" >walk or wait</text>
+<text x="836.0" y="40.0" font-size="14" fill="#4c5f59" text-anchor="end">Invented example. The number is the score.</text>
+<text x="24.0" y="84.0" font-size="20" fill="#12241f" font-weight="700">Best place first</text>
+<text x="24.0" y="107.0" font-size="15" fill="#4c5f59" >3 visits. Score 360 minus 48 minutes of walking = 312.</text>
+<path d="M200.0 138V350" stroke="#d5e2de"/>
+<text x="200.0" y="132.0" font-size="13" fill="#4c5f59" text-anchor="middle">10:00</text>
+<path d="M299.0 138V350" stroke="#d5e2de"/>
+<text x="299.0" y="132.0" font-size="13" fill="#4c5f59" text-anchor="middle">11:00</text>
+<path d="M398.0 138V350" stroke="#d5e2de"/>
+<text x="398.0" y="132.0" font-size="13" fill="#4c5f59" text-anchor="middle">12:00</text>
+<path d="M497.0 138V350" stroke="#d5e2de"/>
+<text x="497.0" y="132.0" font-size="13" fill="#4c5f59" text-anchor="middle">13:00</text>
+<path d="M596.0 138V350" stroke="#d5e2de"/>
+<text x="596.0" y="132.0" font-size="13" fill="#4c5f59" text-anchor="middle">14:00</text>
+<path d="M695.0 138V350" stroke="#d5e2de"/>
+<text x="695.0" y="132.0" font-size="13" fill="#4c5f59" text-anchor="middle">15:00</text>
+<path d="M794.0 138V350" stroke="#d5e2de"/>
+<text x="794.0" y="132.0" font-size="13" fill="#4c5f59" text-anchor="middle">16:00</text>
+<text x="24.0" y="163.0" font-size="15" fill="#12241f" font-weight="600">Castle, 150</text>
+<rect x="249.5" y="148.0" width="297.0" height="22" rx="4.0" fill="#cfe3dd"/>
+<text x="24.0" y="197.0" font-size="15" fill="#4c5f59" >Art museum, 110</text>
+<rect x="200.0" y="182.0" width="198.0" height="22" rx="4.0" fill="#cfe3dd"/>
+<text x="24.0" y="231.0" font-size="15" fill="#4c5f59" >Market hall, 70</text>
+<rect x="200.0" y="216.0" width="297.0" height="22" rx="4.0" fill="#cfe3dd"/>
+<text x="24.0" y="265.0" font-size="15" fill="#4c5f59" >Cathedral, 80</text>
+<rect x="200.0" y="250.0" width="173.2" height="22" rx="4.0" fill="#cfe3dd"/>
+<rect x="596.0" y="250.0" width="247.5" height="22" rx="4.0" fill="#cfe3dd"/>
+<text x="24.0" y="299.0" font-size="15" fill="#12241f" font-weight="600">Tower, 90</text>
+<rect x="497.0" y="284.0" width="346.5" height="22" rx="4.0" fill="#cfe3dd"/>
+<text x="24.0" y="333.0" font-size="15" fill="#12241f" font-weight="600">Mine tour, 120</text>
+<rect x="546.5" y="318.0" width="297.0" height="22" rx="4.0" fill="#cfe3dd"/>
+<polyline points="200.0,142.0 249.5,159.0 497.0,159.0 510.2,295.0 576.2,295.0 587.8,329.0 736.2,329.0 759.4,354.0" fill="none" stroke="#12241f" stroke-width="2"/>
+<circle cx="200.0" cy="142.0" r="5" fill="#fbfdfc" stroke="#12241f" stroke-width="3"/>
+<circle cx="759.4" cy="354.0" r="5" fill="#fbfdfc" stroke="#12241f" stroke-width="3"/>
+<rect x="249.5" y="148.0" width="247.5" height="22" rx="4.0" fill="#00806a"/>
+<rect x="510.2" y="284.0" width="66.0" height="22" rx="4.0" fill="#00806a"/>
+<rect x="587.8" y="318.0" width="148.5" height="22" rx="4.0" fill="#00806a"/>
+<text x="747.4" y="360.0" font-size="13" fill="#4c5f59" font-weight="600" text-anchor="end">back at the station</text>
+<text x="24.0" y="396.0" font-size="20" fill="#12241f" font-weight="700">Exact optimiser</text>
+<text x="24.0" y="419.0" font-size="15" fill="#4c5f59" >4 visits. Score 380 minus 42 minutes of walking = 338.</text>
+<path d="M200.0 450V662" stroke="#d5e2de"/>
+<text x="200.0" y="444.0" font-size="13" fill="#4c5f59" text-anchor="middle">10:00</text>
+<path d="M299.0 450V662" stroke="#d5e2de"/>
+<text x="299.0" y="444.0" font-size="13" fill="#4c5f59" text-anchor="middle">11:00</text>
+<path d="M398.0 450V662" stroke="#d5e2de"/>
+<text x="398.0" y="444.0" font-size="13" fill="#4c5f59" text-anchor="middle">12:00</text>
+<path d="M497.0 450V662" stroke="#d5e2de"/>
+<text x="497.0" y="444.0" font-size="13" fill="#4c5f59" text-anchor="middle">13:00</text>
+<path d="M596.0 450V662" stroke="#d5e2de"/>
+<text x="596.0" y="444.0" font-size="13" fill="#4c5f59" text-anchor="middle">14:00</text>
+<path d="M695.0 450V662" stroke="#d5e2de"/>
+<text x="695.0" y="444.0" font-size="13" fill="#4c5f59" text-anchor="middle">15:00</text>
+<path d="M794.0 450V662" stroke="#d5e2de"/>
+<text x="794.0" y="444.0" font-size="13" fill="#4c5f59" text-anchor="middle">16:00</text>
+<text x="24.0" y="475.0" font-size="15" fill="#4c5f59" >Castle, 150</text>
+<rect x="249.5" y="460.0" width="297.0" height="22" rx="4.0" fill="#cfe3dd"/>
+<text x="24.0" y="509.0" font-size="15" fill="#12241f" font-weight="600">Art museum, 110</text>
+<rect x="200.0" y="494.0" width="198.0" height="22" rx="4.0" fill="#cfe3dd"/>
+<text x="24.0" y="543.0" font-size="15" fill="#12241f" font-weight="600">Market hall, 70</text>
+<rect x="200.0" y="528.0" width="297.0" height="22" rx="4.0" fill="#cfe3dd"/>
+<text x="24.0" y="577.0" font-size="15" fill="#12241f" font-weight="600">Cathedral, 80</text>
+<rect x="200.0" y="562.0" width="173.2" height="22" rx="4.0" fill="#cfe3dd"/>
+<rect x="596.0" y="562.0" width="247.5" height="22" rx="4.0" fill="#cfe3dd"/>
+<text x="24.0" y="611.0" font-size="15" fill="#4c5f59" >Tower, 90</text>
+<rect x="497.0" y="596.0" width="346.5" height="22" rx="4.0" fill="#cfe3dd"/>
+<text x="24.0" y="645.0" font-size="15" fill="#12241f" font-weight="600">Mine tour, 120</text>
+<rect x="546.5" y="630.0" width="297.0" height="22" rx="4.0" fill="#cfe3dd"/>
+<polyline points="200.0,454.0 211.6,505.0 335.3,505.0 343.5,539.0 417.8,539.0 546.5,641.0 695.0,641.0 706.5,573.0 772.5,573.0 792.4,666.0" fill="none" stroke="#12241f" stroke-width="2"/>
+<circle cx="200.0" cy="454.0" r="5" fill="#fbfdfc" stroke="#12241f" stroke-width="3"/>
+<circle cx="792.4" cy="666.0" r="5" fill="#fbfdfc" stroke="#12241f" stroke-width="3"/>
+<rect x="211.6" y="494.0" width="123.8" height="22" rx="4.0" fill="#00806a"/>
+<rect x="343.5" y="528.0" width="74.2" height="22" rx="4.0" fill="#00806a"/>
+<rect x="546.5" y="630.0" width="148.5" height="22" rx="4.0" fill="#00806a"/>
+<rect x="706.5" y="562.0" width="66.0" height="22" rx="4.0" fill="#00806a"/>
+<text x="780.4" y="672.0" font-size="13" fill="#4c5f59" font-weight="600" text-anchor="end">back at the station</text>
+</svg>

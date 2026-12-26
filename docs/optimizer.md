@@ -27,18 +27,25 @@ We maximise *reward − penalty × walking minutes* under limits for opening hou
 | **CP-SAT** | Handles conditions and circuits directly, and can *prove* optimality |
 | Local search | Scales further, but gives no proof |
 
-Measured on one laptop, six random instances per size, all proven optimal:
+![The same invented day planned greedily and exactly](images/optimizer.svg)
 
-| Places | Median | Slowest |
-|---|---|---|
-| 4 | 0.02 s | 0.03 s |
-| 8 | 0.04 s | 0.06 s |
-| 16 | 0.14 s | 0.27 s |
-| 25 | 0.22 s | 0.73 s |
+Measured on one laptop, 20 random instances per size, all proven optimal:
 
-Repeat it with `examples/benchmark_optimizer.py`.
+| Places | CP-SAT, median | CP-SAT, slowest | Trying every order, median of 3 |
+|---|---|---|---|
+| 4 | 17 ms | 35 ms | 0.3 ms |
+| 6 | 22 ms | 0.25 s | 27 ms |
+| 8 | 32 ms | 54 ms | 1.1 s |
+| 16 | 85 ms | 0.20 s | too slow |
+| 25 | 0.17 s | 3.3 s | too slow |
 
-**Is this too much for the task?** Today, yes: no destination in the catalogue has more than 4 places, and brute force would be enough. CP-SAT pays off once a day can combine places from a whole city.
+The app stops after 3 seconds and then shows the best plan so far, with a note. With 25 places, that would have happened in 1 of 20 cases.
+
+**Against the greedy method:** best place first, each inserted where it fits best. In 84 random problems with 8 places it missed the best plan in 29 cases. It reached 87 % of the best score on average, and in the worst case nothing.
+
+**Is this too much for the task?** Today, yes: no destination in the catalogue has more than 4 places, and there trying every order is about 50 times faster. CP-SAT pays off once a day can combine places from a whole city.
+
+Repeat the measurements with `uv run python ../tools/benchmark.py`, and draw the figures with `../tools/figures.py`. The raw numbers are in [benchmark.json](benchmark.json).
 
 ## How we know it is right
 

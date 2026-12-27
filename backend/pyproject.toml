@@ -17,6 +17,10 @@ dependencies = [
     "uvicorn>=0.32",
 ]
 
+[project.urls]
+Repository = "https://github.com/rasty49/wander"
+Changelog = "https://github.com/rasty49/wander/blob/main/CHANGELOG.md"
+
 [dependency-groups]
 dev = [
     "mypy>=1.13",

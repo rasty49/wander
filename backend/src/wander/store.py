@@ -11,7 +11,7 @@ from __future__ import annotations
 
 import asyncio
 import secrets
-from datetime import date, datetime
+from datetime import UTC, date, datetime
 from typing import Any, Protocol, Self
 
 import psycopg
@@ -83,6 +83,41 @@ class AdventureStore(Protocol):
     async def get(self, adventure_id: str) -> Adventure | None: ...
     async def complete(self, adventure_id: str) -> Adventure | None: ...
     async def delete(self, adventure_id: str) -> bool: ...
+
+
+class MemoryStore:
+    """For demo mode, so that saving can be tried without a database.
+
+    Everything is gone when the server stops.
+    """
+
+    def __init__(self) -> None:
+        self._days: dict[str, Adventure] = {}
+
+    async def save(self, request: TripRequest, trip: Trip) -> Adventure:
+        saved = Adventure(
+            id=secrets.token_urlsafe(16),
+            day=request.day,
+            memory=Memory.of(trip),
+            request=request,
+            trip=trip,
+            created_at=datetime.now(UTC),
+        )
+        self._days[saved.id] = saved
+        return saved
+
+    async def get(self, adventure_id: str) -> Adventure | None:
+        return self._days.get(adventure_id)
+
+    async def complete(self, adventure_id: str) -> Adventure | None:
+        saved = self._days.get(adventure_id)
+        if saved is not None and saved.completed_at is None:
+            saved = saved.model_copy(update={"completed_at": datetime.now(UTC)})
+            self._days[adventure_id] = saved
+        return saved
+
+    async def delete(self, adventure_id: str) -> bool:
+        return self._days.pop(adventure_id, None) is not None
 
 
 class PostgresStore:

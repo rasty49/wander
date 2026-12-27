@@ -23,9 +23,7 @@ VRR allows its timetable service for live questions from users. Asking for conne
 | Short travel time | 20 |
 | Comfort: indoor places if rain is likely | 15 |
 
-**Travel time is a rough guess here:** 22 minutes plus 1.7 minutes per kilometre in a straight line. It was set from a few live connections from Bochum.
-
-*Removed before publication: a comparison with live VRR data.*
+**Travel time is a rough guess here:** 22 minutes plus 1.7 minutes per kilometre in a straight line. It was set from a few live connections from Bochum. Their times are not shown here, because they are VRR data.
 
 The guess only ranks and filters. A place on a fast line can look worse than it is.
 

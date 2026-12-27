@@ -26,7 +26,13 @@ from wander.geo import BERLIN
 from wander.ideas import Idea, suggest, surprise
 from wander.planner import NoTrip, Trip, plan_trip
 from wander.requests import Origin, TripRequest
-from wander.store import Adventure, AdventureStore, PostgresStore, StoreUnavailable
+from wander.store import (
+    Adventure,
+    AdventureStore,
+    MemoryStore,
+    PostgresStore,
+    StoreUnavailable,
+)
 from wander.timing import collect, header
 from wander.transit import TransitGateway, TransitUnavailable, VrrGateway
 from wander.weather import WeatherService
@@ -86,6 +92,8 @@ def create_app(
     if settings.demo:
         gateway = gateway or DemoGateway(delay_seconds=settings.demo_delay_seconds)
         weather = weather or DemoWeather()
+        if store is None and not settings.database_url:
+            store = MemoryStore()
     planned: OrderedDict[str, tuple[TripRequest, Trip]] = OrderedDict()
 
     @asynccontextmanager

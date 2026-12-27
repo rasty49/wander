@@ -37,7 +37,7 @@ npm ci
 npm run dev
 ```
 
-Open <http://localhost:3100>. The yellow banner reminds you that trains, buses and weather are invented. Places, opening times and prices come from the real catalogue. Only the map background needs the internet.
+Open <http://localhost:3100>. The yellow banner reminds you that trains, buses and weather are invented. Places, opening times and prices come from the real catalogue. Only the map background needs the internet. Saved days last until you stop the backend.
 
 **With real connections:** start the backend without `--env-file ../demo.env`.
 
@@ -83,7 +83,8 @@ The catalogue has 47 destinations with 120 attractions. **AI agents collected it
 - **Not ready for a public website.** VRR asks for a registration first, Open-Meteo is free for non-commercial use only, and there is no limit on requests per visitor.
 - **One destination per day.** Short trips can end early, and distant ones can mean more travelling than visiting. Wander says so.
 - **Walking times are estimates** from straight lines, and hills are ignored.
-- **Fares are unknown** without a Deutschlandticket. Exceptions to the ticket are only partly known, and Wander then says "not known".
+- **Fares are unknown** without a Deutschlandticket. The ticket rules come from TransitCore and follow the official tariff of 8 December 2026. Where that is unclear, Wander says "not known".
+- **Cancelled trains may not be recognised.** VRR's format for them is not verified. Check your connection before you leave.
 - **Christmas Eve, New Year's Eve and many public holidays are unknown**, because most sources are silent about them.
 - **No live updates** after planning. Check your connection on the day.
 

@@ -32,7 +32,7 @@ flowchart LR
 | `planner.py` | Combine connections, visits, costs and warnings into one day | Only through `TransitGateway` |
 | `transit.py` | Turn TransitCore journeys into the rides Wander shows | Yes |
 | `weather.py` | One forecast request for all places, kept for an hour | Yes |
-| `demo.py` | Invented connections and weather | No |
+| `demo.py` | Invented connections and weather. Saved days stay in memory | No |
 | `timing.py` | Measures the parts of a request for the `Server-Timing` header | No |
 | `store.py` | Save, load, complete and delete a day | Database |
 | `api.py` | HTTP, error messages | Connects the parts |

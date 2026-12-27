@@ -3,6 +3,7 @@ name = "wander"
 version = "0.1.0"
 description = "Plans spontaneous day trips by public transport"
 license = "MIT"
+authors = [{ name = "Rasti Salam Mohammed" }]
 requires-python = ">=3.12"
 dependencies = [
     "fastapi>=0.115",

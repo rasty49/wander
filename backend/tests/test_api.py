@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 from collections.abc import Iterator
-from datetime import UTC, date, datetime
+from datetime import date, datetime
 from typing import Any
 
 import httpx
@@ -13,35 +13,8 @@ from transitcore import TransitClient
 from tests.fakes import Railway, at, attraction, town, trip_request
 from wander.api import create_app
 from wander.config import Settings
-from wander.planner import Trip
-from wander.requests import TripRequest
-from wander.store import Adventure, Memory, PostgresStore
+from wander.store import MemoryStore, PostgresStore
 from wander.weather import WeatherService
-
-
-class MemoryStore:
-    def __init__(self) -> None:
-        self.items: dict[str, Adventure] = {}
-
-    async def save(self, request: TripRequest, trip: Trip) -> Adventure:
-        item = Adventure(
-            id="abc", day=request.day, memory=Memory.of(trip), request=request, trip=trip,
-            created_at=datetime.now(UTC),
-        )  # fmt: skip
-        self.items[item.id] = item
-        return item
-
-    async def get(self, adventure_id: str) -> Adventure | None:
-        return self.items.get(adventure_id)
-
-    async def complete(self, adventure_id: str) -> Adventure | None:
-        if adventure_id in self.items:
-            done = self.items[adventure_id].model_copy(update={"completed_at": datetime.now(UTC)})
-            self.items[adventure_id] = done
-        return self.items.get(adventure_id)
-
-    async def delete(self, adventure_id: str) -> bool:
-        return self.items.pop(adventure_id, None) is not None
 
 
 def two_days_before() -> datetime:
@@ -150,6 +123,11 @@ def test_demo_mode_is_labelled_and_needs_no_network(monkeypatch: pytest.MonkeyPa
             for ride in (trip["outbound"], trip["homebound"]):
                 assert "Invented" in ride["source"]
                 assert all("Demo" in leg["line"] for leg in ride["legs"] if leg["line"])
+        assert browser.get("/api/health").json()["saving"] is True
+        plan_id = browser.post("/api/trips", json=choice).json()["plan_id"]
+        address = browser.post("/api/adventures", json={"plan_id": plan_id}).json()["id"]
+        assert browser.post(f"/api/adventures/{address}/completed").json()["completed_at"]
+        assert browser.delete(f"/api/adventures/{address}").status_code == 204
 
 
 def test_a_dead_database_only_switches_saving_off() -> None:

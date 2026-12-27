@@ -1049,34 +1049,12 @@ wheels = [
 [[package]]
 name = "transitcore"
 version = "0.1.0"
-source = { editable = "../../transitcore" }
+source = { git = "https://github.com/rasty49/transitcore?tag=v0.1.0#d28e70eb070b1c4c4654ca6b82887d7b1d3e7a4f" }
 dependencies = [
     { name = "httpx" },
     { name = "pydantic" },
     { name = "pydantic-settings" },
     { name = "tzdata" },
-]
-
-[package.metadata]
-requires-dist = [
-    { name = "fastapi", marker = "extra == 'api'", specifier = ">=0.115" },
-    { name = "httpx", specifier = ">=0.27" },
-    { name = "pydantic", specifier = ">=2.9" },
-    { name = "pydantic-settings", specifier = ">=2.5" },
-    { name = "tzdata", specifier = ">=2024.1" },
-    { name = "uvicorn", marker = "extra == 'api'", specifier = ">=0.30" },
-]
-provides-extras = ["api"]
-
-[package.metadata.requires-dev]
-dev = [
-    { name = "fastapi", specifier = ">=0.115" },
-    { name = "mypy", specifier = ">=1.13" },
-    { name = "pytest", specifier = ">=8.3" },
-    { name = "pytest-asyncio", specifier = ">=0.24" },
-    { name = "pytest-cov", specifier = ">=5.0" },
-    { name = "ruff", specifier = ">=0.8" },
-    { name = "uvicorn", specifier = ">=0.30" },
 ]
 
 [[package]]
@@ -1155,7 +1133,7 @@ requires-dist = [
     { name = "psycopg", extras = ["binary"], specifier = ">=3.2" },
     { name = "pydantic", specifier = ">=2.9" },
     { name = "pydantic-settings", specifier = ">=2.6" },
-    { name = "transitcore", editable = "../../transitcore" },
+    { name = "transitcore", git = "https://github.com/rasty49/transitcore?tag=v0.1.0" },
     { name = "tzdata", specifier = ">=2024.1" },
     { name = "uvicorn", specifier = ">=0.32" },
 ]

@@ -21,7 +21,7 @@ Tell Wander where you start, how much you want to spend and what you like. It fi
 
 ## Try it offline
 
-You need [uv](https://docs.astral.sh/uv/), Node.js 22 and [TransitCore](../transitcore) in the folder next to this one. No key, no account, no database.
+You need [uv](https://docs.astral.sh/uv/), Node.js 22 and Git. [TransitCore](https://github.com/rasty49/transitcore) is installed with it. No key, no account, no database.
 
 ```bash
 cd backend

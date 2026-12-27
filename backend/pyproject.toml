@@ -61,4 +61,4 @@ addopts = "-m 'not live and not database'"
 markers = ["live: asks real services", "database: needs PostgreSQL"]
 
 [tool.uv.sources]
-transitcore = { path = "../../transitcore", editable = true }
+transitcore = { git = "https://github.com/rasty49/transitcore", tag = "v0.1.0" }

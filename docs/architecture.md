@@ -74,3 +74,16 @@ cd backend && uv sync --no-dev && uv run --no-dev uvicorn wander.api:create_app 
 Set `WANDER_BACKEND_URL` before `npm run build` if the backend has another address: Next.js fixes it at build time. The database tables are created at the first start.
 
 This is enough for a private installation. A public one also needs the registration at VRR, a limit on requests per visitor, a weather source that allows the use, and an imprint and privacy notice under German law.
+
+## Changing TransitCore and Wander together
+
+Wander installs the TransitCore release named in `backend/pyproject.toml`. To try local changes without editing any file, install your copy over it and tell uv not to undo that:
+
+```bash
+cd backend
+uv sync
+uv pip install --editable ../../transitcore
+uv run --no-sync pytest
+```
+
+`uv sync` brings the release back.

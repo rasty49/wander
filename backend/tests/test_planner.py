@@ -76,6 +76,16 @@ async def test_goes_home_after_the_visit_and_knows_the_last_chance() -> None:
     assert not any("last connection" in text for text in trip.warnings)
 
 
+async def test_keeps_a_buffer_before_the_last_train() -> None:
+    """The last train leaves at 11:30, and the museum opens at 10:00."""
+    railway = Railway(last="11:30")
+    trip = await plan(town(attraction("museum", visit_minutes=70)), railway)
+    check(trip)
+    assert trip.homebound.depart == at("11:30")
+    with pytest.raises(NoTrip):  # It would end a few minutes before the train leaves.
+        await plan(town(attraction("museum", visit_minutes=82)), railway)
+
+
 async def test_few_requests_and_only_for_the_chosen_place() -> None:
     railway = Railway()
     await plan(railway=railway)
